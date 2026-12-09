@@ -6,7 +6,7 @@
 
 Community-powered subtitles for the voices beyond GTA VI's main story — radio, music, everyday conversations, and police dispatch.
 
-[**LocalizationPlus for Veyra**](https://github.com/liusihang/Veyra-LocalizationPlus) · [**Contribute a translation**](CONTRIBUTING.md) · [**Explore source materials**](#choose-what-to-translate) · [**Language packs**](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases)
+[**LocalizationPlus for Veyra**](https://github.com/liusihang/Veyra-LocalizationPlus) · [**Contribute a translation**](CONTRIBUTING.md) · [**Explore source materials**](#choose-what-to-translate) · [**Language packs**](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases)
 
 [English](#the-world-between-the-missions) · [简体中文](#让游戏世界被更多人听懂)
 
@@ -27,6 +27,14 @@ These details give a world its character. Yet for many players, language decides
 [LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus) brings synchronized, audio-recognized subtitles into **Veyra**. This translation initiative brings people from different language communities into the process. The aim is simple: make the stories, humor, conversations, and sounds surrounding the player accessible to more people, in more languages.
 
 Not just a one-time translation patch, but a collection of translations that can grow and improve as the community grows.
+
+The LocalizationPlus team maintains Simplified Chinese and selected Traditional Chinese subtitles. Other languages are open to community contributions.
+
+### Where to get Veyra, recognition data, and subtitles
+
+- **[Veyra](https://github.com/Likely7/Veyra-NRVideo/releases):** official player releases come from [Veyra's main branch](https://github.com/Likely7/Veyra-NRVideo/tree/main).
+- **[Veyra-LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus/releases):** shared audio fingerprint libraries. The LocalizationPlus team also prepares early feature previews for internal testing.
+- **[This repository](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases):** subtitle packs are released separately from the player and fingerprint libraries.
 
 ## Your language belongs in this world
 
@@ -54,13 +62,13 @@ Each download includes an index to help you find something you'd like to work on
 1. **Find a story worth translating.** Choose a song, a radio episode, a conversation, or a group of police transmissions from the source worksheets.
 2. **Translate it your way.** Use your own AI tools, knowledge, and references; review or refine the result as you choose.
 3. **Share it with the community.** Submit the completed worksheet through a GitHub Pull Request and describe your translation process.
-4. **Let more players use it.** Accepted contributions become part of versioned subtitle packs distributed through [GitHub Releases](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases).
+4. **Let more players use it.** Accepted contributions become part of versioned subtitle packs distributed through [GitHub Releases](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases).
 
 Contributions remain traceable through GitHub history. A language pack can gain new songs, new episodes, and improved lines over time — without requiring a new translation of everything that came before.
 
-The [locale registry](config/locales.json) currently lists **10 target locales** for contributions, including Chinese, Spanish, Portuguese, Japanese, Korean, French, German, and Russian. These are contribution targets, not claims of completed language packs. Other languages can be added as communities join.
+See the [locale registry](config/locales.json) for languages open to community contributions.
 
-**Start here:** [Contribution guide](CONTRIBUTING.md) · [Translation worksheets](worksheets/) · [Terminology](glossary/) · [Open contributions](https://github.com/liusihang/GTA6LocalizationPlus-Translations/pulls) · [Language packs](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases)
+**Start here:** [Contribution guide](CONTRIBUTING.md) · [Translation worksheets](worksheets/) · [Terminology](glossary/) · [Open contributions](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/pulls) · [Language packs](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases)
 
 ---
 
@@ -75,6 +83,14 @@ The [locale registry](config/locales.json) currently lists **10 target locales**
 [LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus) 是集成在 **Veyra** 中的游戏音频识别与字幕增强模块。它负责让游戏中的声音被识别、定位并同步显示字幕；这个翻译计划则让世界各地的玩家能够为自己的语言贡献内容。
 
 我们希望建立的不是一次性汉化补丁，而是一个可以持续积累的多语言社区：今天有人翻译一首歌，明天有人补充一期播客，之后又有人改进一句地道的俚语。随着贡献者增加，更多玩家就能理解原本容易错过的细节。
+
+LocalizationPlus 团队目前负责简体中文和部分繁体中文，其他语种开放社区贡献。
+
+### 播放器、声纹库和字幕去哪里下载
+
+- **[Veyra](https://github.com/Likely7/Veyra-NRVideo/releases)：** 播放器正式版由 [Veyra 主线](https://github.com/Likely7/Veyra-NRVideo/tree/main)发行。
+- **[Veyra-LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus/releases)：** 提供共用的声纹库，团队也在这个仓库准备抢先内测功能。
+- **[本仓库](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases)：** 独立发布字幕包，更新译文无需重新下载播放器或声纹库。
 
 ### 用你的语言，参与这个世界
 
@@ -102,9 +118,9 @@ The [locale registry](config/locales.json) currently lists **10 target locales**
 3. 通过 GitHub Pull Request 提交工作表，并在模板中说明翻译过程、使用的工具和审校情况。
 4. 通过技术校验并被收录的译文进入后续构建，形成可供玩家下载的语言包。
 
-目前仓库登记了 **10 个目标语种**，详见[语种列表](config/locales.json)。它们代表开放贡献的方向，不代表全部翻译完成。随着社区发展，还可以支持更多语言。
+开放社区贡献的语种见[语种列表](config/locales.json)。
 
-**开始参与：** [贡献指南](CONTRIBUTING.md) · [原始工作表](worksheets/) · [术语表](glossary/) · [社区 PR](https://github.com/liusihang/GTA6LocalizationPlus-Translations/pulls) · [语言包发布页](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases)
+**开始参与：** [贡献指南](CONTRIBUTING.md) · [原始工作表](worksheets/) · [术语表](glossary/) · [社区 PR](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/pulls) · [语言包发布页](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases)
 
 ---
 

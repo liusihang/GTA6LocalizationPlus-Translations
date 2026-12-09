@@ -1,13 +1,12 @@
 # Specification & Cross-Repository Contract (v1)
 
-This document defines the **authoritative rules** shared between:
+This document defines the subtitle pack contract for compatible Veyra builds.
 
-- **Translations repository**: `liusihang/GTA6LocalizationPlus-Translations` (source data, validation, export/import, and release pack generation)
-- **Upstream player repository**: `liusihang/Veyra-LocalizationPlus` (`main` branch, Veyra 2.2.5 + GameSub)
+- [Veyra](https://github.com/Likely7/Veyra-NRVideo/tree/main): official player releases from the upstream `main` branch.
+- [Veyra-LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus): shared audio fingerprint libraries and early feature builds for internal testing.
+- [GTAVI-LocalizationPlus-Translations](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations): subtitle source data, validation, and language pack releases. The team maintains `zh-Hans` and selected `zh-Hant` subtitles; other locales are open to community contributions.
 
-Both repositories must keep every rule below strictly aligned. Any breaking change requires bumping `schema_version` and updating both sides together.
-
-Section 5 defines the player integration contract. Veyra 2.2.5 uses the subtitle mappings in `resources.json` and accepts `zh-Hans` and `zh-Hant`.
+Any breaking change requires bumping `schema_version` and updating the pack builder and player together. Drop-in loading described in Section 5 requires a player build that implements that contract.
 
 ---
 
@@ -248,7 +247,7 @@ Every tagged release publishes:
   {
     "schema_version": 1,
     "generated_at": "2026-12-08T00:00:00Z",
-    "repository": "liusihang/GTA6LocalizationPlus-Translations",
+    "repository": "liusihang/GTAVI-LocalizationPlus-Translations",
     "release_tag": "v0.1.0",
     "packs": [
       {

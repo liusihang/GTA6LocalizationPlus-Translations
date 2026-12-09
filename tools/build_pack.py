@@ -17,7 +17,7 @@ from _common import (SCHEMA_VERSION, STATES, TIERS, add_root_arg, check_string, 
                      ordered_cue, srt_text, state, under, unpack_auxiliary, write_json)
 from validate import require_canonical, validated
 
-DEFAULT_REPOSITORY = "liusihang/GTA6LocalizationPlus-Translations"
+DEFAULT_REPOSITORY = "liusihang/GTAVI-LocalizationPlus-Translations"
 REQUIRED_AUXILIARY = {"npc": "npc_group", "police_unified": "subtitle_sources"}
 
 
