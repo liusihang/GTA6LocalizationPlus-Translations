@@ -19,6 +19,8 @@ Upload the edited TSV to `submissions/<locale>/` in your fork (for example, [`su
 
 GitHub checks the submission format and builds preview databases. Merged translations are included in subsequent builds, with language packs published through [Releases](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases). The repository maintains source materials, technical validation, and packaging; translations are contributed by the community.
 
+**Quality:** Community translations may vary in accuracy and fluency. Automated checks validate file structure and compatibility, not translation quality.
+
 ## 参与字幕翻译
 
 **下载工作表 → 使用自己选择的 AI 或人工翻译 → 提交 Pull Request → 构建语言包。**
@@ -29,4 +31,12 @@ GitHub checks the submission format and builds preview databases. Merged transla
 
 GitHub 自动检查文件格式并生成预览数据库。合并的译文进入后续构建，语言包通过 [Releases](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases) 发布。仓库维护原始资料、技术校验和打包流程，译文由社区贡献者提供。
 
+**质量说明：** 社区译文的准确性和自然度可能存在差异。自动检查只验证文件结构和兼容性，不评价翻译质量。
+
 `catalog/` 保存原文和时间轴，`l10n/` 保存基准译文，`submissions/` 保存社区提交，`glossary/` 保存术语参考。详细规则见 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [SPEC.md](SPEC.md)。
+
+## License / 许可
+
+Project-owned code and tools use **[GPL-3.0](LICENSE)**. Original community translations are shared under **[CC BY-SA 4.0](LICENSE-TRANSLATIONS.md)** to the extent contributors hold the rights. Third-party game source material is excluded.
+
+自有代码与工具采用 **[GPL-3.0](LICENSE)**；贡献者享有权利的原创译文采用 **[CC BY-SA 4.0](LICENSE-TRANSLATIONS.md)**。第三方游戏原文等素材不属于上述授权范围。
