@@ -36,3 +36,6 @@
 
 - [ ] Only `translation` cells on `translate` rows were edited; source text, IDs, revisions, and filenames are unchanged. / 只修改 `translate` 行的 `translation` 列，保留原文、ID、修订号及文件名。
 - [ ] If updating an existing worksheet, previous translations not being changed were preserved. / 如更新已有工作表，已保留其他原有译文。
+- [ ] I license the original translation text I have rights to under [CC BY-SA 4.0](../LICENSE-TRANSLATIONS.md). / 我同意将自己享有权利的原创译文按 [CC BY-SA 4.0](../LICENSE-TRANSLATIONS.md) 授权。
+
+**Quality / 质量：** Automated checks verify format and compatibility, not linguistic accuracy. / 自动检查仅验证格式和兼容性，不评价翻译准确性。
