@@ -882,6 +882,7 @@
 {"cue_id":"police_unified_audio_30a924000_14b027af_c000001","source_rev":1,"text":"哇，站远点！","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1af70fac_c000001","source_rev":1,"text":"321报告，我正在和人交谈。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1f4a5bcc_c000001","source_rev":1,"text":"有人能帮我一下吗？","status":"approved"}
+{"cue_id":"police_unified_audio_30ed72000_0200ec0b_c000001","source_rev":1,"text":"伙计，外面有只蟑螂。","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_04a759d9_c000001","source_rev":1,"text":"她不可能这么轻易就甩掉我们，肯定在附近！","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_07983381_c000001","source_rev":1,"text":"别动！别动！你被捕了！","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_07d1ad8a_c000001","source_rev":1,"text":"调度中心，请注意，各单位应从北侧接近。","status":"approved"}
@@ -1290,6 +1291,7 @@
 {"cue_id":"police_unified_audio_46558000_1ee3e1fa_c000001","source_rev":1,"text":"接到报告，邦纳温泉酒店外发生了逃犯出没。","status":"approved"}
 {"cue_id":"police_unified_audio_46558000_1f297f74_c000001","source_rev":1,"text":"嫌犯现在上穿亮橙色机车夹克，下穿西裤。","status":"approved"}
 {"cue_id":"police_unified_audio_46558000_1fa995be_c000001","source_rev":1,"text":"嫌犯现在穿着红色T恤和飞行服。","status":"approved"}
+{"cue_id":"police_unified_audio_468d93000_0b785a32_c000001","source_rev":1,"text":"我所在的位置有人闯入。","status":"approved"}
 {"cue_id":"police_unified_audio_46c9d000_007fb7f8_c000001","source_rev":1,"text":"各单位留意，多名嫌犯现正骑着带品牌标识的滑板车。","status":"approved"}
 {"cue_id":"police_unified_audio_46c9d000_0251e8d8_c000001","source_rev":1,"text":"嫌犯现在穿着深银色风衣和扮装服。","status":"approved"}
 {"cue_id":"police_unified_audio_46c9d000_037645cd_c000001","source_rev":1,"text":"多名嫌犯穿着多色西装外套和紧身连体衣。","status":"approved"}
@@ -1491,6 +1493,7 @@
 {"cue_id":"police_unified_audio_52a3a000_1b7e7bd1_c000001","source_rev":1,"text":"接到报告，爆盖附近发生了毁坏车辆。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_1be22f09_c000001","source_rev":1,"text":"接报盖尔霍恩港有噪声扰民，可能涉及我们追捕的嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_1d45d235_c000001","source_rev":1,"text":"接到报告，豪氏乳业附近发生了车辆被盗。","status":"approved"}
+{"cue_id":"police_unified_audio_53090b000_152fa146_c000001","source_rev":1,"text":"伙计！有人溜进来了。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_04680af0_c000001","source_rev":1,"text":"再次接到在南罪恶戴尔郡发生噪声扰民的报告，出警单位注意安全。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_061846f0_c000001","source_rev":1,"text":"再次接到在北凯莉郡发生毁坏财物的报告，必要时将增派单位。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_065f810f_c000001","source_rev":1,"text":"接到报告，Valentin古巴餐厅外发生了盗窃案。","status":"approved"}
@@ -1502,6 +1505,7 @@
 {"cue_id":"police_unified_audio_531af000_16a5e329_c000001","source_rev":1,"text":"4-7-2，请赶赴东南马里亚纳郡。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_1b10ac54_c000001","source_rev":1,"text":"失去目视。在绿叶林克斯的各单位，注意寻找嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_1c156e86_c000001","source_rev":1,"text":"多名嫌犯在加泰罗尼亚礁岛的一辆校车里。","status":"approved"}
+{"cue_id":"police_unified_audio_531d9c000_152fa146_c000001","source_rev":1,"text":"这边有情况！","status":"approved"}
 {"cue_id":"police_unified_audio_5399f000_0100f1fc_c000001","source_rev":1,"text":"接到来电，报告弗州木兰路上的Paul Fisher and Sons海鲜店附近发生了骚乱。","status":"approved"}
 {"cue_id":"police_unified_audio_5399f000_08dfefc1_c000001","source_rev":1,"text":"接到报告，在大围栏发生了涉及警员的绑架案。","status":"approved"}
 {"cue_id":"police_unified_audio_5399f000_0ddd9984_c000001","source_rev":1,"text":"接到报告，梅文外发生了斗殴。","status":"approved"}
@@ -1529,6 +1533,7 @@
 {"cue_id":"police_unified_audio_5507e000_1297e9f9_c000001","source_rev":1,"text":"嫌犯在Doctor Froogal内。附近各单位，从四面包围该地点。","status":"approved"}
 {"cue_id":"police_unified_audio_5507e000_13f740f8_c000001","source_rev":1,"text":"他们穿着条纹的上衣。","status":"approved"}
 {"cue_id":"police_unified_audio_5507e000_1f093b32_c000001","source_rev":1,"text":"在南罪恶戴尔郡已发现劫持案嫌犯，附近单位请前往处理。","status":"approved"}
+{"cue_id":"police_unified_audio_556ef8000_0fdbb58d_c000001","source_rev":1,"text":"嘿！有人来找Querelillo了。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_0596d2de_c000001","source_rev":1,"text":"多名嫌犯驾驶棕色轿车，向东行驶。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_07c8726d_c000001","source_rev":1,"text":"在9号路上的罪恶戴尔郡警察局有人正在开枪行凶。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_0b1b81d4_c000001","source_rev":1,"text":"正在阻断西北26号街的所有交通。","status":"approved"}
@@ -1668,6 +1673,7 @@
 {"cue_id":"police_unified_audio_5b2e2000_15f916e9_c000001","source_rev":1,"text":"她身高约5英尺0英寸，穿着带品牌标识的钓鱼马甲。","status":"approved"}
 {"cue_id":"police_unified_audio_5b2e2000_160e2d64_c000001","source_rev":1,"text":"监控在福尔图那街上的梅扎塞加意式咖啡拍到了嫌犯，取得外貌信息后将广播通报。","status":"approved"}
 {"cue_id":"police_unified_audio_5b2e2000_16960c9d_c000001","source_rev":1,"text":"接到来电，报告河湾路上的希克斯顿拖运附近发生了徒手袭击。","status":"approved"}
+{"cue_id":"police_unified_audio_5b76d9000_0bd0da80_c000001","source_rev":1,"text":"警察在赶来了。","status":"approved"}
 {"cue_id":"police_unified_audio_5b9f5000_03d7a432_c000001","source_rev":1,"text":"嫌犯在中凯莉郡驾驶一辆长途客车。","status":"approved"}
 {"cue_id":"police_unified_audio_5b9f5000_04595c9a_c000001","source_rev":1,"text":"接到报告，法院地铁站外发生了毁坏财物。","status":"approved"}
 {"cue_id":"police_unified_audio_5b9f5000_0557ba0c_c000001","source_rev":1,"text":"接到报告，布莱恩码头船厂附近发生了涉及动物的袭击。","status":"approved"}

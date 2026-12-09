@@ -860,6 +860,7 @@
 {"cue_id":"police_unified_audio_3116ed000_1895aafb_c000001","source_rev":1,"text":"276报告，嫌犯正往西跑！","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_1a7463ac_c000001","source_rev":1,"text":"569报告，目标试图……骑自行车逃跑。","status":"approved"}
 {"cue_id":"police_unified_audio_31190000_0802a9c5_c000001","source_rev":1,"text":"多名嫌犯驶离海葡萄小路，转入一条车道入口。","status":"approved"}
+{"cue_id":"police_unified_audio_315340000_0200ec0b_c000001","source_rev":1,"text":"有人在外面鬼鬼祟祟的。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_00dff586_c000001","source_rev":1,"text":"他身高约6英尺6英寸，穿着红色女式衬衫。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_074d657f_c000001","source_rev":1,"text":"接到报告，Bayview公寓外发生了车辆起火。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_094bd93e_c000001","source_rev":1,"text":"收到，4-4-0。在南罪恶戴尔郡已发现嫌犯。","status":"approved"}
@@ -1389,6 +1390,7 @@
 {"cue_id":"police_unified_audio_4d689000_1bd7e65d_c000001","source_rev":1,"text":"与4-3-9失去联络。哈姆雷特附近所有可用单位请响应。","status":"approved"}
 {"cue_id":"police_unified_audio_4d689000_1d54ee39_c000001","source_rev":1,"text":"接到报告，在海星岛发生了徒手袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_4d689000_1d5f431c_c000001","source_rev":1,"text":"收到，空中一号。在乌龟湖有抢劫正在发生。","status":"approved"}
+{"cue_id":"police_unified_audio_4da93a000_19cda8c6_c000001","source_rev":1,"text":"那我们可能有麻烦了。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_168f10f2_c000001","source_rev":1,"text":"嫌犯在珍珠区的一辆快餐车里。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_1abe1314_c000001","source_rev":1,"text":"嫌犯穿着多色高可视度反光背心和连衣裙。","status":"approved"}
 {"cue_id":"police_unified_audio_4e5af000_0131cd6b_c000001","source_rev":1,"text":"接到报告，雅各布酒馆发生了有人开枪。","status":"approved"}
@@ -1411,6 +1413,7 @@
 {"cue_id":"police_unified_audio_4ed07000_16cba045_c000001","source_rev":1,"text":"接到报告，9号路上的建筑发生了涉及动物的袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_174c5301_c000001","source_rev":1,"text":"据目击者报告，劫持案嫌犯最后出现在贝尔镇。","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_1bf00999_c000001","source_rev":1,"text":"嫌犯现在穿着卡其色T恤与束脚运动裤。","status":"approved"}
+{"cue_id":"police_unified_audio_4f1db4000_152fa146_c000001","source_rev":1,"text":"这儿有人，我来处理。","status":"approved"}
 {"cue_id":"police_unified_audio_4f4e1000_0104ce69_c000001","source_rev":1,"text":"她刚刚在东北1号街上的建筑附近。","status":"approved"}
 {"cue_id":"police_unified_audio_4f4e1000_0cb5b226_c000001","source_rev":1,"text":"6-9-5，请前往珍珠区。","status":"approved"}
 {"cue_id":"police_unified_audio_4f4e1000_101fbf77_c000001","source_rev":1,"text":"接到报告，深渊礁岛州立公园附近发生了凶杀案。","status":"approved"}
@@ -1810,6 +1813,7 @@
 {"cue_id":"police_unified_audio_648cc000_11361154_c000001","source_rev":1,"text":"下一名嫌犯是年长的亚裔女性。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_1769d3fd_c000001","source_rev":1,"text":"在华盛顿岛已发现凶杀案嫌犯，附近单位请前往处理。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_1d5bb88b_c000001","source_rev":1,"text":"多名嫌犯穿着黑色战术背心和鸡尾酒礼服。","status":"approved"}
+{"cue_id":"police_unified_audio_64adae000_152fa146_c000001","source_rev":1,"text":"嘿，这附近有人！","status":"approved"}
 {"cue_id":"police_unified_audio_65029000_018e0dc1_c000001","source_rev":1,"text":"接到公共交通乘客报警，称赤脚礁岛群发生绑架案。附近单位立即响应。","status":"approved"}
 {"cue_id":"police_unified_audio_65029000_09b61930_c000001","source_rev":1,"text":"她穿着鲜艳的开衫。","status":"approved"}
 {"cue_id":"police_unified_audio_65029000_16070ffd_c000001","source_rev":1,"text":"接报发生斗殴，报警人称受害者为一名拉丁裔女性。","status":"approved"}
@@ -1845,6 +1849,8 @@
 {"cue_id":"police_unified_audio_66672000_1a860721_c000001","source_rev":1,"text":"接到报告，西北11号小街上的商店发生了非法侵入。","status":"approved"}
 {"cue_id":"police_unified_audio_66672000_1e016f80_c000001","source_rev":1,"text":"接到报告，Hardin Road Shopping区外发生了逃犯出没。","status":"approved"}
 {"cue_id":"police_unified_audio_66672000_1e2520b5_c000001","source_rev":1,"text":"粗陋群岛附近可用单位请响应并到场协助。","status":"approved"}
+{"cue_id":"police_unified_audio_669301000_01dee5f2_c000001","source_rev":1,"text":"上面有新消息吗？","status":"approved"}
+{"cue_id":"police_unified_audio_669301000_098b9756_c000001","source_rev":1,"text":"航空组，你们上面看见什么了吗？","status":"approved"}
 {"cue_id":"police_unified_audio_669422000_0247038e_c000001","source_rev":1,"text":"调度中心，我决定收工了。我相信他们以后会露面的。","status":"approved"}
 {"cue_id":"police_unified_audio_66a8e0000_14e8667c_c000001","source_rev":1,"text":"路障把他们拦住了。我们上。","status":"approved"}
 {"cue_id":"police_unified_audio_66b481000_07c3e5bf_c000001","source_rev":1,"text":"注意，嫌疑人撞上了我们的一辆警车。","status":"approved"}
@@ -1862,6 +1868,7 @@
 {"cue_id":"police_unified_audio_66e1c000_1a9b021e_c000001","source_rev":1,"text":"多名嫌犯穿着浅灰色衬衫和鸡尾酒礼服。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_1d5f81dd_c000001","source_rev":1,"text":"接到报告，福尔图那街上的建筑发生了持械袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_1eaa0ca8_c000001","source_rev":1,"text":"好，7-3-9，你哪里受伤了？","status":"approved"}
+{"cue_id":"police_unified_audio_674b4c000_01dc9272_c000001","source_rev":1,"text":"车牌号为VC6969的粉色Pagasi车主，请去别处购物好吗？","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_008c5142_c000001","source_rev":1,"text":"仍在接到关于在孔雀湾发生非法侵入的来电。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_031032ec_c000001","source_rev":1,"text":"确认在大洋海滩已发现肇事逃逸案嫌犯。该区域各单位立即出动。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_0678d75e_c000001","source_rev":1,"text":"他们就在活力萌宠兽医所附近。","status":"approved"}

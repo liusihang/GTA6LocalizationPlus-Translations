@@ -813,6 +813,7 @@
 {"cue_id":"police_unified_audio_31902000_133aa23e_c000001","source_rev":1,"text":"嫌犯在东鲁莫科斯郡的一辆挖掘机里。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_18abefc7_c000001","source_rev":1,"text":"在马里亚纳郡已发现嫌犯，附近单位请前往处理。","status":"approved"}
 {"cue_id":"police_unified_audio_3195f9000_01e4e227_c000001","source_rev":1,"text":"调度中心，是否可以截停目标？","status":"approved"}
+{"cue_id":"police_unified_audio_3195f9000_02829c8e_c000001","source_rev":1,"text":"你们已经被四面包围了。","status":"approved"}
 {"cue_id":"police_unified_audio_3195f9000_030dc4ae_c000001","source_rev":1,"text":"交火了，小心自己人！","status":"approved"}
 {"cue_id":"police_unified_audio_3195f9000_0d9711e3_c000001","source_rev":1,"text":"马上把这个玩意开走！","status":"approved"}
 {"cue_id":"police_unified_audio_3195f9000_15e789dc_c000001","source_rev":1,"text":"最后一次警告！立刻出来！","status":"approved"}
@@ -1828,6 +1829,7 @@
 {"cue_id":"police_unified_audio_669a90000_1bae64fb_c000001","source_rev":1,"text":"嫌疑人有机枪。重复，嫌疑人持有机枪。","status":"approved"}
 {"cue_id":"police_unified_audio_669f03000_014f1a32_c000001","source_rev":1,"text":"调度中心，我不太清楚这边是什么情况，但有人擅闯监狱。","status":"approved"}
 {"cue_id":"police_unified_audio_66a391000_0b0e8ba3_c000001","source_rev":1,"text":"请注意，嫌犯正在全速狂飙。","status":"approved"}
+{"cue_id":"police_unified_audio_66a78b000_0af78cd1_c000001","source_rev":1,"text":"航空组，盯紧目标！我们地面跟不上了！","status":"approved"}
 {"cue_id":"police_unified_audio_66aff8000_06750ad3_c000001","source_rev":1,"text":"车辆严重受损，但还在行驶。","status":"approved"}
 {"cue_id":"police_unified_audio_66b481000_0e084088_c000001","source_rev":1,"text":"我他妈不知道他们跑哪儿去了。","status":"approved"}
 {"cue_id":"police_unified_audio_66b94f000_055c0b1b_c000001","source_rev":1,"text":"注意水面，嫌疑人要下水了。","status":"approved"}

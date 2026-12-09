@@ -884,6 +884,7 @@
 {"cue_id":"police_unified_audio_30a924000_17b122b1_c000001","source_rev":1,"text":"你听说昨晚市中心那个单身派对了吗？有人把保镖的脸都给啃了。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_18c34db8_c000001","source_rev":1,"text":"你有没有觉得后面那个人很奇怪？要不要找他聊聊？","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1baf48ae_c000001","source_rev":1,"text":"喂！现在就掉头！这里不安全！","status":"approved"}
+{"cue_id":"police_unified_audio_30ed72000_18f2cd75_c000001","source_rev":1,"text":"这附近有人吗？","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_131d4991_c000001","source_rev":1,"text":"569报告，现场有一名死者。","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_19c8f9aa_c000001","source_rev":1,"text":"你得马上离开。","status":"approved"}
 {"cue_id":"police_unified_audio_3116ed000_1c935261_c000001","source_rev":1,"text":"569报告，目标似乎在一辆载具里。","status":"approved"}
@@ -1312,6 +1313,7 @@
 {"cue_id":"police_unified_audio_46c9d000_124cc1f3_c000001","source_rev":1,"text":"仍在接到关于在里亚托群岛发生纵火的来电。","status":"approved"}
 {"cue_id":"police_unified_audio_46c9d000_13337df5_c000001","source_rev":1,"text":"接到来电，报告西南4号街上的血寨之声录音室外发生了车辆被盗。","status":"approved"}
 {"cue_id":"police_unified_audio_46c9d000_1759d4b5_c000001","source_rev":1,"text":"接到报告，傍湾区阁楼公寓发生了骚乱。","status":"approved"}
+{"cue_id":"police_unified_audio_46d246000_0e400b1b_c000001","source_rev":1,"text":"胆小鬼跑了。","status":"approved"}
 {"cue_id":"police_unified_audio_47427000_023232ef_c000001","source_rev":1,"text":"她身高约5英尺10英寸，穿着条纹的胸罩。","status":"approved"}
 {"cue_id":"police_unified_audio_47427000_06e5a141_c000001","source_rev":1,"text":"接报临港大街上的海滩玫瑰公寓附近发生重大抢劫案。","status":"approved"}
 {"cue_id":"police_unified_audio_47427000_0764c3e0_c000001","source_rev":1,"text":"多名嫌犯现在乘坐定制改装的改装车，向东行驶。","status":"approved"}
@@ -1562,6 +1564,7 @@
 {"cue_id":"police_unified_audio_566eb000_1a595f26_c000001","source_rev":1,"text":"4-7-6，请赶赴翡翠泉。","status":"approved"}
 {"cue_id":"police_unified_audio_566eb000_1df98bca_c000001","source_rev":1,"text":"再次接到在米尔波特发生肇事逃逸案的报告，必要时将增派单位。","status":"approved"}
 {"cue_id":"police_unified_audio_566eb000_1e61a9b5_c000001","source_rev":1,"text":"接到报告，折返点附近可能有恐怖活动。附近单位请前往处理。","status":"approved"}
+{"cue_id":"police_unified_audio_56c521000_0200ec0b_c000001","source_rev":1,"text":"外头有几个蠢货。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_0039f1cf_c000001","source_rev":1,"text":"接到来电，报告在西南马里亚纳郡有持械嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_055f4d3d_c000001","source_rev":1,"text":"接到报告，黑熊咖啡厅外发生了枪击案。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_0851f4f5_c000001","source_rev":1,"text":"在德雷珀岛所有可用单位前往波南萨的卡特矿业公司，接报有枪声。","status":"approved"}
@@ -1703,6 +1706,7 @@
 {"cue_id":"police_unified_audio_5c906000_14fa7672_c000001","source_rev":1,"text":"接到报告，葡萄街上的餐厅发生了盗窃机动车。","status":"approved"}
 {"cue_id":"police_unified_audio_5c906000_15867a1e_c000001","source_rev":1,"text":"接到报告，安娜贝尔酒店与套房附近发生了涉及动物的袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_5c906000_1d151362_c000001","source_rev":1,"text":"多名嫌犯上穿做旧的救生衣，下穿西裤。","status":"approved"}
+{"cue_id":"police_unified_audio_5c9d94000_0bd0da80_c000001","source_rev":1,"text":"嘿，那帮人在来的路上了！","status":"approved"}
 {"cue_id":"police_unified_audio_5d075000_033be8cd_c000001","source_rev":1,"text":"在西风群岛的建筑群处的监控线索中断，录像已被毁掉。","status":"approved"}
 {"cue_id":"police_unified_audio_5d075000_06dcda11_c000001","source_rev":1,"text":"接到报告，萨布罗萨湖发生了涉及动物的袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_5d075000_103de2bf_c000001","source_rev":1,"text":"他们刚刚驶离西北7号大街，转入一处停车场。","status":"approved"}
@@ -1711,6 +1715,7 @@
 {"cue_id":"police_unified_audio_5d075000_14cbeafb_c000001","source_rev":1,"text":"接报35号路上的联合糖晶糖厂附近发生纵火案。","status":"approved"}
 {"cue_id":"police_unified_audio_5d075000_18f6518a_c000001","source_rev":1,"text":"各单位注意，在格里森已目视确认恶意破坏案嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_5d075000_1d9ea6ed_c000001","source_rev":1,"text":"各单位注意，有报警人报告在西北马里亚纳郡发生枪击。","status":"approved"}
+{"cue_id":"police_unified_audio_5d2e62000_0fdbb58d_c000001","source_rev":1,"text":"有人过来了，带着武器。","status":"approved"}
 {"cue_id":"police_unified_audio_5d7d8000_064e0d7b_c000001","source_rev":1,"text":"接报埃斯卡莱拉街上的Harper公寓外发生噪声扰民。","status":"approved"}
 {"cue_id":"police_unified_audio_5d7d8000_066b45ec_c000001","source_rev":1,"text":"接到来电，报告青年大道上的马林车行外发生了恶意破坏。","status":"approved"}
 {"cue_id":"police_unified_audio_5d7d8000_07805a51_c000001","source_rev":1,"text":"请注意，正在北边大街及相邻街道建立封锁。","status":"approved"}
@@ -1910,6 +1915,7 @@
 {"cue_id":"police_unified_audio_66e1c000_1c1b6f19_c000001","source_rev":1,"text":"接到报告，扣扳机帮在葡萄街与大西洋大街之间的车库涉及涉及警员的肇事逃逸案。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_1f02dac2_c000001","source_rev":1,"text":"请注意，各单位正在鬼头刀街实施交通封锁。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_1f8816b5_c000001","source_rev":1,"text":"他们就在螃蟹街上的商店附近。","status":"approved"}
+{"cue_id":"police_unified_audio_674b4c000_1395f5e5_c000001","source_rev":1,"text":"请Gonzalez先生到咨询台。Gonzalez太太在这里，而且全副武装。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_08406b6c_c000001","source_rev":1,"text":"闭路电视在塔拉罗科湖的公园处发现嫌犯，马上通报她的外观描述。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_0bc44bb4_c000001","source_rev":1,"text":"接到报告，八月山农场附近发生了亵渎尸体。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_181056c1_c000001","source_rev":1,"text":"接到报告，哈姆雷特典当行发生了恶意破坏。","status":"approved"}

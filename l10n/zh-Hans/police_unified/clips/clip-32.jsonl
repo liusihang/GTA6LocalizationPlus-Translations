@@ -1313,6 +1313,7 @@
 {"cue_id":"police_unified_audio_43991d000_02eba0fd_c000001","source_rev":1,"text":"安全！","status":"approved"}
 {"cue_id":"police_unified_audio_43991d000_079f5bc5_c000001","source_rev":1,"text":"调度中心，我的车刚被抢了。","status":"approved"}
 {"cue_id":"police_unified_audio_43991d000_0de0ea2b_c000001","source_rev":1,"text":"立刻放下！","status":"approved"}
+{"cue_id":"police_unified_audio_43e31b000_0b785a32_c000001","source_rev":1,"text":"嘿，这里有人闯入。","status":"approved"}
 {"cue_id":"police_unified_audio_43f6a2000_0ca42d20_c000001","source_rev":1,"text":"313呼叫。呃，有人跑了。我这儿有人逃跑。","status":"approved"}
 {"cue_id":"police_unified_audio_43fd5000_04bb397c_c000001","source_rev":1,"text":"接报格里塞特大街上的哈姆雷特旧衣店外发生危险驾驶。","status":"approved"}
 {"cue_id":"police_unified_audio_43fd5000_0b011418_c000001","source_rev":1,"text":"他们身高约5英尺4英寸，穿着浅灰色袍子。","status":"approved"}
@@ -1622,10 +1623,12 @@
 {"cue_id":"police_unified_audio_55f6b000_193667da_c000001","source_rev":1,"text":"在西南马里亚纳郡发现劫持案嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_1aa1abcd_c000001","source_rev":1,"text":"接到报告，格雷丝大街上的诊所发生了毁坏财物。","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_1f6a20b4_c000001","source_rev":1,"text":"监控在格里森的铁路编组站处拍到了多名嫌犯，取得外貌信息后将广播通报。","status":"approved"}
+{"cue_id":"police_unified_audio_560292000_152fa146_c000001","source_rev":1,"text":"后头有个婊子！","status":"approved"}
 {"cue_id":"police_unified_audio_566eb000_045de0bc_c000001","source_rev":1,"text":"他们身高约6英尺4英寸，穿着多色消防服外套。","status":"approved"}
 {"cue_id":"police_unified_audio_566eb000_07aa121d_c000001","source_rev":1,"text":"接到报告，RON石油发生了徒手袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_566eb000_0e30fedf_c000001","source_rev":1,"text":"接到报告，晚宁沙地警察局外发生了骚乱。","status":"approved"}
 {"cue_id":"police_unified_audio_566eb000_1bd0edd3_c000001","source_rev":1,"text":"在中伦纳德郡发现逃犯，附近空闲单位请重新展开追捕。","status":"approved"}
+{"cue_id":"police_unified_audio_56784c000_152fa146_c000001","source_rev":1,"text":"嘿！有个狗娘养的跑到后头来了！","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_028afad1_c000001","source_rev":1,"text":"西南9号街可能发生袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_09692772_c000001","source_rev":1,"text":"接到报告，天堂出租车外发生了骚乱。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_0ccb8104_c000001","source_rev":1,"text":"湖林路可能发生重大抢劫。","status":"approved"}
@@ -1739,6 +1742,7 @@
 {"cue_id":"police_unified_audio_5ab2e000_0e56e414_c000001","source_rev":1,"text":"接报404号路上的亨德森医疗中心发生亵渎尸体。","status":"approved"}
 {"cue_id":"police_unified_audio_5ab2e000_10deb434_c000001","source_rev":1,"text":"在卡普里发现擅闯嫌犯。各单位务必格外小心，支援正在赶来。","status":"approved"}
 {"cue_id":"police_unified_audio_5ab2e000_19cf25eb_c000001","source_rev":1,"text":"他们穿着棕色印花裹身连衣裙。","status":"approved"}
+{"cue_id":"police_unified_audio_5ac4f9000_0fdbb58d_c000001","source_rev":1,"text":"嘿，有人过来了，看着像带了枪。","status":"approved"}
 {"cue_id":"police_unified_audio_5ad371000_015e5de4_c000001","source_rev":1,"text":"不！不！","status":"approved"}
 {"cue_id":"police_unified_audio_5ad371000_123c27ce_c000001","source_rev":1,"text":"嫌犯要上载具！","status":"approved"}
 {"cue_id":"police_unified_audio_5ae3e0000_108b4ed7_c000001","source_rev":1,"text":"我们得有个应对这种破事的程序。","status":"approved"}

@@ -898,6 +898,7 @@
 {"cue_id":"police_unified_audio_31190000_0686a8bf_c000001","source_rev":1,"text":"接到来电，报告西南3号大街上的Granger Palm苗圃附近发生了噪声扰民。","status":"approved"}
 {"cue_id":"police_unified_audio_31190000_0a9abcd8_c000001","source_rev":1,"text":"接到公共交通乘客报警，称马里亚纳郡发生袭击案。附近单位立即响应。","status":"approved"}
 {"cue_id":"police_unified_audio_31190000_0f032d7c_c000001","source_rev":1,"text":"嫌犯现在穿着多色衬衫和裹身连衣裙。","status":"approved"}
+{"cue_id":"police_unified_audio_315340000_16fd8986_c000001","source_rev":1,"text":"喂，操，我们这边有人。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_055be7bd_c000001","source_rev":1,"text":"已发现恶意破坏案嫌犯，正派遣所有可用力量前往道尔顿岛。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_082bb517_c000001","source_rev":1,"text":"在西风群岛的诊所处可能发生枪击。","status":"approved"}
 {"cue_id":"police_unified_audio_31902000_0de25213_c000001","source_rev":1,"text":"在Harper公寓附近发现多名嫌犯。所有空闲单位建立外围封锁，将其困住。","status":"approved"}
@@ -1453,6 +1454,7 @@
 {"cue_id":"police_unified_audio_4ed07000_15d4f8c6_c000001","source_rev":1,"text":"仍在接到关于在穿城区发生车辆起火的来电。","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_1ac81734_c000001","source_rev":1,"text":"接报礁石街上的一站酒行附近发生损坏车辆。","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_1c9510c8_c000001","source_rev":1,"text":"联合路可能发生损坏车辆。","status":"approved"}
+{"cue_id":"police_unified_audio_4efad1000_152fa146_c000001","source_rev":1,"text":"嘿，这儿有火！","status":"approved"}
 {"cue_id":"police_unified_audio_4f4e1000_10e0e253_c000001","source_rev":1,"text":"多名嫌犯上穿金色消防服外套，下穿休闲裤。","status":"approved"}
 {"cue_id":"police_unified_audio_4f4e1000_14482bfa_c000001","source_rev":1,"text":"在东鲁莫科斯郡发现枪击案嫌犯，各单位请立即前往，嫌犯被视为公共安全威胁。","status":"approved"}
 {"cue_id":"police_unified_audio_4fc8b000_046baa53_c000001","source_rev":1,"text":"收到，4-8-4。在大西洋岛有抢劫正在发生。","status":"approved"}
@@ -1490,16 +1492,19 @@
 {"cue_id":"police_unified_audio_5133e000_102a03f0_c000001","source_rev":1,"text":"嫌犯现在穿着亮红色上衣和连体内衣。","status":"approved"}
 {"cue_id":"police_unified_audio_5133e000_123779ea_c000001","source_rev":1,"text":"接到报告，瓜迪亚兄弟在大西洋大街上的海牛汽车旅馆涉及徒手袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_5133e000_14c3d5d9_c000001","source_rev":1,"text":"西罗亚尔街可能发生扰乱治安。","status":"approved"}
+{"cue_id":"police_unified_audio_519b80000_152fa146_c000001","source_rev":1,"text":"嘿，有陌生人来了！","status":"approved"}
 {"cue_id":"police_unified_audio_51afa000_021b725a_c000001","source_rev":1,"text":"多名嫌犯在兰托礁岛的一辆灵车里。","status":"approved"}
 {"cue_id":"police_unified_audio_51afa000_08432643_c000001","source_rev":1,"text":"接到报告，黑蛾帮在西南13号街上的亮晶电子公司涉及逃犯出没。","status":"approved"}
 {"cue_id":"police_unified_audio_51afa000_0e9e5458_c000001","source_rev":1,"text":"她身高约6英尺6英寸，穿着亮红色披肩。","status":"approved"}
 {"cue_id":"police_unified_audio_51afa000_1c6935f1_c000001","source_rev":1,"text":"他们刚刚在葡萄街上的酒店附近。","status":"approved"}
 {"cue_id":"police_unified_audio_51afa000_1d159048_c000001","source_rev":1,"text":"在鲨齿岛的车库处的监控线索中断，录像已被毁掉。","status":"approved"}
 {"cue_id":"police_unified_audio_51afa000_1ea852d4_c000001","source_rev":1,"text":"闭路电视在安柏西亚的工业厂房处发现多名嫌犯，马上通报他们的外观描述。","status":"approved"}
+{"cue_id":"police_unified_audio_51b2db000_0200ec0b_c000001","source_rev":1,"text":"我看到人了。","status":"approved"}
 {"cue_id":"police_unified_audio_5228b000_0918d8a3_c000001","source_rev":1,"text":"维奥拉街可能发生噪声扰民。","status":"approved"}
 {"cue_id":"police_unified_audio_5228b000_1530b35d_c000001","source_rev":1,"text":"嫌犯穿着绿色马甲和连体短裤装。","status":"approved"}
 {"cue_id":"police_unified_audio_5228b000_1da16521_c000001","source_rev":1,"text":"在南区发现酒驾嫌犯。各单位务必格外小心，军方支援正在赶来。","status":"approved"}
 {"cue_id":"police_unified_audio_5228b000_1ed79ffb_c000001","source_rev":1,"text":"接到报告，瓜迪亚兄弟在栗子车道上的磨坊站雷达基地涉及盗窃机动车。","status":"approved"}
+{"cue_id":"police_unified_audio_52a1a3000_19cda8c6_c000001","source_rev":1,"text":"这儿有情况。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_000180de_c000001","source_rev":1,"text":"接报120号路上的格里芬靶场发生亵渎尸体。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_0327f2f4_c000001","source_rev":1,"text":"在凯莉郡发现袭击案嫌犯。各单位务必格外小心，支援正在赶来。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_088bead6_c000001","source_rev":1,"text":"接到报告，罪恶城机场村地铁站附近发生了枪击案。","status":"approved"}
@@ -1751,6 +1756,7 @@
 {"cue_id":"police_unified_audio_5e6bb000_0e336b26_c000001","source_rev":1,"text":"在哈姆雷特可能有恶意破坏案嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_5e6bb000_12610f3d_c000001","source_rev":1,"text":"接报长船车道上的Sea Brisket烧烤店发生恶意破坏。","status":"approved"}
 {"cue_id":"police_unified_audio_5e6bb000_1f3df685_c000001","source_rev":1,"text":"嫌犯现在上穿石洗做旧的战术背心，下穿束脚运动裤。","status":"approved"}
+{"cue_id":"police_unified_audio_5e800e000_0bd0da80_c000001","source_rev":1,"text":"警察正往我们这儿来！","status":"approved"}
 {"cue_id":"police_unified_audio_5ee32000_02ebba8d_c000001","source_rev":1,"text":"接到报告，Powell's Construction and Lumber用品供应附近发生了逃犯出没。","status":"approved"}
 {"cue_id":"police_unified_audio_5ee32000_037762d7_c000001","source_rev":1,"text":"接到报告，葡萄街上的商店发生了损坏车辆。","status":"approved"}
 {"cue_id":"police_unified_audio_5ee32000_0e283e6a_c000001","source_rev":1,"text":"接到报告，临港大街上的银行发生了重大抢劫案。","status":"approved"}
@@ -1795,6 +1801,7 @@
 {"cue_id":"police_unified_audio_61410000_117ca6c4_c000001","source_rev":1,"text":"接报左舷小路上的大洋海滩的The Haymarket外发生重大抢劫案。","status":"approved"}
 {"cue_id":"police_unified_audio_61410000_171e11c6_c000001","source_rev":1,"text":"接报木兰路上的甜蜜泰勒农场发生非法侵入。","status":"approved"}
 {"cue_id":"police_unified_audio_61410000_1b87a245_c000001","source_rev":1,"text":"嫌犯在东巴克利车道附近发生碰撞。","status":"approved"}
+{"cue_id":"police_unified_audio_617a55000_152fa146_c000001","source_rev":1,"text":"嘿！这后面有人！","status":"approved"}
 {"cue_id":"police_unified_audio_618d81000_0100b71b_c000001","source_rev":1,"text":"射他！","status":"approved"}
 {"cue_id":"police_unified_audio_618d81000_1842eaa3_c000001","source_rev":1,"text":"574报告，嫌犯要跑了！","status":"approved"}
 {"cue_id":"police_unified_audio_618d81000_1ede9a7f_c000001","source_rev":1,"text":"啊......行吧！","status":"approved"}
@@ -1828,6 +1835,7 @@
 {"cue_id":"police_unified_audio_6399b000_12aeac57_c000001","source_rev":1,"text":"接到报告，东南3号街上的酒店发生了涉及警员的绑架案。","status":"approved"}
 {"cue_id":"police_unified_audio_6399b000_1989bcc8_c000001","source_rev":1,"text":"他们身高约6英尺2英寸，穿着做旧的圆领上衣。","status":"approved"}
 {"cue_id":"police_unified_audio_6399b000_1c313ce8_c000001","source_rev":1,"text":"接到来电，报告西南4号街上的好味手卷外发生了骚乱。","status":"approved"}
+{"cue_id":"police_unified_audio_63ecf0000_0fdbb58d_c000001","source_rev":1,"text":"武装嫌疑人正在靠近，注意观察。","status":"approved"}
 {"cue_id":"police_unified_audio_64131000_017b0365_c000001","source_rev":1,"text":"嫌犯现在上穿蓝色胸罩，下穿细带丁字裤。","status":"approved"}
 {"cue_id":"police_unified_audio_64131000_0374caeb_c000001","source_rev":1,"text":"在波南萨可能有趁乱抢劫案嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_64131000_03917d9f_c000001","source_rev":1,"text":"接到报告，120号路上的晚宁沙地的常青商场有身份不明的狙击手。","status":"approved"}
@@ -1869,6 +1877,7 @@
 {"cue_id":"police_unified_audio_669422000_0397fe9a_c000001","source_rev":1,"text":"各单位，嫌犯持有武器，非常危险。","status":"approved"}
 {"cue_id":"police_unified_audio_669a90000_04ed655c_c000001","source_rev":1,"text":"调度中心，嫌疑人正驾车向北行驶。","status":"approved"}
 {"cue_id":"police_unified_audio_669f03000_12f86ad6_c000001","source_rev":1,"text":"妈的！嫌疑人要从我们这儿冲过去了。","status":"approved"}
+{"cue_id":"police_unified_audio_66a78b000_041a2f08_c000001","source_rev":1,"text":"航空组，收到，正在靠近！","status":"approved"}
 {"cue_id":"police_unified_audio_66aff8000_01350750_c000001","source_rev":1,"text":"操！操！操！操！他们没有减速！","status":"approved"}
 {"cue_id":"police_unified_audio_66c32e000_009ceac9_c000001","source_rev":1,"text":"调度中心，我们得上前打爆他们的轮胎。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_00442843_c000001","source_rev":1,"text":"接到报告，寇特联帮在青年大道上的卡玛德文社区中心涉及噪声扰民。","status":"approved"}

@@ -1358,6 +1358,8 @@
 {"cue_id":"police_unified_audio_4e5af000_0a534caf_c000001","source_rev":1,"text":"在马隆礁岛的各单位注意，接到袭击报告。受害者是一名亚裔女性，嫌犯仍在逃。","status":"approved"}
 {"cue_id":"police_unified_audio_4e5af000_10e3ab6d_c000001","source_rev":1,"text":"8-6-8正赶往丰饶礁岛群支援。","status":"approved"}
 {"cue_id":"police_unified_audio_4e5af000_1c037c82_c000001","source_rev":1,"text":"收到，6-4-1。在海盗礁岛发现兽迷。","status":"approved"}
+{"cue_id":"police_unified_audio_4eadbc000_152fa146_c000001","source_rev":1,"text":"嘿，这儿有人！","status":"approved"}
+{"cue_id":"police_unified_audio_4ec000000_0bd0da80_c000001","source_rev":1,"text":"嘿，谁告的密？直升机来了！","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_02eb4efc_c000001","source_rev":1,"text":"接到报告，微微素食熟食与烘焙店附近可能有恐怖活动。附近单位请前往处理。","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_04b89313_c000001","source_rev":1,"text":"接到来电，报告克罗基特道上的帅披附近发生了涉及警员的肇事逃逸案。","status":"approved"}
 {"cue_id":"police_unified_audio_4ed07000_04d286a7_c000001","source_rev":1,"text":"接报97号路上的罪恶戴尔郡消防救援站35号附近发生恐吓。","status":"approved"}
@@ -1660,6 +1662,7 @@
 {"cue_id":"police_unified_audio_5ee32000_0faed775_c000001","source_rev":1,"text":"与3-4-6失去联络。鹈鹕谷附近所有可用单位请响应。","status":"approved"}
 {"cue_id":"police_unified_audio_5ee32000_12212abd_c000001","source_rev":1,"text":"篦鹭小路可能发生盗窃机动车。","status":"approved"}
 {"cue_id":"police_unified_audio_5ee32000_1952c7f3_c000001","source_rev":1,"text":"接报东巴克利车道上的美烘咖啡公司附近发生重大抢劫案。","status":"approved"}
+{"cue_id":"police_unified_audio_5eef2b000_0bd0da80_c000001","source_rev":1,"text":"谁告的密？条子来了！","status":"approved"}
 {"cue_id":"police_unified_audio_5f5bc000_0141f6d9_c000001","source_rev":1,"text":"报告表明，车辆为1980年代菲斯特宇航。","status":"approved"}
 {"cue_id":"police_unified_audio_5f5bc000_02fd17fb_c000001","source_rev":1,"text":"在东南马里亚纳郡的各单位注意，接到袭击报告。受害者是一名混血男性，嫌犯仍在逃。","status":"approved"}
 {"cue_id":"police_unified_audio_5f5bc000_0b1b0498_c000001","source_rev":1,"text":"需要在Voyages航运周围建立封锁线。","status":"approved"}
@@ -1785,10 +1788,12 @@
 {"cue_id":"police_unified_audio_64131000_0cfc9df7_c000001","source_rev":1,"text":"接报35号路上的戴夫快休外发生毁坏车辆。","status":"approved"}
 {"cue_id":"police_unified_audio_64131000_12736819_c000001","source_rev":1,"text":"多名嫌犯上穿深蓝色Polo衫，下穿田径短裤。","status":"approved"}
 {"cue_id":"police_unified_audio_64131000_1786bae9_c000001","source_rev":1,"text":"第一名嫌犯是亚裔女性，体型肥胖。","status":"approved"}
+{"cue_id":"police_unified_audio_646ef2000_19cda8c6_c000001","source_rev":1,"text":"嘿，这边有麻烦。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_04ab9912_c000001","source_rev":1,"text":"他身高约6英尺7英寸，穿着亮橙色女式衬衫。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_0f7a27fb_c000001","source_rev":1,"text":"各单位注意，他们现已换穿鸡尾酒礼服。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_1346a1f4_c000001","source_rev":1,"text":"好的，3-6-7。集中注意力。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_17bf6452_c000001","source_rev":1,"text":"接报70号路上的麦基特里克农场发生涉及警员的肇事逃逸案。","status":"approved"}
+{"cue_id":"police_unified_audio_64e467000_0bd0da80_c000001","source_rev":1,"text":"有人报警了，警察正在赶来。","status":"approved"}
 {"cue_id":"police_unified_audio_65029000_03beb7d6_c000001","source_rev":1,"text":"收到，5-2-4。确认发现兽迷。","status":"approved"}
 {"cue_id":"police_unified_audio_65029000_096b65f6_c000001","source_rev":1,"text":"在波南萨发现劫车案嫌犯，附近空闲单位请重新展开追捕。","status":"approved"}
 {"cue_id":"police_unified_audio_65029000_110ec7cd_c000001","source_rev":1,"text":"多名嫌犯穿着蓝色机车夹克和鸡尾酒礼服。","status":"approved"}

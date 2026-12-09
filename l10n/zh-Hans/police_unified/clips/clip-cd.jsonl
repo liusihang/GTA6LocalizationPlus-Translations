@@ -940,6 +940,7 @@
 {"cue_id":"police_unified_audio_345db000_0e403fd7_c000001","source_rev":1,"text":"最后看见多名嫌犯戴着一顶空顶帽。","status":"approved"}
 {"cue_id":"police_unified_audio_345db000_0e4cba37_c000001","source_rev":1,"text":"收到，8-8-5。塔拉罗科湖附近增援单位注意，有抢劫正在发生，请前往处置。","status":"approved"}
 {"cue_id":"police_unified_audio_345db000_1b8d6a3f_c000001","source_rev":1,"text":"收到，空中一号。在华盛顿海滩有抢劫正在发生。","status":"approved"}
+{"cue_id":"police_unified_audio_34acb4000_0b34e403_c000001","source_rev":1,"text":"哥们，我现在就需要支援。","status":"approved"}
 {"cue_id":"police_unified_audio_34d54000_064b8646_c000001","source_rev":1,"text":"她身高约5英尺5英寸，穿着深红色胸罩。","status":"approved"}
 {"cue_id":"police_unified_audio_34d54000_0ae6d02a_c000001","source_rev":1,"text":"她身高约5英尺9英寸，穿着做旧的牛仔夹克。","status":"approved"}
 {"cue_id":"police_unified_audio_34d54000_0fa9d46f_c000001","source_rev":1,"text":"他身高约5英尺0英寸，穿着灰色长上衣。","status":"approved"}
@@ -1415,6 +1416,7 @@
 {"cue_id":"police_unified_audio_4de0b000_1686ad33_c000001","source_rev":1,"text":"在大鹅礁岛发现劫车案嫌犯，空闲单位小心前往。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_18391a6e_c000001","source_rev":1,"text":"多名嫌犯从草地鹨路进入停车库后，追捕单位失去目视。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_1eff4cc7_c000001","source_rev":1,"text":"在鲁莫科斯郡北部发现恶意破坏案嫌犯。","status":"approved"}
+{"cue_id":"police_unified_audio_4e2738000_19cda8c6_c000001","source_rev":1,"text":"哎哟，有情况。","status":"approved"}
 {"cue_id":"police_unified_audio_4e5af000_029215b2_c000001","source_rev":1,"text":"接报长船车道上的鱼钩佬鱼饵店外发生绑架案。","status":"approved"}
 {"cue_id":"police_unified_audio_4e5af000_061dbabe_c000001","source_rev":1,"text":"接到报告，瓜迪亚兄弟在美国70号公路上的安柏西亚畜牧农场涉及趁乱抢劫。","status":"approved"}
 {"cue_id":"police_unified_audio_4e5af000_14adbb12_c000001","source_rev":1,"text":"接到报告，勒罗伊小店附近发生了抢劫案。","status":"approved"}
@@ -1496,6 +1498,7 @@
 {"cue_id":"police_unified_audio_531af000_1bae228d_c000001","source_rev":1,"text":"正在阻断塔拉罗科湖路的所有交通。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_1f2e9ec1_c000001","source_rev":1,"text":"嫌犯现在上穿亮绿色帽衫，下穿丁字裤。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_1f6674f0_c000001","source_rev":1,"text":"她身高约5英尺2英寸，穿着带品牌标识的机车马甲。","status":"approved"}
+{"cue_id":"police_unified_audio_531d9c000_0fdbb58d_c000001","source_rev":1,"text":"都警醒点，好吗？这儿有个不好惹的。","status":"approved"}
 {"cue_id":"police_unified_audio_5399f000_092f0aa2_c000001","source_rev":1,"text":"消防员正在被派往海星岛。","status":"approved"}
 {"cue_id":"police_unified_audio_5399f000_10a033ec_c000001","source_rev":1,"text":"在西南马里亚纳郡发现多名嫌犯，附近单位请前往处理。","status":"approved"}
 {"cue_id":"police_unified_audio_5399f000_10a2a6e7_c000001","source_rev":1,"text":"弗州木兰路上的The雷奥奈达Brewing公司可能发生枪击。","status":"approved"}
@@ -1528,6 +1531,8 @@
 {"cue_id":"police_unified_audio_557f1000_0c87c680_c000001","source_rev":1,"text":"冈维勒小路可能发生肇事逃逸。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_0ca37f9c_c000001","source_rev":1,"text":"多名嫌犯上穿亮橙色束身衣，下穿丁字裤。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_1e088ae4_c000001","source_rev":1,"text":"接报岩枫大街上的罗拉酒吧附近发生亵渎尸体。","status":"approved"}
+{"cue_id":"police_unified_audio_559eb9000_19cda8c6_c000001","source_rev":1,"text":"嘿，他妈的出事了。","status":"approved"}
+{"cue_id":"police_unified_audio_55f313000_0fdbb58d_c000001","source_rev":1,"text":"嘿，有人气势汹汹地过来了？","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_023094b6_c000001","source_rev":1,"text":"多名嫌犯上穿亮黄色高可视度反光背心，下穿西裤。","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_04329446_c000001","source_rev":1,"text":"他们身高约6英尺5英寸，穿着深银色钓鱼马甲。","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_05c6c589_c000001","source_rev":1,"text":"接报西南6号大街上的佳品船舶深度清洁发生非法侵入。","status":"approved"}

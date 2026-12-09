@@ -1031,6 +1031,7 @@
 {"cue_id":"police_unified_audio_3bef5000_10ece25b_c000001","source_rev":1,"text":"接到报告，雅各布酒馆附近发生了持械袭击。","status":"approved"}
 {"cue_id":"police_unified_audio_3bef5000_1270c798_c000001","source_rev":1,"text":"多名嫌犯上穿白色上衣，下穿裤袜。","status":"approved"}
 {"cue_id":"police_unified_audio_3bef5000_1e1b266b_c000001","source_rev":1,"text":"接报多名嫌犯驾驶深色卡车，向西行驶。","status":"approved"}
+{"cue_id":"police_unified_audio_3c3d3b000_01cb103d_c000001","source_rev":1,"text":"啊，能来人支援一下吗？有个傻逼在闹事。","status":"approved"}
 {"cue_id":"police_unified_audio_3c686000_00d7e4b4_c000001","source_rev":1,"text":"接到报告，Safe Hands Commercial仓储发生了有人开枪。","status":"approved"}
 {"cue_id":"police_unified_audio_3c686000_053723dd_c000001","source_rev":1,"text":"在葛洛丽亚纳礁岛发现酒驾嫌犯。各单位务必格外小心，军方支援正在赶来。","status":"approved"}
 {"cue_id":"police_unified_audio_3c686000_0fd49e0b_c000001","source_rev":1,"text":"在华盛顿岛的酒吧处有人正在开枪行凶。","status":"approved"}
@@ -1380,6 +1381,7 @@
 {"cue_id":"police_unified_audio_4d689000_154d1394_c000001","source_rev":1,"text":"南康宁翰车道上的里米尼商场触发了安保系统。","status":"approved"}
 {"cue_id":"police_unified_audio_4d689000_18f361b5_c000001","source_rev":1,"text":"接报大西洋大街上的全福银行附近发生入室盗窃。","status":"approved"}
 {"cue_id":"police_unified_audio_4d689000_1a756e50_c000001","source_rev":1,"text":"马隆礁岛附近各单位注意，再次接到劫车案的报告，请前往处置。","status":"approved"}
+{"cue_id":"police_unified_audio_4da93a000_0fdbb58d_c000001","source_rev":1,"text":"哟，有人身上带着枪。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_10433760_c000001","source_rev":1,"text":"在庞马尔岛的各单位，嫌犯已离开该区域，继续追捕。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_123e6977_c000001","source_rev":1,"text":"已发现嫌犯，当前位置：沃克斯曼岛。","status":"approved"}
 {"cue_id":"police_unified_audio_4de0b000_163b4913_c000001","source_rev":1,"text":"一辆押运装甲车被盗，最后出现于东罗亚尔街上的雷奥奈达高点附近。","status":"approved"}
@@ -1507,6 +1509,7 @@
 {"cue_id":"police_unified_audio_557f1000_18f99cb1_c000001","source_rev":1,"text":"收到，7-1-2。在理查德倍邦州立公园已发现嫌犯。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_1b297a10_c000001","source_rev":1,"text":"再次接到在鲁莫科斯郡发生凶杀案的报告，必要时将增派单位。","status":"approved"}
 {"cue_id":"police_unified_audio_557f1000_1edfa3ee_c000001","source_rev":1,"text":"接到报告，在海德岛发生了危险驾驶。","status":"approved"}
+{"cue_id":"police_unified_audio_559309000_152fa146_c000001","source_rev":1,"text":"不，这儿有个狗娘养的！","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_02fd7548_c000001","source_rev":1,"text":"她刚刚在格伦伍德大街上的商店附近。","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_03c6771b_c000001","source_rev":1,"text":"接报北边大街上的沃石豪斯外发生车辆被盗。","status":"approved"}
 {"cue_id":"police_unified_audio_55f6b000_1c7724ce_c000001","source_rev":1,"text":"接到报告，郁马卷饼附近发生了非法侵入。","status":"approved"}
@@ -1888,6 +1891,7 @@
 {"cue_id":"police_unified_audio_66e1c000_10a5a572_c000001","source_rev":1,"text":"接报南康宁翰车道上的伍德哈奇附近发生入室盗窃。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_151f0ea4_c000001","source_rev":1,"text":"又有数名来电者报告，在鲁莫科斯郡中部发生了银行抢劫案。","status":"approved"}
 {"cue_id":"police_unified_audio_66e1c000_19db7f65_c000001","source_rev":1,"text":"接到报告，艾米利欧汽车中心食品商店外发生了骚乱。","status":"approved"}
+{"cue_id":"police_unified_audio_67595e000_00b4eba9_c000001","source_rev":1,"text":"Wildlands 的游客们，不管你觉得自己有多娇小，都请不要试图骑火烈鸟。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_04665eb4_c000001","source_rev":1,"text":"嫌犯现在穿着酸洗做旧的牛仔夹克和睡裙。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_1a7c6f0d_c000001","source_rev":1,"text":"嫌犯现在穿着深灰色夹克。","status":"approved"}
 {"cue_id":"police_unified_audio_67600000_1b79db32_c000001","source_rev":1,"text":"接到报告，罗布斯塔咖啡屋外发生了毁坏财物。","status":"approved"}

@@ -859,6 +859,7 @@
 {"cue_id":"police_unified_audio_30a924000_0ef88ed1_c000001","source_rev":1,"text":"哦，好。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_10e0e726_c000001","source_rev":1,"text":"好，收到。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_117ce250_c000001","source_rev":1,"text":"嫌犯已被拘捕。","status":"approved"}
+{"cue_id":"police_unified_audio_30a924000_11af2c60_c000001","source_rev":1,"text":"举起双手出来！","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_14c3e41e_c000001","source_rev":1,"text":"盯着枪！","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_157903a5_c000001","source_rev":1,"text":"我懂。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1a75e6d9_c000001","source_rev":1,"text":"嘿，等等！你没事吧？","status":"approved"}
@@ -1474,6 +1475,7 @@
 {"cue_id":"police_unified_audio_52a3a000_158551b5_c000001","source_rev":1,"text":"在弗兰普顿群岛所有可用单位前往奥科拉路上的帕尔默渔业，接报有枪声。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_16af6d9d_c000001","source_rev":1,"text":"接到报告，海岸纪念品附近发生了纵火案。","status":"approved"}
 {"cue_id":"police_unified_audio_52a3a000_171fba8f_c000001","source_rev":1,"text":"向刚接入的单位通报：嫌犯为一名黑人男性，最后出现在罪恶城国际机场。","status":"approved"}
+{"cue_id":"police_unified_audio_52f447000_0200ec0b_c000001","source_rev":1,"text":"这儿有个爱管闲事的婊子。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_0207a193_c000001","source_rev":1,"text":"接到报告，简声附近发生了涉及警员的绑架案。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_140efaac_c000001","source_rev":1,"text":"接到报告，篦鹭小路上的商店发生了涉及警员的肇事逃逸案。","status":"approved"}
 {"cue_id":"police_unified_audio_531af000_194766fd_c000001","source_rev":1,"text":"他身高约5英尺6英寸，穿着条纹的大衣。","status":"approved"}
@@ -1544,6 +1546,7 @@
 {"cue_id":"police_unified_audio_56ee2000_1a81bdbb_c000001","source_rev":1,"text":"接到报告，Steven Strachan建筑公司发生了纵火案。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_1c5a84bc_c000001","source_rev":1,"text":"接到报告，贝塔音频与电子产品发生了危险驾驶。","status":"approved"}
 {"cue_id":"police_unified_audio_56ee2000_1d26c165_c000001","source_rev":1,"text":"接报404号路上的珍珠屋发廊发生亵渎尸体。","status":"approved"}
+{"cue_id":"police_unified_audio_5718ec000_01cb103d_c000001","source_rev":1,"text":"请求支援。有人在这儿瞎他妈闹。","status":"approved"}
 {"cue_id":"police_unified_audio_573f9d000_06deda67_c000001","source_rev":1,"text":"这不可能！我不能死！杀人的该是我！","status":"approved"}
 {"cue_id":"police_unified_audio_576b8000_00e5983e_c000001","source_rev":1,"text":"收到，6-2-7。急救人员正在赶来。","status":"approved"}
 {"cue_id":"police_unified_audio_576b8000_02d931a6_c000001","source_rev":1,"text":"接到报告，军刀货运配送中心外发生了盗窃机动车。","status":"approved"}
@@ -1587,6 +1590,7 @@
 {"cue_id":"police_unified_audio_58d3f000_19af2c0e_c000001","source_rev":1,"text":"已发现危险驾驶嫌犯，正派遣所有可用力量前往贝尔岬。","status":"approved"}
 {"cue_id":"police_unified_audio_58f408000_0063d2fb_c000001","source_rev":1,"text":"快找掩护！","status":"approved"}
 {"cue_id":"police_unified_audio_58f408000_11c34303_c000001","source_rev":1,"text":"嫌犯跑了！","status":"approved"}
+{"cue_id":"police_unified_audio_5902c4000_0200ec0b_c000001","source_rev":1,"text":"嘿，有个狗娘养的在附近鬼鬼祟祟的。","status":"approved"}
 {"cue_id":"police_unified_audio_594518000_0045d240_c000001","source_rev":1,"text":"我们被抢了！","status":"approved"}
 {"cue_id":"police_unified_audio_594bb000_01f76834_c000001","source_rev":1,"text":"接到来电，报告35号路上的戴夫快休附近发生了抢劫案。","status":"approved"}
 {"cue_id":"police_unified_audio_594bb000_040125dd_c000001","source_rev":1,"text":"接到来电，报告183号路上的雷奥奈达州立监狱外发生了纵火案。","status":"approved"}
