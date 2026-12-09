@@ -238,9 +238,7 @@ Given a resource `rid` (with optional `resources.json` `subtitles` map) and requ
 ## 6. Release Assets & `index.json` (Schema v1)
 
 Every tagged release publishes:
-- `subtitles.<resource_id>.<locale>.sqlite` (`approved` tier) and optionally `subtitles.<resource_id>.<locale>.community.sqlite` (`community` tier)
-- `pack.<locale>.zip` (extracts directly into `GameSub/languages/` as `<locale>/<resource_id>.sqlite` + `<locale>/pack.json`)
-- Optional `srt.<resource_id>.<locale>.zip` (UTF-8 SRT files per unit)
+- One `pack.<locale>.zip` per language (extracts directly into `GameSub/languages/` as `<locale>/<resource_id>.sqlite` + `<locale>/pack.json`)
 - `SHA256SUMS.txt`
 - `index.json`:
   ```json
@@ -258,15 +256,15 @@ Every tagged release publishes:
         "subtitle_revision": "0.1.0",
         "tier": "approved",
         "coverage": { "approved": 1, "draft": 1, "outdated": 1, "untranslated": 1, "total": 4 },
-        "sqlite": { "filename": "subtitles.radio.es-419.sqlite", "url": "", "sha256": "...", "bytes": 12288 },
+        "sqlite": null,
         "bundle_zip": { "filename": "pack.es-419.zip", "url": "", "sha256": "...", "bytes": 4096 },
-        "srt_zip": { "filename": "srt.radio.es-419.zip", "url": "", "sha256": "...", "bytes": 1024 }
+        "srt_zip": null
       }
     ]
   }
   ```
 
-Builds with `--skip-srt` set `srt_zip` to `null`. With `--translated-resources-only`, the builder includes only resources with translation rows for a requested locale.
+Tagged builds use `--bundle-only`. Both `sqlite` and `srt_zip` are `null`; the database is available inside `bundle_zip` at `<locale>/<resource_id>.sqlite`. Local builds without `--bundle-only` still produce standalone SQLite files and, unless `--skip-srt` is set, SRT archives. With `--translated-resources-only`, the builder includes only resources with translation rows for a requested locale.
 
 ---
 

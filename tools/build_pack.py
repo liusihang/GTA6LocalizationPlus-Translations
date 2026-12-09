@@ -188,7 +188,7 @@ def build(dataset, args):
                         build_sqlite(sqlite_path, metadata, entries_in_order, auxiliary.get(rid), resource)
                         zip_file(bundle, f"{locale}/{rid}.sqlite", sqlite_path)
                         srt_asset = None
-                        if not args.skip_srt:
+                        if not (args.skip_srt or args.bundle_only):
                             srt_path = output / f"srt.{rid}.{locale}{suffix}.zip"
                             with ZipFile(srt_path, "w") as srt:
                                 for unit_id, lines in entries.items():
@@ -196,10 +196,15 @@ def build(dataset, args):
                                                         for cue, text in visible(lines))
                                     zip_member(srt, f"{unit_id}.srt", captions.encode("utf-8"))
                             srt_asset = release_descriptor(srt_path, args)
+                        sqlite_asset = None
+                        if args.bundle_only:
+                            sqlite_path.unlink()
+                        else:
+                            sqlite_asset = release_descriptor(sqlite_path, args)
                         bundle_rows.append({
                             "locale": locale, "native_name": native_name, "resource_id": rid,
                             "audio_revision": resource["audio_revision"], "subtitle_revision": args.revision,
-                            "tier": tier, "coverage": coverage, "sqlite": release_descriptor(sqlite_path, args),
+                            "tier": tier, "coverage": coverage, "sqlite": sqlite_asset,
                             "bundle_zip": None, "srt_zip": srt_asset,
                         })
                     pack = {"schema_version": SCHEMA_VERSION, "locale": locale,
@@ -228,6 +233,8 @@ def main(argv=None):
     parser.add_argument("--translated-resources-only", action="store_true",
                         help="exclude resources without translations for the selected locale")
     parser.add_argument("--skip-srt", action="store_true", help="build SQLite and bundles without SRT exports")
+    parser.add_argument("--bundle-only", action="store_true",
+                        help="output only language ZIPs, index.json and SHA256SUMS.txt")
     parser.add_argument("--repo-slug", default=DEFAULT_REPOSITORY)
     parser.add_argument("--release-tag", default="")
     parser.add_argument("--base-url", help="override the download URL prefix")

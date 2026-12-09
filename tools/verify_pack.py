@@ -4,6 +4,7 @@ import argparse
 from datetime import datetime
 from pathlib import Path
 import re
+from zipfile import BadZipFile, ZipFile
 
 from _common import STATES, TIERS, check_string, read_json, read_utf8, safe_segment, under
 from build_pack import checksum
@@ -31,10 +32,11 @@ def verify(directory):
     if not index["packs"]:
         raise ValueError("index must contain at least one pack")
     keys = set()
+    bundles = {}
     coverage_keys = dict.fromkeys((*STATES, "total"), int)
     for item in index["packs"]:
         fields(item, {"locale": str, "native_name": str, "resource_id": str, "audio_revision": str,
-                      "subtitle_revision": str, "tier": str, "coverage": dict, "sqlite": dict,
+                      "subtitle_revision": str, "tier": str, "coverage": dict, "sqlite": (dict, type(None)),
                       "bundle_zip": dict, "srt_zip": (dict, type(None))})
         locale = require_canonical(item["locale"])
         resource, tier = safe_segment(item["resource_id"]), item["tier"]
@@ -50,7 +52,7 @@ def verify(directory):
                      "bundle_zip": f"pack.{locale}{suffix}.zip",
                      "srt_zip": f"srt.{resource}.{locale}{suffix}.zip"}
         for name, filename in filenames.items():
-            if name == "srt_zip" and item[name] is None:
+            if item[name] is None:
                 continue
             asset = fields(item[name], {"filename": str, "url": str, "sha256": str, "bytes": int})
             if asset["filename"] != filename:
@@ -59,6 +61,11 @@ def verify(directory):
             if asset["sha256"] != manifest.get(filename) or asset["bytes"] != path.stat().st_size:
                 raise ValueError(f"index SHA-256 or size mismatch: {filename}")
             expected.add(filename)
+        bundles.setdefault(filenames["bundle_zip"], {f"{locale}/pack.json"}).add(f"{locale}/{resource}.sqlite")
+    for filename, members in bundles.items():
+        with ZipFile(under(directory, filename)) as bundle:
+            if sorted(bundle.namelist()) != sorted(members):
+                raise ValueError(f"ZIP files do not match the resource index: {filename}")
     on_disk = {path.name for path in directory.iterdir() if path.suffix in (".zip", ".sqlite")}
     if manifest.keys() != expected or on_disk != expected - {"index.json"}:
         raise ValueError("SHA256SUMS.txt, index.json and the files on disk cover different assets")
@@ -71,7 +78,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         verified = verify(args.directory)
-    except (ValueError, OSError) as exc:
+    except (ValueError, OSError, BadZipFile) as exc:
         parser.exit(1, f"error: {exc}\n")
     print(f"Verified index.json and SHA-256 for {verified} files")
     return 0

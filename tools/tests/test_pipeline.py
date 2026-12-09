@@ -342,6 +342,19 @@ class PipelineTests(unittest.TestCase):
         (out / "index.json").write_text("{}", encoding="utf-8")
         self.assertIn("SHA-256 mismatch", self.cli("verify_pack", out, root=False, ok=False).stderr)
 
+    def test_release_bundle_only(self):
+        out = self.temp / "release"
+        self.cli("build_pack", "--out", out, "--revision", "1.0.0",
+                 "--release-tag", "v1.0.0", "--bundle-only")
+        self.assertEqual({p.name for p in out.iterdir()},
+                         {"pack.es-419.zip", "index.json", "SHA256SUMS.txt"})
+        [pack] = json.loads((out / "index.json").read_text(encoding="utf-8"))["packs"]
+        self.assertIsNone(pack["sqlite"])
+        self.assertIsNone(pack["srt_zip"])
+        with ZipFile(out / "pack.es-419.zip") as archive:
+            self.assertEqual(set(archive.namelist()), {"es-419/pack.json", "es-419/radio.sqlite"})
+        self.cli("verify_pack", out, root=False)
+
     def test_builder_rejects_invalid_dataset(self):
         self.edit_row(self.translations, 0, text="")
         out = self.temp / "packs"

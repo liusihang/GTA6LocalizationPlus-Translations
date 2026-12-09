@@ -30,7 +30,7 @@ jobs:
           fi
           python3 tools/build_pack.py --root "$root" --out dist --revision "$revision" \
             --submissions approved --submission-base HEAD --tier approved --translated-resources-only \
-            --skip-srt --repo-slug "$GITHUB_REPOSITORY" --release-tag "$tag"
+            --bundle-only --repo-slug "$GITHUB_REPOSITORY" --release-tag "$tag"
       - name: Verify index and checksums
         run: python3 tools/verify_pack.py dist
       - uses: actions/upload-artifact@v4
