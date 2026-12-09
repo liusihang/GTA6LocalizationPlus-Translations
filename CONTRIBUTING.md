@@ -9,6 +9,8 @@
 
 Partial translations are welcome. To correct source transcription, segmentation, or timing, open an issue with the relevant `cue_id`.
 
+**Quality and licensing:** Automated checks validate data format and compatibility, not linguistic accuracy. By submitting, you license the original translation text you have rights to under **[CC BY-SA 4.0](LICENSE-TRANSLATIONS.md)**. Project-owned code is **[GPL-3.0](LICENSE)**.
+
 ## 提交译文
 
 1. **选择工作表。** 从 [README](README.md) 下载工作包，在 `INDEX.tsv` 中选择分组。如果目标语种在 [`submissions/`](submissions/) 中已有同名工作表，请在现有版本上继续修改。
@@ -17,6 +19,8 @@ Partial translations are welcome. To correct source transcription, segmentation,
 4. **查看构建结果。** GitHub Actions 自动校验，并将预览 ZIP/SQLite 保存至运行记录的 **Artifacts**。合并的译文进入后续构建。
 
 支持部分完成的译文。如需修正原文听写、断句或时间轴，请附对应 `cue_id` 提交 Issue。
+
+**质量与许可：** 自动检查只验证数据格式和兼容性，不评价翻译准确性。提交译文即表示同意将自己享有权利的原创译文按 **[CC BY-SA 4.0](LICENSE-TRANSLATIONS.md)** 授权；项目自有代码采用 **[GPL-3.0](LICENSE)**。
 
 ## Maintainer notes / 维护说明
 
