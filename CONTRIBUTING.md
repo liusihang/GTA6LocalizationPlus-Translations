@@ -1,23 +1,29 @@
 # Contributing subtitles / 参与字幕翻译
 
-## Download, translate, and upload
+## Submit a translation
 
-1. Pick a resource from the [download table](README.md). Open `INDEX.tsv` inside the ZIP, then choose one worksheet. If a translation already exists under [`submissions/`](submissions/), start from that file so existing translations are preserved.
-2. Open the TSV in Excel or LibreOffice. If prompted, use UTF-8 and a tab delimiter. Fill in `translation` on rows marked `translate`; leave any lines you skip blank. Preserve the original text, context, filename, and the `unit_id`, `cue_id`, and `source_rev` columns.
-3. In your fork, open `submissions/<locale>/` and use **Add file → Upload files** to upload the same TSV. For Latin American Spanish, use [`submissions/es-419/`](submissions/es-419/). Open a pull request with your target language and group title. The accepted locale codes are listed in [`config/locales.json`](config/locales.json).
-4. Check **Checks** on the pull request for validation results. The workflow produces a ZIP and SQLite preview in the run's **Artifacts**. Merged submissions are included in the next approved database build.
+1. **Choose a worksheet.** Download a ZIP from the [README](README.md) and select a group in `INDEX.tsv`. If your language already has the same worksheet in [`submissions/`](submissions/), continue from that file.
+2. **Translate.** Use your preferred AI tool, translate manually, or combine both. Refer to the original text, Chinese reference, context, and [glossary](glossary/) as needed. Open TSV files as UTF-8 with a tab delimiter. Fill `translation` only on `translate` rows; leave `context-only` rows unchanged. Keep filenames, source text, `unit_id`, `cue_id`, and `source_rev` unchanged.
+3. **Open a Pull Request.** Upload the TSV under `submissions/<locale>/` in your fork. For example, Latin American Spanish uses [`submissions/es-419/`](submissions/es-419/). Find supported language codes in [`config/locales.json`](config/locales.json). In the [PR template](.github/pull_request_template.md), describe your tools, translation steps, and human review (if any).
+4. **Check the build.** GitHub Actions validates the files and produces preview ZIP/SQLite files in the run's **Artifacts**. Merged translations are included in subsequent builds.
 
-Check the [official glossary and community terms](glossary/) for names and recurring terms in your language. If the original text or timing needs a correction, report it with the `cue_id` so the source can be updated separately.
+Partial translations are welcome. To correct source transcription, segmentation, or timing, open an issue with the relevant `cue_id`.
 
-## 下载、翻译、上传
+**Quality and licensing:** Automated checks validate data format and compatibility, not linguistic accuracy. By submitting, you license the original translation text you have rights to under **[CC BY-SA 4.0](LICENSE-TRANSLATIONS.md)**. Project-owned code is **[GPL-3.0](LICENSE)**.
 
-1. 在 [README 的下载表](README.md) 选择资源，打开 ZIP 里的 `INDEX.tsv`，按对话、歌曲或节目选择一张表。如果 [`submissions/`](submissions/) 的目标语种下已有同名译文，下载那份继续改，保留已有译文。
-2. 用 Excel 或 LibreOffice 打开 TSV（UTF-8、制表符分隔）。只给标为 `translate` 的行填写 `translation`；不翻的句子留空。`context-only` 行用来读上下文。保留文件名、原文和 `unit_id`、`cue_id`、`source_rev`。
-3. 在你的仓库分支打开 `submissions/<语种>/`，用 **Add file → Upload files** 上传同名原文件，再发起 Pull Request，标题写明目标语言和分组。例如拉美西语上传到 [`submissions/es-419/`](submissions/es-419/)。语种代码见 [`config/locales.json`](config/locales.json)。
-4. 在 Pull Request 的 **Checks** 查看自动校验结果。在对应构建的 **Artifacts** 下载预览 ZIP 和 SQLite。合并后，程序会把译文纳入正式数据库。
+## 提交译文
 
-翻译专名时，先查目标语言的[游戏官方译名](glossary/)，再看社区术语。听写、断句或时间轴有问题时，附上 `cue_id` 反馈即可。
+1. **选择工作表。** 从 [README](README.md) 下载工作包，在 `INDEX.tsv` 中选择分组。如果目标语种在 [`submissions/`](submissions/) 中已有同名工作表，请在现有版本上继续修改。
+2. **完成翻译。** 可以使用自己选择的 AI，也可以人工翻译或混合使用。按需参考原文、简中译文、上下文和[术语表](glossary/)。以 UTF-8、制表符分隔格式打开 TSV。只填写 `translate` 行的 `translation` 列，保留 `context-only` 行以及文件名、原文、`unit_id`、`cue_id` 和 `source_rev`。
+3. **提交 PR。** 将工作表上传至 Fork 中的 `submissions/<语种>/`。例如拉美西语使用 [`submissions/es-419/`](submissions/es-419/)，语种代码见 [`config/locales.json`](config/locales.json)。在 [PR 模板](.github/pull_request_template.md)中说明使用的工具、翻译过程及人工审校情况（如有）。
+4. **查看构建结果。** GitHub Actions 自动校验，并将预览 ZIP/SQLite 保存至运行记录的 **Artifacts**。合并的译文进入后续构建。
 
-## For maintainers / 维护者
+支持部分完成的译文。如需修正原文听写、断句或时间轴，请附对应 `cue_id` 提交 Issue。
 
-Review meaning, tone, terminology, and timing before merging. Keep source changes separate from translations. Bump `source_rev` when a meaning change makes a translation stale; keep the ID and revision for timing-only or typographic fixes. See [the specification](SPEC.md) for the file and database contracts.
+**质量与许可：** 自动检查只验证数据格式和兼容性，不评价翻译准确性。提交译文即表示同意将自己享有权利的原创译文按 **[CC BY-SA 4.0](LICENSE-TRANSLATIONS.md)** 授权；项目自有代码采用 **[GPL-3.0](LICENSE)**。
+
+## Maintainer notes / 维护说明
+
+Check worksheet paths, locale codes, translation-process details, and CI results before merging. Source corrections should be separate from translation updates. Increment `source_rev` for semantic changes; retain it for timing or punctuation corrections. See [SPEC.md](SPEC.md).
+
+合并前核对工作表路径、语种代码、翻译方式说明和 CI 结果。原文修订与译文更新分别处理；语义修改递增 `source_rev`，仅修改时间轴或标点时保留原修订号。详见 [SPEC.md](SPEC.md)。
