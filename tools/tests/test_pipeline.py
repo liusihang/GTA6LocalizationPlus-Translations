@@ -282,7 +282,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(set(index), {"schema_version", "generated_at", "repository", "release_tag", "packs"})
         self.assertEqual(index["schema_version"], 1)
         datetime.strptime(index["generated_at"], "%Y-%m-%dT%H:%M:%SZ")
-        self.assertEqual(index["repository"], "liusihang/GTA6LocalizationPlus-Translations")
+        self.assertEqual(index["repository"], "liusihang/GTAVI-LocalizationPlus-Translations")
         self.assertEqual(index["release_tag"], "v0.1.0-demo")
         self.assertEqual([pack["tier"] for pack in index["packs"]], ["approved", "community"])
         source = self.read_rows(self.cues)
@@ -330,7 +330,7 @@ class PipelineTests(unittest.TestCase):
                     self.assertEqual(pack[label], {
                         "filename": file.name, "bytes": file.stat().st_size,
                         "sha256": hashlib.sha256(file.read_bytes()).hexdigest(),
-                        "url": "https://github.com/liusihang/GTA6LocalizationPlus-Translations/"
+                        "url": "https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/"
                                "releases/download/v0.1.0-demo/" + file.name,
                     })
         checksum_file = out / "SHA256SUMS.txt"
