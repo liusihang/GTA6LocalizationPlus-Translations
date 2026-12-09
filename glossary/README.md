@@ -1,5 +1,38 @@
 # Glossary / 术语表
 
-Add terms as each language team needs them. Record the source term, target locale, preferred translation, and any context that changes the translation. List the common recommendation before any variants. If a term has no agreed translation, mark it as a proposal.
+## Official game terms / 游戏官方译名
 
-按各语种需求维护术语。建议记录原语、目标语言、推荐译法和语境，优先收录反复出现的人名、地点、组织名称及电台用语。未经审校的译名标为建议项。
+Choose a language below and search for the English name. The tables cover characters, places, organizations, brands, stations, shows and episode titles. Each row gives the translation, its context and its source. Where a name has multiple translations, compare the context and source before choosing one.
+
+选目标语种的表，按英文原名查人物、地点、机构、品牌、电台、节目或单集名称。每条都有语境和来源。同一个英文名可能对应不同用法，按你翻的那段语境选译名。
+
+| Language / 语言 | Reference / 词表 |
+| --- | --- |
+| 简体中文 | [zh-Hans.csv](official/zh-Hans.csv) |
+| 繁體中文 | [zh-Hant.csv](official/zh-Hant.csv) |
+| Español (Latinoamérica) | [es-419.csv](official/es-419.csv) |
+| Español (España) | [es.csv](official/es.csv) |
+| Português (Brasil) | [pt-BR.csv](official/pt-BR.csv) |
+| Français | [fr.csv](official/fr.csv) |
+| Deutsch | [de.csv](official/de.csv) |
+| Italiano | [it.csv](official/it.csv) |
+| 日本語 | [ja.csv](official/ja.csv) |
+| 한국어 | [ko.csv](official/ko.csv) |
+| Polski | [pl.csv](official/pl.csv) |
+| Русский | [ru.csv](official/ru.csv) |
+
+The `note` column identifies the corresponding GTA VI game text label. Entries from GTA Online are marked separately and link to Rockstar Games. Search aliases help find an entry when the worksheet uses an alternate spelling; they share the translation of the original label.
+
+`note` 列标明对应的 GTA VI 游戏文本标签。GTA Online 的官方旧作译名另有语境标记和 Rockstar Games 链接。标有 `search alias` 的词是查找用的别名，译名沿用对应的原始游戏条目。
+
+## Community terms / 社区术语
+
+If the official list has no entry for your context, check the community list in this directory or propose a term with an example. Keep community choices in `<locale>.csv` next to this README and use `approved` for reviewed terms or `proposed` for suggestions.
+
+官方词表里查不到适用的译名时，可以参考本目录的社区词表，或附语境提交建议。社区约定写入与本文同级的 `<locale>.csv`，已审校的用 `approved`，建议用 `proposed`。
+
+Both sets use UTF-8 CSV with the same fields: / 两种词表都采用 UTF-8 CSV，字段相同：
+
+```csv
+source,target,context,status,note
+```

@@ -1,0 +1,5592 @@
+{
+  "resource_id": "music",
+  "audio_revision": "9b01fa1d9e953562a1a4ae23781e4aef63c2fef4512b3164ccfd41fd130b7821",
+  "tracks": {
+    "019de834": [
+      "Talk Talk — TALK TALK",
+      {
+        "artist": "TALK TALK",
+        "instrumental": false
+      }
+    ],
+    "01d2406f": [
+      "Outside — CARDI B",
+      {
+        "artist": "CARDI B",
+        "instrumental": false
+      }
+    ],
+    "01d27f0a": [
+      "Wild Heart — STEVIE NICKS / FLEETWOOD MAC",
+      {
+        "artist": "STEVIE NICKS / FLEETWOOD MAC",
+        "instrumental": false
+      }
+    ],
+    "01f92a23": [
+      "Got My Mojo Working — MUDDY WATERS",
+      {
+        "artist": "MUDDY WATERS",
+        "instrumental": false
+      }
+    ],
+    "02365c29": [
+      "The Unforgettable Fire — U2",
+      {
+        "artist": "U2",
+        "instrumental": false
+      }
+    ],
+    "029e790f": [
+      "Suzuki — FUERZA REGIDA",
+      {
+        "artist": "FUERZA REGIDA",
+        "instrumental": false
+      }
+    ],
+    "02b0902b": [
+      "Pumped Up Kicks — FOSTER THE PEOPLE",
+      {
+        "artist": "FOSTER THE PEOPLE",
+        "instrumental": false
+      }
+    ],
+    "02c6dcb0": [
+      "Symphony Of Destruction — MEGADETH",
+      {
+        "artist": "MEGADETH",
+        "instrumental": false
+      }
+    ],
+    "03939be8": [
+      "Accuse — ALASKA",
+      {
+        "artist": "ALASKA",
+        "instrumental": false
+      }
+    ],
+    "03a5cfd1": [
+      "Mr. Groove — EUGE GROOVE",
+      {
+        "artist": "EUGE GROOVE",
+        "instrumental": true
+      }
+    ],
+    "03d34685": [
+      "Words — MISSING PERSONS",
+      {
+        "artist": "MISSING PERSONS",
+        "instrumental": false
+      }
+    ],
+    "04318fe4": [
+      "Master Of Puppets — METALLICA",
+      {
+        "artist": "METALLICA",
+        "instrumental": false
+      }
+    ],
+    "044faa75": [
+      "Right Down The Line — GERRY RAFFERTY",
+      {
+        "artist": "GERRY RAFFERTY",
+        "instrumental": false
+      }
+    ],
+    "04bb8ab9": [
+      "Whatup — DOMI / JDBECK",
+      {
+        "artist": "DOMI / JDBECK",
+        "instrumental": true
+      }
+    ],
+    "04c3615c": [
+      "We Rock — DIO / BLACK SABBATH",
+      {
+        "artist": "DIO / BLACK SABBATH",
+        "instrumental": false
+      }
+    ],
+    "052da8ea": [
+      "Rhyno — TRAVIS SCOTT",
+      {
+        "artist": "TRAVIS SCOTT",
+        "instrumental": false
+      }
+    ],
+    "0542af8d": [
+      "DIMEZ FTH DIRTY — REAL DIMEZ / SPECIAL",
+      {
+        "artist": "REAL DIMEZ / SPECIAL",
+        "instrumental": false
+      }
+    ],
+    "059fddd8": [
+      "DJ Got Us Fallin' In Love — USHER FT. PITBULL",
+      {
+        "artist": "USHER FT. PITBULL",
+        "instrumental": false
+      }
+    ],
+    "05e43fa4": [
+      "T' Materiaal — DON MELODY CLUB",
+      {
+        "artist": "DON MELODY CLUB",
+        "instrumental": false
+      }
+    ],
+    "05f3a07e": [
+      "Go Insane — LINDSEY BUCKINGHAM",
+      {
+        "artist": "LINDSEY BUCKINGHAM",
+        "instrumental": false
+      }
+    ],
+    "061d4a50": [
+      "Scrunch — THE BRECKER BROTHERS",
+      {
+        "artist": "THE BRECKER BROTHERS",
+        "instrumental": false
+      }
+    ],
+    "06dc3d0a": [
+      "I'm A Man — BO DIDDLEY",
+      {
+        "artist": "BO DIDDLEY",
+        "instrumental": false
+      }
+    ],
+    "06f77d45": [
+      "WALK SOFTLY ON THIS HEART — THE KENTUCKY HEADHUNTERS",
+      {
+        "artist": "THE KENTUCKY HEADHUNTERS",
+        "instrumental": false
+      }
+    ],
+    "0757968f": [
+      "Ou Paka Fè Sa — DJPLATINUMD",
+      {
+        "artist": "DJPLATINUMD",
+        "instrumental": false
+      }
+    ],
+    "076a49f6": [
+      "Smile — JAMIROQUAI",
+      {
+        "artist": "JAMIROQUAI",
+        "instrumental": false
+      }
+    ],
+    "07e505f7": [
+      "Silk — SILK",
+      {
+        "artist": "SILK",
+        "instrumental": false
+      }
+    ],
+    "08331b18": [
+      "STORM I — GENER8ION & YUNG LEAN",
+      {
+        "artist": "GENER8ION & YUNG LEAN",
+        "instrumental": false
+      }
+    ],
+    "08442ca5": [
+      "Stranger In My House — RONNIE MILSAP",
+      {
+        "artist": "RONNIE MILSAP",
+        "instrumental": false
+      }
+    ],
+    "086492f0": [
+      "HARD OUT HERE — THREE 6 MAFIA / PAULACAMPBELL / SPECIAL",
+      {
+        "artist": "THREE 6 MAFIA / PAULACAMPBELL / SPECIAL",
+        "instrumental": false
+      }
+    ],
+    "08b870e2": [
+      "Rooms On Fire — STEVIE NICKS / FLEETWOOD MAC",
+      {
+        "artist": "STEVIE NICKS / FLEETWOOD MAC",
+        "instrumental": false
+      }
+    ],
+    "08c40c3e": [
+      "Count Up — GUNNA",
+      {
+        "artist": "GUNNA",
+        "instrumental": false
+      }
+    ],
+    "08d6db39": [
+      "Da Baddest Bitch — TRINA",
+      {
+        "artist": "TRINA",
+        "instrumental": false
+      }
+    ],
+    "08e680f7": [
+      "Time Limit — CASIOPEA",
+      {
+        "artist": "CASIOPEA",
+        "instrumental": true
+      }
+    ],
+    "08eb89b3": [
+      "X — JHAYCO",
+      {
+        "artist": "JHAYCO",
+        "instrumental": false
+      }
+    ],
+    "08fedc02": [
+      "Imagination — BELOUIS SOME",
+      {
+        "artist": "BELOUIS SOME",
+        "instrumental": false
+      }
+    ],
+    "091d442d": [
+      "Big Mama — LATTO",
+      {
+        "artist": "LATTO",
+        "instrumental": false
+      }
+    ],
+    "09535341": [
+      "NEED A LITTLE TIME OFF — DAVID ALLAN COE",
+      {
+        "artist": "DAVID ALLAN COE",
+        "instrumental": false
+      }
+    ],
+    "0a612c0a": [
+      "THINK TWICE REMIX — GILLESPETERSON / HAVANACULTURABAND / 4HERO / DANAY / CARINA",
+      {
+        "artist": "GILLESPETERSON / HAVANACULTURABAND / 4HERO / DANAY / CARINA",
+        "instrumental": false
+      }
+    ],
+    "0a66b474": [
+      "Rock the Casbah — THE CLASH",
+      {
+        "artist": "THE CLASH",
+        "instrumental": false
+      }
+    ],
+    "0ac94804": [
+      "Dum, Dumb, and Dumber — LIL BABY, YOUNG THUG & FUTURE",
+      {
+        "artist": "LIL BABY, YOUNG THUG & FUTURE",
+        "instrumental": false
+      }
+    ],
+    "0b039ce8": [
+      "Talking In Your Sleep — The Romantics",
+      {
+        "artist": "The Romantics",
+        "instrumental": false
+      }
+    ],
+    "0b1f7971": [
+      "Sin Dormir — SLOW JAMZ",
+      {
+        "artist": "SLOW JAMZ",
+        "instrumental": false
+      }
+    ],
+    "0b470fd0": [
+      "Inner Light — ELDERBROOK & BOB MOSES",
+      {
+        "artist": "ELDERBROOK & BOB MOSES",
+        "instrumental": false
+      }
+    ],
+    "0ba128bc": [
+      "All da Smoke — FUTURE & YOUNG THUG",
+      {
+        "artist": "FUTURE & YOUNG THUG",
+        "instrumental": false
+      }
+    ],
+    "0bd12334": [
+      "MYSERY — MILES DAVIS",
+      {
+        "artist": "MILES DAVIS",
+        "instrumental": true
+      }
+    ],
+    "0c3297e4": [
+      "SOAK CITY — 310BABII / BLUEFACE / TYGA / BLUEBUCKSCLAN / OHGEESY",
+      {
+        "artist": "310BABII / BLUEFACE / TYGA / BLUEBUCKSCLAN / OHGEESY",
+        "instrumental": false
+      }
+    ],
+    "0c449d8d": [
+      "Slow Jam — MIDNIGHT STAR",
+      {
+        "artist": "MIDNIGHT STAR",
+        "instrumental": false
+      }
+    ],
+    "0dacaafe": [
+      "FLOWERS IN A HURRICANE — JUSTICE / TAMEIMPALA / SZA / KINGGIZZARDANDTHELIZARDWIZARD",
+      {
+        "artist": "JUSTICE / TAMEIMPALA / SZA / KINGGIZZARDANDTHELIZARDWIZARD",
+        "instrumental": false
+      }
+    ],
+    "0de05b49": [
+      "Dr. Feelgood — MÖTLEY CRÜE",
+      {
+        "artist": "MÖTLEY CRÜE",
+        "instrumental": false
+      }
+    ],
+    "100adc37": [
+      "Go Easy — DUA LIPA",
+      {
+        "artist": "DUA LIPA",
+        "instrumental": false
+      }
+    ],
+    "10acab71": [
+      "Hold Tight — CHANGE",
+      {
+        "artist": "CHANGE",
+        "instrumental": false
+      }
+    ],
+    "10dc22ed": [
+      "Someone To Give My Love To — JOHNNY PAYCHECK",
+      {
+        "artist": "JOHNNY PAYCHECK",
+        "instrumental": false
+      }
+    ],
+    "11bdb571": [
+      "Rye Lane Shuffle — MOSES BOYD",
+      {
+        "artist": "MOSES BOYD",
+        "instrumental": true
+      }
+    ],
+    "11d27de9": [
+      "It's Goin' Down — YUNG JOC FT. NITTI",
+      {
+        "artist": "YUNG JOC FT. NITTI",
+        "instrumental": false
+      }
+    ],
+    "1286ba99": [
+      "REBELION — JOEARROYO / LAVERDAD",
+      {
+        "artist": "JOEARROYO / LAVERDAD",
+        "instrumental": false
+      }
+    ],
+    "12ae9466": [
+      "Overpowered — RÓISÍN MURPHY",
+      {
+        "artist": "RÓISÍN MURPHY",
+        "instrumental": false
+      }
+    ],
+    "12cdf93e": [
+      "RHYTHM OF THE NIGHT — MICHAEL BIBI",
+      {
+        "artist": "MICHAEL BIBI",
+        "instrumental": false
+      }
+    ],
+    "12dce94a": [
+      "Drive — THE CARS",
+      {
+        "artist": "THE CARS",
+        "instrumental": false
+      }
+    ],
+    "131fdb55": [
+      "Super Gremlin — KODAK BLACK",
+      {
+        "artist": "KODAK BLACK",
+        "instrumental": false
+      }
+    ],
+    "1372fbca": [
+      "Kanpe Devan'm — 5LAN FT. TONYMIX",
+      {
+        "artist": "5LAN FT. TONYMIX",
+        "instrumental": false
+      }
+    ],
+    "13c736ee": [
+      "Playa Rosa — ALEX FRANKEL",
+      {
+        "artist": "ALEX FRANKEL",
+        "instrumental": false
+      }
+    ],
+    "14481456": [
+      "Gass — NEMZZZ FT. TRAVIS SCOTT",
+      {
+        "artist": "NEMZZZ FT. TRAVIS SCOTT",
+        "instrumental": false
+      }
+    ],
+    "14635339": [
+      "Crime Pays — HALLANDOATES",
+      {
+        "artist": "HALLANDOATES",
+        "instrumental": false
+      }
+    ],
+    "14ca2239": [
+      "Valdez In The Country — DONNY HATHAWAY",
+      {
+        "artist": "DONNY HATHAWAY",
+        "instrumental": true
+      }
+    ],
+    "150d8c75": [
+      "WHIP — MOSES YOOFEE TRIO",
+      {
+        "artist": "MOSES YOOFEE TRIO",
+        "instrumental": true
+      }
+    ],
+    "1529e094": [
+      "Guantanamera — WYCLEFJEAN / LAURENHILL / MSLAURENHILL / CELIA CRUZ / JENIFUJITA",
+      {
+        "artist": "WYCLEFJEAN / LAURENHILL / MSLAURENHILL / CELIA CRUZ / JENIFUJITA",
+        "instrumental": false
+      }
+    ],
+    "156882ba": [
+      "TOJONO — KOKOROKO",
+      {
+        "artist": "KOKOROKO",
+        "instrumental": true
+      }
+    ],
+    "16046d21": [
+      "Breaking Point — DAVID SANBORN",
+      {
+        "artist": "DAVID SANBORN",
+        "instrumental": true
+      }
+    ],
+    "161c3d92": [
+      "Holidae In — CHINGY FT. LUDACRIS & SNOOP DOGG",
+      {
+        "artist": "CHINGY FT. LUDACRIS & SNOOP DOGG",
+        "instrumental": false
+      }
+    ],
+    "16697548": [
+      "Mystery Of Raw — MICHAEL BIBI / KETTAMA / WUTANGCLAN",
+      {
+        "artist": "MICHAEL BIBI / KETTAMA / WUTANGCLAN",
+        "instrumental": false
+      }
+    ],
+    "17b88bb5": [
+      "Love Is Alive — THE JUDDS",
+      {
+        "artist": "THE JUDDS",
+        "instrumental": false
+      }
+    ],
+    "17ba26a5": [
+      "Otra Noche en Miami — BAD BUNNY",
+      {
+        "artist": "BAD BUNNY",
+        "instrumental": false
+      }
+    ],
+    "17c56d85": [
+      "Name And Number — CURIOSITY KILLED THE CAT",
+      {
+        "artist": "CURIOSITY KILLED THE CAT",
+        "instrumental": false
+      }
+    ],
+    "17e5a191": [
+      "Si Phan Don Lovers Rock — SRIRAJAH SOUND SYSTEM FT. MOLAM INTENG KEAWBUALA",
+      {
+        "artist": "SRIRAJAH SOUND SYSTEM FT. MOLAM INTENG KEAWBUALA",
+        "instrumental": false
+      }
+    ],
+    "18192260": [
+      "Trouble — LINDSEY BUCKINGHAM",
+      {
+        "artist": "LINDSEY BUCKINGHAM",
+        "instrumental": false
+      }
+    ],
+    "1857b393": [
+      "Bigger — BURNA BOY",
+      {
+        "artist": "BURNA BOY",
+        "instrumental": false
+      }
+    ],
+    "1931752e": [
+      "Haitian Scarface — KODAK BLACK",
+      {
+        "artist": "KODAK BLACK",
+        "instrumental": false
+      }
+    ],
+    "19478aff": [
+      "Bad and Boujee — MIGOS FT. LIL UZI VERT",
+      {
+        "artist": "MIGOS FT. LIL UZI VERT",
+        "instrumental": false
+      }
+    ],
+    "1996bb0c": [
+      "Do It — UNDERSCORES",
+      {
+        "artist": "UNDERSCORES",
+        "instrumental": false
+      }
+    ],
+    "19b5fc7f": [
+      "Japan Greatly — IZCO FT. REEK0 & S.I",
+      {
+        "artist": "IZCO FT. REEK0 & S.I",
+        "instrumental": false
+      }
+    ],
+    "19dfcadd": [
+      "Forever More — MOLOKO",
+      {
+        "artist": "MOLOKO",
+        "instrumental": false
+      }
+    ],
+    "1a27073c": [
+      "NO ME BUSQUES — OMAR APOLLO",
+      {
+        "artist": "OMAR APOLLO",
+        "instrumental": false
+      }
+    ],
+    "1a455252": [
+      "Hungry Child — HOT CHIP",
+      {
+        "artist": "HOT CHIP",
+        "instrumental": false
+      }
+    ],
+    "1a6fa8b2": [
+      "Mr. Cop — GREGORY ISAACS",
+      {
+        "artist": "GREGORY ISAACS",
+        "instrumental": false
+      }
+    ],
+    "1a8afafc": [
+      "Haiti — JOHN WICKS FT. KODAK BLACK",
+      {
+        "artist": "JOHN WICKS FT. KODAK BLACK",
+        "instrumental": false
+      }
+    ],
+    "1ad1fc55": [
+      "Bridge To Your Heart — WAX",
+      {
+        "artist": "WAX",
+        "instrumental": false
+      }
+    ],
+    "1b4e281e": [
+      "Good 4 U — OLIVIA RODRIGO",
+      {
+        "artist": "OLIVIA RODRIGO",
+        "instrumental": false
+      }
+    ],
+    "1b52f4da": [
+      "People Watching — SAM FENDER",
+      {
+        "artist": "SAM FENDER",
+        "instrumental": false
+      }
+    ],
+    "1b897d58": [
+      "Fast Emotion — ZARA LARSSON",
+      {
+        "artist": "ZARA LARSSON",
+        "instrumental": false
+      }
+    ],
+    "1b8b85ad": [
+      "SYMPHONYFM SCHUBERT ERLKONIG — SCHUBERT",
+      {
+        "artist": "SCHUBERT",
+        "instrumental": false
+      }
+    ],
+    "1bbf48d2": [
+      "THANKS TO THE CATHOUSE — WAYLON JENNINGS",
+      {
+        "artist": "WAYLON JENNINGS",
+        "instrumental": false
+      }
+    ],
+    "1c0ea50d": [
+      "Soy Guajiro — WILLY CHIRINO",
+      {
+        "artist": "WILLY CHIRINO",
+        "instrumental": false
+      }
+    ],
+    "1c4fd3cc": [
+      "Here We Go Again! — PORTRAIT",
+      {
+        "artist": "PORTRAIT",
+        "instrumental": false
+      }
+    ],
+    "1c5fa59e": [
+      "RUN NO MORE — HUGH MASEKELA",
+      {
+        "artist": "HUGH MASEKELA",
+        "instrumental": false
+      }
+    ],
+    "1d1b311b": [
+      "Love Like This — FAITH EVANS",
+      {
+        "artist": "FAITH EVANS",
+        "instrumental": false
+      }
+    ],
+    "1d4ac79a": [
+      "No Letting Go — WAYNE WONDER",
+      {
+        "artist": "WAYNE WONDER",
+        "instrumental": false
+      }
+    ],
+    "1d81d1ed": [
+      "I'm Broken — PANTERA",
+      {
+        "artist": "PANTERA",
+        "instrumental": false
+      }
+    ],
+    "1dbf5986": [
+      "Last Night — CARLITA & BAKAR",
+      {
+        "artist": "CARLITA & BAKAR",
+        "instrumental": false
+      }
+    ],
+    "1dddf753": [
+      "symphonyfm handel messiah i know that my redeemer — HANDEL",
+      {
+        "artist": "HANDEL",
+        "instrumental": false
+      }
+    ],
+    "1e40d7d1": [
+      "Bulletproof Ski Mask — REAL DIMEZ / DWNPLY / SPECIAL / DENZEL CURRY",
+      {
+        "artist": "REAL DIMEZ / DWNPLY / SPECIAL / DENZEL CURRY",
+        "instrumental": false
+      }
+    ],
+    "1e6557eb": [
+      "Sweet Like Candy — CAMILA CABELLO",
+      {
+        "artist": "CAMILA CABELLO",
+        "instrumental": false
+      }
+    ],
+    "1e91087b": [
+      "I'm So Sorry — CARROLL THOMPSON",
+      {
+        "artist": "CARROLL THOMPSON",
+        "instrumental": false
+      }
+    ],
+    "1e94069e": [
+      "Betcha Don't Know — NAJEE",
+      {
+        "artist": "NAJEE",
+        "instrumental": false
+      }
+    ],
+    "1ee57437": [
+      "One of Them Ones — MUSTARD FT. QUAVO & ROB49",
+      {
+        "artist": "MUSTARD FT. QUAVO & ROB49",
+        "instrumental": false
+      }
+    ],
+    "1f47ae54": [
+      "Yonder Wall — FREDDIE KING",
+      {
+        "artist": "FREDDIE KING",
+        "instrumental": false
+      }
+    ],
+    "202d908d": [
+      "Dub Inspector — ADRIAN SHERWOOD",
+      {
+        "artist": "ADRIAN SHERWOOD",
+        "instrumental": false
+      }
+    ],
+    "2039a826": [
+      "Ice Pick — ALBERT COLLINS",
+      {
+        "artist": "ALBERT COLLINS",
+        "instrumental": true
+      }
+    ],
+    "2054bd84": [
+      "ME AND MY CHAFFEUR — MEMPHISMINNIE / LITTLEWALTER",
+      {
+        "artist": "MEMPHISMINNIE / LITTLEWALTER",
+        "instrumental": false
+      }
+    ],
+    "207ca455": [
+      "Don't Send Me Away — GARFIELD FLEMING",
+      {
+        "artist": "GARFIELD FLEMING",
+        "instrumental": false
+      }
+    ],
+    "20da9fb6": [
+      "Just Like Paradise — DAVID LEE ROTH / VAN HALEN",
+      {
+        "artist": "DAVID LEE ROTH / VAN HALEN",
+        "instrumental": false
+      }
+    ],
+    "2102ecde": [
+      "Wakin Up Flex — YOUNG THUG / METROBOOMIN",
+      {
+        "artist": "YOUNG THUG / METROBOOMIN",
+        "instrumental": false
+      }
+    ],
+    "21241bc8": [
+      "But I Think It's A Dream — CAPTAINANDTENNILLE",
+      {
+        "artist": "CAPTAINANDTENNILLE",
+        "instrumental": false
+      }
+    ],
+    "2147ebb3": [
+      "Bitch Im Me — BRISCO",
+      {
+        "artist": "BRISCO",
+        "instrumental": false
+      }
+    ],
+    "21db5b22": [
+      "mozart sinfonia concertante — MOZART",
+      {
+        "artist": "MOZART",
+        "instrumental": true
+      }
+    ],
+    "21e77ca1": [
+      "Stranger — STEPHEN STILLS",
+      {
+        "artist": "STEPHEN STILLS",
+        "instrumental": false
+      }
+    ],
+    "21f2c311": [
+      "There is Only Us — FAVORED NATIONS",
+      {
+        "artist": "FAVORED NATIONS",
+        "instrumental": false
+      }
+    ],
+    "22058123": [
+      "SHE MAKE IT CLAP — SOULJABOY / FRENCHMONTANA",
+      {
+        "artist": "SOULJABOY / FRENCHMONTANA",
+        "instrumental": false
+      }
+    ],
+    "2225bf69": [
+      "Power — MARCUS MILLER",
+      {
+        "artist": "MARCUS MILLER",
+        "instrumental": false
+      }
+    ],
+    "2260f0a8": [
+      "Rhythm Of Love — YES",
+      {
+        "artist": "YES",
+        "instrumental": false
+      }
+    ],
+    "22aa6060": [
+      "One Scotch, One Bourbon, One Beer — CHAMPION JACK DUPREE",
+      {
+        "artist": "CHAMPION JACK DUPREE",
+        "instrumental": false
+      }
+    ],
+    "22ce12a3": [
+      "NOKIA — DRAKE",
+      {
+        "artist": "DRAKE",
+        "instrumental": false
+      }
+    ],
+    "22f53038": [
+      "All By Myself — ERIC CARMEN",
+      {
+        "artist": "ERIC CARMEN",
+        "instrumental": false
+      }
+    ],
+    "230e1dec": [
+      "Floral — SKREAM",
+      {
+        "artist": "SKREAM",
+        "instrumental": false
+      }
+    ],
+    "231487f3": [
+      "Monroe — MOUNT KIMBIE",
+      {
+        "artist": "MOUNT KIMBIE",
+        "instrumental": false
+      }
+    ],
+    "23537fae": [
+      "Persuasive — DOECHII & SZA",
+      {
+        "artist": "DOECHII & SZA",
+        "instrumental": false
+      }
+    ],
+    "236a5140": [
+      "All U Writers — CHIKCHIKCHIK",
+      {
+        "artist": "CHIKCHIKCHIK",
+        "instrumental": false
+      }
+    ],
+    "238b22e6": [
+      "IM IN LUV — TPAIN / MIKE JONES",
+      {
+        "artist": "TPAIN / MIKE JONES",
+        "instrumental": false
+      }
+    ],
+    "239e6948": [
+      "Too Close — NEXT",
+      {
+        "artist": "NEXT",
+        "instrumental": false
+      }
+    ],
+    "2435c686": [
+      "Pedro Navaja — WILLIE COLÓN & RUBÉN BLADES",
+      {
+        "artist": "WILLIE COLÓN & RUBÉN BLADES",
+        "instrumental": false
+      }
+    ],
+    "2456bb77": [
+      "If You Leave — ORCHESTRALMANOUVRESINTHEDARK",
+      {
+        "artist": "ORCHESTRALMANOUVRESINTHEDARK",
+        "instrumental": false
+      }
+    ],
+    "25bc582e": [
+      "Stop The World And Let Me Off — MERLE HAGGARD",
+      {
+        "artist": "MERLE HAGGARD",
+        "instrumental": false
+      }
+    ],
+    "25c97ac7": [
+      "Mariposas en el Estómago — RAINAO & EL LABERINTO DEL COCO",
+      {
+        "artist": "RAINAO & EL LABERINTO DEL COCO",
+        "instrumental": false
+      }
+    ],
+    "25d709b6": [
+      "Girl — MYKE TOWERS",
+      {
+        "artist": "MYKE TOWERS",
+        "instrumental": false
+      }
+    ],
+    "2605a362": [
+      "SEEK AND DESTROY — METALLICA",
+      {
+        "artist": "METALLICA",
+        "instrumental": false
+      }
+    ],
+    "26092388": [
+      "Cool Kids — ECHOSMITH",
+      {
+        "artist": "ECHOSMITH",
+        "instrumental": false
+      }
+    ],
+    "2627edbe": [
+      "Tonight, Tonight, Tonight — GENESIS / PHIL COLLINS",
+      {
+        "artist": "GENESIS / PHIL COLLINS",
+        "instrumental": false
+      }
+    ],
+    "27442107": [
+      "Wassup Gway — FAMOUS SALLY & YB",
+      {
+        "artist": "FAMOUS SALLY & YB",
+        "instrumental": false
+      }
+    ],
+    "277e1c43": [
+      "BAND4BAND — CENTRAL CEE FT. LIL BABY",
+      {
+        "artist": "CENTRAL CEE FT. LIL BABY",
+        "instrumental": false
+      }
+    ],
+    "27ec3bea": [
+      "symphonyfm debussy nocturnesl91nocturnesfetes — DEBUSSY",
+      {
+        "artist": "DEBUSSY",
+        "instrumental": true
+      }
+    ],
+    "28bace54": [
+      "SICKO MODE — TRAVIS SCOTT / DRAKE",
+      {
+        "artist": "TRAVIS SCOTT / DRAKE",
+        "instrumental": false
+      }
+    ],
+    "28f70085": [
+      "Goro City — MANU DIBANGO",
+      {
+        "artist": "MANU DIBANGO",
+        "instrumental": false
+      }
+    ],
+    "29054e0d": [
+      "If You Love Somebody Set Them Free — STING / THE POLICE",
+      {
+        "artist": "STING / THE POLICE",
+        "instrumental": false
+      }
+    ],
+    "2938ad71": [
+      "Hurt So Good — SUSAN CADOGAN",
+      {
+        "artist": "SUSAN CADOGAN",
+        "instrumental": false
+      }
+    ],
+    "294fc948": [
+      "Heartbeat — RED 7",
+      {
+        "artist": "RED 7",
+        "instrumental": false
+      }
+    ],
+    "29a55305": [
+      "I Guess That's Why They Call It The Blues — ELTON JOHN",
+      {
+        "artist": "ELTON JOHN",
+        "instrumental": false
+      }
+    ],
+    "29cc937a": [
+      "Tranble — ROODY ROODBOY",
+      {
+        "artist": "ROODY ROODBOY",
+        "instrumental": false
+      }
+    ],
+    "29ebf133": [
+      "Bring Me Down — FRED JESSE / FREDAGAIN / JESSERUTHERFORD",
+      {
+        "artist": "FRED JESSE / FREDAGAIN / JESSERUTHERFORD",
+        "instrumental": false
+      }
+    ],
+    "29fecb09": [
+      "JESSICA — MICHAELBRUN / JBALVIN / SAINTJHN / JPERRY / CHARLYBLACK",
+      {
+        "artist": "MICHAELBRUN / JBALVIN / SAINTJHN / JPERRY / CHARLYBLACK",
+        "instrumental": false
+      }
+    ],
+    "2a54c716": [
+      "La Cartera — ORQUESTAHARLOW / JUNIORGONZALEZ",
+      {
+        "artist": "ORQUESTAHARLOW / JUNIORGONZALEZ",
+        "instrumental": false
+      }
+    ],
+    "2a960d3b": [
+      "Intimate Connection — KLEEER",
+      {
+        "artist": "KLEEER",
+        "instrumental": false
+      }
+    ],
+    "2acf5947": [
+      "Be Her — ELLA LANGLEY",
+      {
+        "artist": "ELLA LANGLEY",
+        "instrumental": false
+      }
+    ],
+    "2b42b8a8": [
+      "DUMMY — KEY GLOCK",
+      {
+        "artist": "KEY GLOCK",
+        "instrumental": false
+      }
+    ],
+    "2cc8aec9": [
+      "Birthday Sex — JEREMIH",
+      {
+        "artist": "JEREMIH",
+        "instrumental": false
+      }
+    ],
+    "2cd0cfc3": [
+      "Panama — VAN HALEN / DAVID LEE ROTH",
+      {
+        "artist": "VAN HALEN / DAVID LEE ROTH",
+        "instrumental": false
+      }
+    ],
+    "2d0acf30": [
+      "Shay'sana — DJ LAG & ROBOT BOII FT. KAMO MPHELA",
+      {
+        "artist": "DJ LAG & ROBOT BOII FT. KAMO MPHELA",
+        "instrumental": false
+      }
+    ],
+    "2d1ec1dc": [
+      "Alone — HEART",
+      {
+        "artist": "HEART",
+        "instrumental": false
+      }
+    ],
+    "2d5e5d0e": [
+      "La Mamá de la Mamá — ELALFA / ELCHERRYSCOM / CJ",
+      {
+        "artist": "ELALFA / ELCHERRYSCOM / CJ",
+        "instrumental": false
+      }
+    ],
+    "2dd6e9ea": [
+      "Tell Me — GROOVE THEORY",
+      {
+        "artist": "GROOVE THEORY",
+        "instrumental": false
+      }
+    ],
+    "2e2e5a90": [
+      "The Attention Deficit Track — SKREAM & JACKMASTER",
+      {
+        "artist": "SKREAM & JACKMASTER",
+        "instrumental": true
+      }
+    ],
+    "2e786dc5": [
+      "I've Been Down — HANK WILLIAMS JR.",
+      {
+        "artist": "HANK WILLIAMS JR.",
+        "instrumental": false
+      }
+    ],
+    "2eda759c": [
+      "Lovin' Every Minute Of It — Loverboy",
+      {
+        "artist": "Loverboy",
+        "instrumental": false
+      }
+    ],
+    "2ee30221": [
+      "Dior — POP SMOKE",
+      {
+        "artist": "POP SMOKE",
+        "instrumental": false
+      }
+    ],
+    "2f224852": [
+      "Power Trip — JENNIE",
+      {
+        "artist": "JENNIE",
+        "instrumental": false
+      }
+    ],
+    "2f5075dd": [
+      "Had A Dad — JANE'S ADDICTION",
+      {
+        "artist": "JANE'S ADDICTION",
+        "instrumental": false
+      }
+    ],
+    "2faf3f40": [
+      "Dimples — JOHN LEE HOOKER",
+      {
+        "artist": "JOHN LEE HOOKER",
+        "instrumental": false
+      }
+    ],
+    "2faf7ab4": [
+      "Living On A Thin Line — THE KINKS",
+      {
+        "artist": "THE KINKS",
+        "instrumental": false
+      }
+    ],
+    "2fb8a693": [
+      "Break My Stride — MATTHEW WILDER",
+      {
+        "artist": "MATTHEW WILDER",
+        "instrumental": false
+      }
+    ],
+    "300d5c9b": [
+      "We Don't Have To Take Our Clothes Off — JERMAINE STEWART",
+      {
+        "artist": "JERMAINE STEWART",
+        "instrumental": false
+      }
+    ],
+    "300e6594": [
+      "BODY ROCK — PAWSA / FASTEDDIE",
+      {
+        "artist": "PAWSA / FASTEDDIE",
+        "instrumental": false
+      }
+    ],
+    "301cbd03": [
+      "Abu Simbel — WHOMADEWHO & RAMPA",
+      {
+        "artist": "WHOMADEWHO & RAMPA",
+        "instrumental": false
+      }
+    ],
+    "30a92124": [
+      "Crosswind — BILLY COBHAM",
+      {
+        "artist": "BILLY COBHAM",
+        "instrumental": true
+      }
+    ],
+    "30dd1e73": [
+      "Kiss The Bride — ELTON JOHN",
+      {
+        "artist": "ELTON JOHN",
+        "instrumental": false
+      }
+    ],
+    "3101a10b": [
+      "WHEN YOURE IN LOVE — DR. HOOK",
+      {
+        "artist": "DR. HOOK",
+        "instrumental": false
+      }
+    ],
+    "3121af73": [
+      "FUSE ONE SILK — FUSE ONE",
+      {
+        "artist": "FUSE ONE",
+        "instrumental": true
+      }
+    ],
+    "312d3529": [
+      "Your Sweetness Is My Weakness — BARRY WHITE",
+      {
+        "artist": "BARRY WHITE",
+        "instrumental": false
+      }
+    ],
+    "31721604": [
+      "XANNY FAMILY — FUTURE",
+      {
+        "artist": "FUTURE",
+        "instrumental": false
+      }
+    ],
+    "31b5e591": [
+      "AINT THE TIME — QUEEN YAHNA",
+      {
+        "artist": "QUEEN YAHNA",
+        "instrumental": false
+      }
+    ],
+    "31f3af7e": [
+      "Coming Back To Life — ALINE UMBER & MAXIME DB FT. ANDRÉ BAUM",
+      {
+        "artist": "ALINE UMBER & MAXIME DB FT. ANDRÉ BAUM",
+        "instrumental": false
+      }
+    ],
+    "324251c9": [
+      "Hustlin' — RICK ROSS",
+      {
+        "artist": "RICK ROSS",
+        "instrumental": false
+      }
+    ],
+    "32e0742b": [
+      "Brokey — LATTO",
+      {
+        "artist": "LATTO",
+        "instrumental": false
+      }
+    ],
+    "337da4c8": [
+      "Love Sex Magic — CIARA FT. JUSTIN TIMBERLAKE",
+      {
+        "artist": "CIARA FT. JUSTIN TIMBERLAKE",
+        "instrumental": false
+      }
+    ],
+    "3404c3b0": [
+      "Hoochie Coochie — SEXYY RED",
+      {
+        "artist": "SEXYY RED",
+        "instrumental": false
+      }
+    ],
+    "3424e3b2": [
+      "Oyster — CHLOE MORIONDO",
+      {
+        "artist": "CHLOE MORIONDO",
+        "instrumental": false
+      }
+    ],
+    "347109f4": [
+      "Milandu Bhe — DJ MORUTI",
+      {
+        "artist": "DJ MORUTI",
+        "instrumental": false
+      }
+    ],
+    "34bb62a1": [
+      "Tomorrow — NTOMBI NDABA",
+      {
+        "artist": "NTOMBI NDABA",
+        "instrumental": false
+      }
+    ],
+    "3546228f": [
+      "Funky Sea, Funky Dew — THE BRECKER BROTHERS",
+      {
+        "artist": "THE BRECKER BROTHERS",
+        "instrumental": true
+      }
+    ],
+    "356943c2": [
+      "Que Viva Changó — WILLY CHIRINO & ALBITA RODRÍGUEZ",
+      {
+        "artist": "WILLY CHIRINO & ALBITA RODRÍGUEZ",
+        "instrumental": false
+      }
+    ],
+    "35a4f059": [
+      "MAGIC GOUYAD SIX — R DYDY",
+      {
+        "artist": "R DYDY",
+        "instrumental": false
+      }
+    ],
+    "35a6f536": [
+      "Last Thing You Need — MORGAN WALLEN",
+      {
+        "artist": "MORGAN WALLEN",
+        "instrumental": false
+      }
+    ],
+    "368bc64d": [
+      "Shakedown — BOB SEGER",
+      {
+        "artist": "BOB SEGER",
+        "instrumental": false
+      }
+    ],
+    "36a3d795": [
+      "SymphonyFM RAVEL LaValse — RAVEL",
+      {
+        "artist": "RAVEL",
+        "instrumental": true
+      }
+    ],
+    "37153765": [
+      "Are You Ready — CARIMI",
+      {
+        "artist": "CARIMI",
+        "instrumental": false
+      }
+    ],
+    "372714e5": [
+      "Move Your Body — XPANSIONS",
+      {
+        "artist": "XPANSIONS",
+        "instrumental": false
+      }
+    ],
+    "37501b2c": [
+      "The Damage You've Done — TOM PETTY AND THE HEARTBREAKERS",
+      {
+        "artist": "TOM PETTY AND THE HEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "377e4375": [
+      "Caught You In A Lie — LOUISA MARK",
+      {
+        "artist": "LOUISA MARK",
+        "instrumental": false
+      }
+    ],
+    "37d77d71": [
+      "No Flockin' — KODAK BLACK",
+      {
+        "artist": "KODAK BLACK",
+        "instrumental": false
+      }
+    ],
+    "3802025f": [
+      "La Hija De Lola — CHARLIE PALMIERI",
+      {
+        "artist": "CHARLIE PALMIERI",
+        "instrumental": false
+      }
+    ],
+    "3871cf7a": [
+      "The Fireman — GEORGE STRAIT",
+      {
+        "artist": "GEORGE STRAIT",
+        "instrumental": false
+      }
+    ],
+    "388d0d59": [
+      "REBIRTH OF SLICK DP — DIGABLE PLANETS / KASSA OVERALL",
+      {
+        "artist": "DIGABLE PLANETS / KASSA OVERALL",
+        "instrumental": false
+      }
+    ],
+    "396d1150": [
+      "I Am The Law — ANTHRAX",
+      {
+        "artist": "ANTHRAX",
+        "instrumental": false
+      }
+    ],
+    "3a1145f1": [
+      "Prove It To You — BRITTANY HOWARD",
+      {
+        "artist": "BRITTANY HOWARD",
+        "instrumental": false
+      }
+    ],
+    "3a248e81": [
+      "LES MANZIEL — WIM DAMRI",
+      {
+        "artist": "WIM DAMRI",
+        "instrumental": false
+      }
+    ],
+    "3a4710ae": [
+      "Valerie — STEVE WINWOOD",
+      {
+        "artist": "STEVE WINWOOD",
+        "instrumental": false
+      }
+    ],
+    "3aa3fca4": [
+      "Georgy Porgy — TOTO",
+      {
+        "artist": "TOTO",
+        "instrumental": false
+      }
+    ],
+    "3ac5ed7b": [
+      "Louisiana Saturday Night — MEL MCDANIEL",
+      {
+        "artist": "MEL MCDANIEL",
+        "instrumental": false
+      }
+    ],
+    "3b0298ea": [
+      "Emerge — FISCHERSPOONER",
+      {
+        "artist": "FISCHERSPOONER",
+        "instrumental": false
+      }
+    ],
+    "3b0774a7": [
+      "Fantastic Man — WILLIAM ONYEABOR",
+      {
+        "artist": "WILLIAM ONYEABOR",
+        "instrumental": false
+      }
+    ],
+    "3b2670cd": [
+      "Friends — JUSTIN BIEBER & BLOODPOP®",
+      {
+        "artist": "JUSTIN BIEBER & BLOODPOP®",
+        "instrumental": false
+      }
+    ],
+    "3b4feecf": [
+      "DAMN IT FEELS GOOD — GETO BOYS",
+      {
+        "artist": "GETO BOYS",
+        "instrumental": false
+      }
+    ],
+    "3bc56d17": [
+      "Back On The Road — ICEWEAR VEZZO",
+      {
+        "artist": "ICEWEAR VEZZO",
+        "instrumental": false
+      }
+    ],
+    "3c4e116f": [
+      "Can't You See — TOTAL FT. THE NOTORIOUS B.I.G.",
+      {
+        "artist": "TOTAL FT. THE NOTORIOUS B.I.G.",
+        "instrumental": false
+      }
+    ],
+    "3c788e76": [
+      "Pickup Man — JOE DIFFIE",
+      {
+        "artist": "JOE DIFFIE",
+        "instrumental": false
+      }
+    ],
+    "3d6dec6e": [
+      "Earthquake — JISOO",
+      {
+        "artist": "JISOO",
+        "instrumental": false
+      }
+    ],
+    "3df8b3c8": [
+      "THREE HUNDRED BLACKOUT — KODAK BLACK",
+      {
+        "artist": "KODAK BLACK",
+        "instrumental": false
+      }
+    ],
+    "3e4dbda4": [
+      "Got Me Under Pressure — ZZ TOP",
+      {
+        "artist": "ZZ TOP",
+        "instrumental": false
+      }
+    ],
+    "3e544731": [
+      "State Of Independence — DONNA SUMMER",
+      {
+        "artist": "DONNA SUMMER",
+        "instrumental": false
+      }
+    ],
+    "3ea777c5": [
+      "Koul Non — KING POSSE",
+      {
+        "artist": "KING POSSE",
+        "instrumental": false
+      }
+    ],
+    "3ee071c2": [
+      "Keep On Dancing — KIKI GYAN",
+      {
+        "artist": "KIKI GYAN",
+        "instrumental": false
+      }
+    ],
+    "3f0fdc0a": [
+      "Bemba Colorá — CELIA CRUZ",
+      {
+        "artist": "CELIA CRUZ",
+        "instrumental": false
+      }
+    ],
+    "3f63dbba": [
+      "Descarga Cubana — CACHAO",
+      {
+        "artist": "CACHAO",
+        "instrumental": false
+      }
+    ],
+    "3fde28e0": [
+      "2 Phones — KEVIN GATES",
+      {
+        "artist": "KEVIN GATES",
+        "instrumental": false
+      }
+    ],
+    "3ff3fa75": [
+      "Rotten To The Core — OVERKILL",
+      {
+        "artist": "OVERKILL",
+        "instrumental": false
+      }
+    ],
+    "4005efa9": [
+      "Vibin' With The Dimez — REAL DIMEZ",
+      {
+        "artist": "REAL DIMEZ",
+        "instrumental": false
+      }
+    ],
+    "4007c34a": [
+      "A Good Heart — FEARGAL SHARKEY",
+      {
+        "artist": "FEARGAL SHARKEY",
+        "instrumental": false
+      }
+    ],
+    "40389bb2": [
+      "Atmosphere Strut — CLOUD ONE",
+      {
+        "artist": "CLOUD ONE",
+        "instrumental": false
+      }
+    ],
+    "40ba755c": [
+      "On The Hotline — PRETTY RICKY",
+      {
+        "artist": "PRETTY RICKY",
+        "instrumental": false
+      }
+    ],
+    "413bd86a": [
+      "Pop Bottles — BIRDMAN FT. LIL WAYNE",
+      {
+        "artist": "BIRDMAN FT. LIL WAYNE",
+        "instrumental": false
+      }
+    ],
+    "418f52f8": [
+      "Lips Like Sugar — ECHO & THE BUNNYMEN",
+      {
+        "artist": "ECHO & THE BUNNYMEN",
+        "instrumental": false
+      }
+    ],
+    "41cf086d": [
+      "QUES ES LO QUE HARE PARA AMARTE — LUISANTONIODIAZ / SOLBANDA",
+      {
+        "artist": "LUISANTONIODIAZ / SOLBANDA",
+        "instrumental": false
+      }
+    ],
+    "42885135": [
+      "Stupid Girl — TREVOR M. SIMPSON & HI LO SINGERS",
+      {
+        "artist": "TREVOR M. SIMPSON & HI LO SINGERS",
+        "instrumental": false
+      }
+    ],
+    "42991879": [
+      "Home Now — ALINEUMBER / KROL / TILLMANOSTENDARP",
+      {
+        "artist": "ALINEUMBER / KROL / TILLMANOSTENDARP",
+        "instrumental": false
+      }
+    ],
+    "42a5fd7e": [
+      "Overtown Lights — STANLEY CLARKE / YUSSEFDAYES / ROBERTGLASPER",
+      {
+        "artist": "STANLEY CLARKE / YUSSEFDAYES / ROBERTGLASPER",
+        "instrumental": true
+      }
+    ],
+    "43403c30": [
+      "Jump Into The Fire — HARRY NILSSON",
+      {
+        "artist": "HARRY NILSSON",
+        "instrumental": false
+      }
+    ],
+    "43f751e6": [
+      "Positive — JAMBACK",
+      {
+        "artist": "JAMBACK",
+        "instrumental": false
+      }
+    ],
+    "44a46924": [
+      "Dream Weaver — GARY WRIGHT",
+      {
+        "artist": "GARY WRIGHT",
+        "instrumental": false
+      }
+    ],
+    "44bb0706": [
+      "FASTLOVE — GEORGE MICHAEL",
+      {
+        "artist": "GEORGE MICHAEL",
+        "instrumental": false
+      }
+    ],
+    "44d090fd": [
+      "Addicted — LARRY LATENIGHT",
+      {
+        "artist": "LARRY LATENIGHT",
+        "instrumental": false
+      }
+    ],
+    "45b8b1c7": [
+      "Tu Me Touches — T-VICE",
+      {
+        "artist": "T-VICE",
+        "instrumental": false
+      }
+    ],
+    "45cea6e2": [
+      "Candy — ROSALÍA",
+      {
+        "artist": "ROSALÍA",
+        "instrumental": false
+      }
+    ],
+    "45d29468": [
+      "Tvoj Svijet — BRAZIL",
+      {
+        "artist": "BRAZIL",
+        "instrumental": false
+      }
+    ],
+    "46aa5a48": [
+      "Ride Like The Wind — CHRISTOPHER CROSS",
+      {
+        "artist": "CHRISTOPHER CROSS",
+        "instrumental": false
+      }
+    ],
+    "48895a0d": [
+      "North American Scum — LCD SOUNDSYSTEM",
+      {
+        "artist": "LCD SOUNDSYSTEM",
+        "instrumental": false
+      }
+    ],
+    "495fa0b8": [
+      "Mutual Death Warrant — POWER TRIP",
+      {
+        "artist": "POWER TRIP",
+        "instrumental": false
+      }
+    ],
+    "4a2bac4d": [
+      "I'm a Monster — ATL JACOB",
+      {
+        "artist": "ATL JACOB",
+        "instrumental": false
+      }
+    ],
+    "4a8a0022": [
+      "Dr. Beat — GLORIAESTEFANMIAMISOUNDMACHINE",
+      {
+        "artist": "GLORIAESTEFANMIAMISOUNDMACHINE",
+        "instrumental": false
+      }
+    ],
+    "4af87e5a": [
+      "Dance With Me — 112",
+      {
+        "artist": "112",
+        "instrumental": false
+      }
+    ],
+    "4b085e64": [
+      "Friend Do Remix — BELLY GANG KUSHINGTON FT. YKNIECE",
+      {
+        "artist": "BELLY GANG KUSHINGTON FT. YKNIECE",
+        "instrumental": false
+      }
+    ],
+    "4b18c808": [
+      "Infatuation — ROD STEWART",
+      {
+        "artist": "ROD STEWART",
+        "instrumental": false
+      }
+    ],
+    "4b7c7484": [
+      "Silly Games — JANET KAY",
+      {
+        "artist": "JANET KAY",
+        "instrumental": false
+      }
+    ],
+    "4ba0feef": [
+      "That's It — YUNG LEAN FT. FUTURE & METRO BOOMIN",
+      {
+        "artist": "YUNG LEAN FT. FUTURE & METRO BOOMIN",
+        "instrumental": false
+      }
+    ],
+    "4c24138e": [
+      "Shorty Wanna Ride — YOUNG BUCK",
+      {
+        "artist": "YOUNG BUCK",
+        "instrumental": false
+      }
+    ],
+    "4c4b96fe": [
+      "CONTEST — TRAVIS SCOTT & SOFAYGO",
+      {
+        "artist": "TRAVIS SCOTT & SOFAYGO",
+        "instrumental": false
+      }
+    ],
+    "4c524b6e": [
+      "Where The Party At — JAGGED EDGE FT. NELLY",
+      {
+        "artist": "JAGGED EDGE FT. NELLY",
+        "instrumental": false
+      }
+    ],
+    "4de49e49": [
+      "Llorarás — OSCAR D'LEÓN",
+      {
+        "artist": "OSCAR D'LEÓN",
+        "instrumental": false
+      }
+    ],
+    "4dffb655": [
+      "Mr Pot Scraper — BOSSMAN DLOW",
+      {
+        "artist": "BOSSMAN DLOW",
+        "instrumental": false
+      }
+    ],
+    "4e6fa284": [
+      "Lemon — U2",
+      {
+        "artist": "U2",
+        "instrumental": false
+      }
+    ],
+    "4eaf720e": [
+      "Yawa — FIREBOY DML",
+      {
+        "artist": "FIREBOY DML",
+        "instrumental": false
+      }
+    ],
+    "4ee823c1": [
+      "SAMURAI SAMBA HOUSE MIX — JAZZTRONIK",
+      {
+        "artist": "JAZZTRONIK",
+        "instrumental": false
+      }
+    ],
+    "4fbdbfa7": [
+      "Whip Appeal — BABYFACE",
+      {
+        "artist": "BABYFACE",
+        "instrumental": false
+      }
+    ],
+    "511a4593": [
+      "Freaky Girl — GUCCI MANE",
+      {
+        "artist": "GUCCI MANE",
+        "instrumental": false
+      }
+    ],
+    "51217220": [
+      "Cola — CAMELPHAT & ELDERBROOK",
+      {
+        "artist": "CAMELPHAT & ELDERBROOK",
+        "instrumental": false
+      }
+    ],
+    "51673eef": [
+      "The Conversation — HANK WILLIAMS JR. & WAYLON JENNINGS",
+      {
+        "artist": "HANK WILLIAMS JR. & WAYLON JENNINGS",
+        "instrumental": false
+      }
+    ],
+    "533cc75f": [
+      "Cookin — 21 Savage / METROBOOMIN / FUTURE",
+      {
+        "artist": "21 Savage / METROBOOMIN / FUTURE",
+        "instrumental": false
+      }
+    ],
+    "535b741b": [
+      "AFTER THE LOVE IS GONE — EARTH, WIND & FIRE",
+      {
+        "artist": "EARTH, WIND & FIRE",
+        "instrumental": false
+      }
+    ],
+    "54090fa5": [
+      "Fresh From Head To Toe — Billy Blue",
+      {
+        "artist": "Billy Blue",
+        "instrumental": false
+      }
+    ],
+    "541ce3d6": [
+      "What You Waiting For? — GWEN STEFANI",
+      {
+        "artist": "GWEN STEFANI",
+        "instrumental": false
+      }
+    ],
+    "5437e997": [
+      "Sexy Magic — CA7RIEL & PACO AMOROSO, PINKPANTHERESS, FRED AGAIN.., ETIENNE DE CRÉCY",
+      {
+        "artist": "CA7RIEL & PACO AMOROSO, PINKPANTHERESS, FRED AGAIN.., ETIENNE DE CRÉCY",
+        "instrumental": false
+      }
+    ],
+    "545b8df9": [
+      "RCKSTRLIVING — HXG FT. TANA & QUAVO",
+      {
+        "artist": "HXG FT. TANA & QUAVO",
+        "instrumental": false
+      }
+    ],
+    "54fdc7ce": [
+      "No Lie — 2 CHAINZ FT. DRAKE",
+      {
+        "artist": "2 CHAINZ FT. DRAKE",
+        "instrumental": false
+      }
+    ],
+    "5596962e": [
+      "Mi Tierra — GLORIA ESTEFAN",
+      {
+        "artist": "GLORIA ESTEFAN",
+        "instrumental": false
+      }
+    ],
+    "55a29287": [
+      "Green Light — LORDE",
+      {
+        "artist": "LORDE",
+        "instrumental": false
+      }
+    ],
+    "55d0c8be": [
+      "Find Your Way Back — Jefferson Starship",
+      {
+        "artist": "Jefferson Starship",
+        "instrumental": false
+      }
+    ],
+    "55db64e1": [
+      "School Days — STANLEY CLARKE / GEORGEDUKE",
+      {
+        "artist": "STANLEY CLARKE / GEORGEDUKE",
+        "instrumental": false
+      }
+    ],
+    "56131052": [
+      "Solid — ASHFORDANDSIMPSON",
+      {
+        "artist": "ASHFORDANDSIMPSON",
+        "instrumental": false
+      }
+    ],
+    "562b6808": [
+      "The Flame — CHEAP TRICK",
+      {
+        "artist": "CHEAP TRICK",
+        "instrumental": false
+      }
+    ],
+    "56a803fe": [
+      "Sarama — OUMOU SANGARÉ",
+      {
+        "artist": "OUMOU SANGARÉ",
+        "instrumental": false
+      }
+    ],
+    "56c6dc30": [
+      "Overnite — SCRITTI POLITTI",
+      {
+        "artist": "SCRITTI POLITTI",
+        "instrumental": false
+      }
+    ],
+    "578286a9": [
+      "Pound Town — SEXYY RED & TAY KEITH",
+      {
+        "artist": "SEXYY RED & TAY KEITH",
+        "instrumental": false
+      }
+    ],
+    "586b12c3": [
+      "Joha — ASAKE",
+      {
+        "artist": "ASAKE",
+        "instrumental": false
+      }
+    ],
+    "58752922": [
+      "Vanity Kills — ABC",
+      {
+        "artist": "ABC",
+        "instrumental": false
+      }
+    ],
+    "58bdf58b": [
+      "SI ES TRUCHO ES TRUCHO — AXELRULAY / FARRUKO / ELALFA",
+      {
+        "artist": "AXELRULAY / FARRUKO / ELALFA",
+        "instrumental": false
+      }
+    ],
+    "59135a46": [
+      "7.62 God — POOH SHIESTY",
+      {
+        "artist": "POOH SHIESTY",
+        "instrumental": false
+      }
+    ],
+    "5928389c": [
+      "Geburt Einer Nation — LAIBACH",
+      {
+        "artist": "LAIBACH",
+        "instrumental": false
+      }
+    ],
+    "5929ef9d": [
+      "Lola — HEINZ RUDOLF KUNZE",
+      {
+        "artist": "HEINZ RUDOLF KUNZE",
+        "instrumental": false
+      }
+    ],
+    "592ed343": [
+      "Push It — RICK ROSS",
+      {
+        "artist": "RICK ROSS",
+        "instrumental": false
+      }
+    ],
+    "5aab0ec5": [
+      "We On This Ride — CHRIS STASSY",
+      {
+        "artist": "CHRIS STASSY",
+        "instrumental": false
+      }
+    ],
+    "5b98da0c": [
+      "THE CHURCH REMIX — RAMPA / DJLAG / PALMSTRAX",
+      {
+        "artist": "RAMPA / DJLAG / PALMSTRAX",
+        "instrumental": false
+      }
+    ],
+    "5c0c3137": [
+      "Rake It Up — YO GOTTI FT. NICKI MINAJ",
+      {
+        "artist": "YO GOTTI FT. NICKI MINAJ",
+        "instrumental": false
+      }
+    ],
+    "5c288cfb": [
+      "Walking In The Rain — PHUONG THANH",
+      {
+        "artist": "PHUONG THANH",
+        "instrumental": false
+      }
+    ],
+    "5c52c722": [
+      "Go Shorty — LATTO FT. FLO MILLI",
+      {
+        "artist": "LATTO FT. FLO MILLI",
+        "instrumental": false
+      }
+    ],
+    "5c9a1e5b": [
+      "SLoPE VIP — FACTA FT. WARRIOR QUEEN & KILLA P",
+      {
+        "artist": "FACTA FT. WARRIOR QUEEN & KILLA P",
+        "instrumental": false
+      }
+    ],
+    "5d0ecf84": [
+      "SYMPHONYFM BACH MASSINBMINOR SANCTUS — BACH",
+      {
+        "artist": "BACH",
+        "instrumental": false
+      }
+    ],
+    "5d1c4c4e": [
+      "Flesh For Fantasy — BILLY IDOL",
+      {
+        "artist": "BILLY IDOL",
+        "instrumental": false
+      }
+    ],
+    "5d7014e1": [
+      "El Makinon — KAROL G & MARIAH ANGELIQ",
+      {
+        "artist": "KAROL G & MARIAH ANGELIQ",
+        "instrumental": false
+      }
+    ],
+    "5dba0559": [
+      "DUMBAI — CA7RIEL & PACO AMOROSO",
+      {
+        "artist": "CA7RIEL & PACO AMOROSO",
+        "instrumental": false
+      }
+    ],
+    "5dcd93e1": [
+      "Rhinestone Cowboy — GLEN CAMPBELL",
+      {
+        "artist": "GLEN CAMPBELL",
+        "instrumental": false
+      }
+    ],
+    "5e51c47e": [
+      "Hard To Say I'm Sorry — CHICAGO",
+      {
+        "artist": "CHICAGO",
+        "instrumental": false
+      }
+    ],
+    "5e7a66c9": [
+      "Hot Together — THE POINTER SISTERS",
+      {
+        "artist": "THE POINTER SISTERS",
+        "instrumental": false
+      }
+    ],
+    "5ebec62e": [
+      "Hold On, We're Going Home — DRAKE",
+      {
+        "artist": "DRAKE",
+        "instrumental": false
+      }
+    ],
+    "5ed5b4de": [
+      "MIDNIGHT SUN — ZARA LARSSON / PINKPANTHERESS",
+      {
+        "artist": "ZARA LARSSON / PINKPANTHERESS",
+        "instrumental": false
+      }
+    ],
+    "5f1bdc4b": [
+      "The Wild One, Forever — TOM PETTY AND THE HEARTBREAKERS",
+      {
+        "artist": "TOM PETTY AND THE HEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "5f1c8a2a": [
+      "Didn't It Rain — SISTER ROSETTA THARPE FT. MARIE KNIGHT & SAM PRICE TRIO",
+      {
+        "artist": "SISTER ROSETTA THARPE FT. MARIE KNIGHT & SAM PRICE TRIO",
+        "instrumental": false
+      }
+    ],
+    "5fc440d0": [
+      "Burning Jungle — OFEGE",
+      {
+        "artist": "OFEGE",
+        "instrumental": false
+      }
+    ],
+    "6045090e": [
+      "All Out Of Love — AIR SUPPLY",
+      {
+        "artist": "AIR SUPPLY",
+        "instrumental": false
+      }
+    ],
+    "6085edfc": [
+      "Optimistic — SOUNDS OF BLACKNESS",
+      {
+        "artist": "SOUNDS OF BLACKNESS",
+        "instrumental": false
+      }
+    ],
+    "60fa4698": [
+      "Blowin' Smoke — BADBADNOTGOOD / RANDYBRECKER",
+      {
+        "artist": "BADBADNOTGOOD / RANDYBRECKER",
+        "instrumental": true
+      }
+    ],
+    "60fcfdf8": [
+      "I Didn't Mean To Turn You On — ROBERT PALMER",
+      {
+        "artist": "ROBERT PALMER",
+        "instrumental": false
+      }
+    ],
+    "61329fb5": [
+      "Bonded By Blood — EXODUS",
+      {
+        "artist": "EXODUS",
+        "instrumental": false
+      }
+    ],
+    "62418565": [
+      "One Night/All Night — JUSTICE & TAME IMPALA",
+      {
+        "artist": "JUSTICE & TAME IMPALA",
+        "instrumental": false
+      }
+    ],
+    "625cdcfa": [
+      "Searching — CHANGE",
+      {
+        "artist": "CHANGE",
+        "instrumental": false
+      }
+    ],
+    "62e35cf2": [
+      "IS THERE ANY WAY — JESSI COLTER",
+      {
+        "artist": "JESSI COLTER",
+        "instrumental": false
+      }
+    ],
+    "632681d9": [
+      "Wildflowers — TOM PETTY / THEHEARTBREAKERS",
+      {
+        "artist": "TOM PETTY / THEHEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "636dd3a0": [
+      "Hammer To Fall — QUEEN",
+      {
+        "artist": "QUEEN",
+        "instrumental": false
+      }
+    ],
+    "63bf934a": [
+      "Runaway — BON JOVI",
+      {
+        "artist": "BON JOVI",
+        "instrumental": false
+      }
+    ],
+    "6428bfa2": [
+      "Everybody Have Fun Tonight — WANG CHUNG",
+      {
+        "artist": "WANG CHUNG",
+        "instrumental": false
+      }
+    ],
+    "647706a7": [
+      "Ligia Elena — WILLIE COLÓN & RUBÉN BLADES",
+      {
+        "artist": "WILLIE COLÓN & RUBÉN BLADES",
+        "instrumental": false
+      }
+    ],
+    "649da73b": [
+      "Slow Down — LOOSE ENDS",
+      {
+        "artist": "LOOSE ENDS",
+        "instrumental": false
+      }
+    ],
+    "65389468": [
+      "Government — BALCONY MIX AFRICA FT. MAJOR LEAGUE DJZ, FOCALISTIC, LADY DU, LUUDADEEJAY & AUNTY GELATO",
+      {
+        "artist": "BALCONY MIX AFRICA FT. MAJOR LEAGUE DJZ, FOCALISTIC, LADY DU, LUUDADEEJAY & AUNTY GELATO",
+        "instrumental": false
+      }
+    ],
+    "65dbb0cb": [
+      "Hey Mr. D.J. — ZHANÉ",
+      {
+        "artist": "ZHANÉ",
+        "instrumental": false
+      }
+    ],
+    "66508fe8": [
+      "Seen It All — JEEZY FT. JAŸ-Z",
+      {
+        "artist": "JEEZY FT. JAŸ-Z",
+        "instrumental": false
+      }
+    ],
+    "665110f6": [
+      "No Sucker — LIL BABY & MONEYBAGG YO",
+      {
+        "artist": "LIL BABY & MONEYBAGG YO",
+        "instrumental": false
+      }
+    ],
+    "66e0c532": [
+      "Steamy Windows — TINA TURNER",
+      {
+        "artist": "TINA TURNER",
+        "instrumental": false
+      }
+    ],
+    "67400bd6": [
+      "Steppin' Out — JOE JACKSON",
+      {
+        "artist": "JOE JACKSON",
+        "instrumental": false
+      }
+    ],
+    "67466a4f": [
+      "Raining Blood — SLAYER",
+      {
+        "artist": "SLAYER",
+        "instrumental": false
+      }
+    ],
+    "674a7b81": [
+      "Around The World — DAFT PUNK",
+      {
+        "artist": "DAFT PUNK",
+        "instrumental": false
+      }
+    ],
+    "67732f03": [
+      "Bills Paid — DJKHALED / LATTO / CITYGIRLS / SPECIAL / JT",
+      {
+        "artist": "DJKHALED / LATTO / CITYGIRLS / SPECIAL / JT",
+        "instrumental": false
+      }
+    ],
+    "679e284e": [
+      "Fake — ALEXANDER O'NEAL",
+      {
+        "artist": "ALEXANDER O'NEAL",
+        "instrumental": false
+      }
+    ],
+    "67b48686": [
+      "OLA AUTA POU FOVAMAI — ALKISTIS PROTOPSALTI",
+      {
+        "artist": "ALKISTIS PROTOPSALTI",
+        "instrumental": false
+      }
+    ],
+    "67fb7119": [
+      "People Are People — DEPECHE MODE",
+      {
+        "artist": "DEPECHE MODE",
+        "instrumental": false
+      }
+    ],
+    "682cadf9": [
+      "Handcuffs — PARLIAMENT",
+      {
+        "artist": "PARLIAMENT",
+        "instrumental": false
+      }
+    ],
+    "687519a5": [
+      "EoO — BAD BUNNY",
+      {
+        "artist": "BAD BUNNY",
+        "instrumental": false
+      }
+    ],
+    "68814edf": [
+      "The Way It Is — BRUCE HORNSBY AND THE RANGE",
+      {
+        "artist": "BRUCE HORNSBY AND THE RANGE",
+        "instrumental": false
+      }
+    ],
+    "689c6275": [
+      "Looking For A New Love — JODY WATLEY",
+      {
+        "artist": "JODY WATLEY",
+        "instrumental": false
+      }
+    ],
+    "69074e2e": [
+      "Money For Nothing — DIRE STRAITS",
+      {
+        "artist": "DIRE STRAITS",
+        "instrumental": false
+      }
+    ],
+    "697187f7": [
+      "Love On Your Side — THE THOMPSON TWINS",
+      {
+        "artist": "THE THOMPSON TWINS",
+        "instrumental": false
+      }
+    ],
+    "6a0823dd": [
+      "Black Panta — LEEPERRY / THEUPSETTERS",
+      {
+        "artist": "LEEPERRY / THEUPSETTERS",
+        "instrumental": false
+      }
+    ],
+    "6a0fd449": [
+      "I Want A New Drug — HUEY LEWIS & THE NEWS",
+      {
+        "artist": "HUEY LEWIS & THE NEWS",
+        "instrumental": false
+      }
+    ],
+    "6a5d46f5": [
+      "A Country Boy Can Survive — HANK WILLIAMS JR.",
+      {
+        "artist": "HANK WILLIAMS JR.",
+        "instrumental": false
+      }
+    ],
+    "6a6351d5": [
+      "Territory — SEPULTURA",
+      {
+        "artist": "SEPULTURA",
+        "instrumental": false
+      }
+    ],
+    "6aacf2b7": [
+      "Suddenly Last Summer — THE MOTELS",
+      {
+        "artist": "THE MOTELS",
+        "instrumental": false
+      }
+    ],
+    "6b0feaa8": [
+      "STILL BALLIN — 2PAC / TRICK DADDY",
+      {
+        "artist": "2PAC / TRICK DADDY",
+        "instrumental": false
+      }
+    ],
+    "6b38b86c": [
+      "I Wanna Be Your Slave — MÅNESKIN",
+      {
+        "artist": "MÅNESKIN",
+        "instrumental": false
+      }
+    ],
+    "6b43ba7d": [
+      "What Love Is — ZIMMER90",
+      {
+        "artist": "ZIMMER90",
+        "instrumental": false
+      }
+    ],
+    "6bc31067": [
+      "I Am In Love — JENNIFER LARA",
+      {
+        "artist": "JENNIFER LARA",
+        "instrumental": false
+      }
+    ],
+    "6d3c7cd8": [
+      "No Discrimination — TONY ALLEN & THE AFRO MESSENGERS",
+      {
+        "artist": "TONY ALLEN & THE AFRO MESSENGERS",
+        "instrumental": false
+      }
+    ],
+    "6d58932f": [
+      "Pepas — FARRUKO",
+      {
+        "artist": "FARRUKO",
+        "instrumental": false
+      }
+    ],
+    "6ddc367b": [
+      "IF THERE ARE HEALTH FOOD STORES — FOOD COURTS / ANDRE3000",
+      {
+        "artist": "FOOD COURTS / ANDRE3000",
+        "instrumental": false
+      }
+    ],
+    "6df663dc": [
+      "Jaded — DISCLOSURE",
+      {
+        "artist": "DISCLOSURE",
+        "instrumental": false
+      }
+    ],
+    "6e6dbf3b": [
+      "My Life — MARY J. BLIGE",
+      {
+        "artist": "MARY J. BLIGE",
+        "instrumental": false
+      }
+    ],
+    "6fa6f0d3": [
+      "Big Pimpin' — JAŸ-Z FT. UGK",
+      {
+        "artist": "JAŸ-Z FT. UGK",
+        "instrumental": false
+      }
+    ],
+    "6fa7d8fa": [
+      "Lion — LITTLE SIMZ FT. OBONGJAYAR",
+      {
+        "artist": "LITTLE SIMZ FT. OBONGJAYAR",
+        "instrumental": false
+      }
+    ],
+    "7004e462": [
+      "Lucretia My Reflection — THE SISTERS OF MERCY",
+      {
+        "artist": "THE SISTERS OF MERCY",
+        "instrumental": false
+      }
+    ],
+    "70bcb3e1": [
+      "Casanova — LEVERT",
+      {
+        "artist": "LEVERT",
+        "instrumental": false
+      }
+    ],
+    "70f27662": [
+      "What U Gon' Do — LILJON / EASTSIDEBOYZ / LILSCRAPPY",
+      {
+        "artist": "LILJON / EASTSIDEBOYZ / LILSCRAPPY",
+        "instrumental": false
+      }
+    ],
+    "71155d82": [
+      "Neutron Dance — THE POINTER SISTERS",
+      {
+        "artist": "THE POINTER SISTERS",
+        "instrumental": false
+      }
+    ],
+    "71f2d4c8": [
+      "Head Over Heels — TEARS FOR FEARS",
+      {
+        "artist": "TEARS FOR FEARS",
+        "instrumental": false
+      }
+    ],
+    "71ff601f": [
+      "AGAINST ALL ODDS — PHIL COLLINS / GENESIS",
+      {
+        "artist": "PHIL COLLINS / GENESIS",
+        "instrumental": false
+      }
+    ],
+    "722c7b59": [
+      "Cooties (Remix) — REAL DIMEZ FT. SEXYY RED",
+      {
+        "artist": "REAL DIMEZ FT. SEXYY RED",
+        "instrumental": false
+      }
+    ],
+    "7299e4f8": [
+      "Dance With Me — 112",
+      {
+        "artist": "112",
+        "instrumental": false
+      }
+    ],
+    "72bb0265": [
+      "Malvada — BB TRICKZ",
+      {
+        "artist": "BB TRICKZ",
+        "instrumental": false
+      }
+    ],
+    "744aa7a1": [
+      "Up — CARDI B",
+      {
+        "artist": "CARDI B",
+        "instrumental": false
+      }
+    ],
+    "7462960d": [
+      "Players — COI LERAY",
+      {
+        "artist": "COI LERAY",
+        "instrumental": false
+      }
+    ],
+    "746465f0": [
+      "Gloria — MONA CARITA",
+      {
+        "artist": "MONA CARITA",
+        "instrumental": false
+      }
+    ],
+    "74c971b1": [
+      "Rock N Roll — CENTRAL CEE",
+      {
+        "artist": "CENTRAL CEE",
+        "instrumental": false
+      }
+    ],
+    "758568f6": [
+      "Suave Mix (Blass Remix) — CALLE 13",
+      {
+        "artist": "CALLE 13",
+        "instrumental": false
+      }
+    ],
+    "758e9986": [
+      "Maktoub — ALEWYA",
+      {
+        "artist": "ALEWYA",
+        "instrumental": false
+      }
+    ],
+    "759512c5": [
+      "Lazy — X-PRESS 2 FT. DAVID BYRNE",
+      {
+        "artist": "X-PRESS 2 FT. DAVID BYRNE",
+        "instrumental": false
+      }
+    ],
+    "75d0f8f5": [
+      "Sinfonía Agridulce — MEXICAN INSTITUTE OF SOUND",
+      {
+        "artist": "MEXICAN INSTITUTE OF SOUND",
+        "instrumental": false
+      }
+    ],
+    "75dc246e": [
+      "That's Not My Name — THE TING TINGS",
+      {
+        "artist": "THE TING TINGS",
+        "instrumental": false
+      }
+    ],
+    "760d2be4": [
+      "Anacaona — CHEO FELICIANO",
+      {
+        "artist": "CHEO FELICIANO",
+        "instrumental": false
+      }
+    ],
+    "7623c94b": [
+      "Humpin' Around — BOBBY BROWN",
+      {
+        "artist": "BOBBY BROWN",
+        "instrumental": false
+      }
+    ],
+    "76f772d4": [
+      "Dey Know — SHAWTY LO",
+      {
+        "artist": "SHAWTY LO",
+        "instrumental": false
+      }
+    ],
+    "77246024": [
+      "Duel (Bittersweet) — PROPAGANDA",
+      {
+        "artist": "PROPAGANDA",
+        "instrumental": false
+      }
+    ],
+    "77649fc4": [
+      "SymphonyFM Janacek SinfoniettaAllegro — JANACEK",
+      {
+        "artist": "JANACEK",
+        "instrumental": true
+      }
+    ],
+    "7766c539": [
+      "Break Free — ARIANA GRANDE FT. ZEDD",
+      {
+        "artist": "ARIANA GRANDE FT. ZEDD",
+        "instrumental": false
+      }
+    ],
+    "77b28277": [
+      "Turbo Rosso — JIMI JULES",
+      {
+        "artist": "JIMI JULES",
+        "instrumental": false
+      }
+    ],
+    "77cf5e9a": [
+      "Lady — D'ANGELO",
+      {
+        "artist": "D'ANGELO",
+        "instrumental": false
+      }
+    ],
+    "77f61259": [
+      "FEELS SO GOOD — JUNIOR KIMBROUGH",
+      {
+        "artist": "JUNIOR KIMBROUGH",
+        "instrumental": false
+      }
+    ],
+    "78443f71": [
+      "Feels Good — TONY! TONI! TONÉ!",
+      {
+        "artist": "TONY! TONI! TONÉ!",
+        "instrumental": false
+      }
+    ],
+    "784b476f": [
+      "I Adore Mi Amor — COLOR ME BADD",
+      {
+        "artist": "COLOR ME BADD",
+        "instrumental": false
+      }
+    ],
+    "7852fb08": [
+      "Danse Ta Vie — SYLVIE VARTAN",
+      {
+        "artist": "SYLVIE VARTAN",
+        "instrumental": false
+      }
+    ],
+    "786a3346": [
+      "Jah Jah Dub The Conqueror — THEAGGROVATORS / LINVALTHOMPSONA / BUNNYLEE / PRINCEFATTY",
+      {
+        "artist": "THEAGGROVATORS / LINVALTHOMPSONA / BUNNYLEE / PRINCEFATTY",
+        "instrumental": false
+      }
+    ],
+    "786b2596": [
+      "UNDER MI SLENG TENG — KING JAMMY",
+      {
+        "artist": "KING JAMMY",
+        "instrumental": false
+      }
+    ],
+    "786ddba2": [
+      "Cashout — SOFAYGO",
+      {
+        "artist": "SOFAYGO",
+        "instrumental": false
+      }
+    ],
+    "797b3c62": [
+      "Hammerhead — FLOTSAMANDJETSAM",
+      {
+        "artist": "FLOTSAMANDJETSAM",
+        "instrumental": false
+      }
+    ],
+    "799f510d": [
+      "Houdini — DUA LIPA",
+      {
+        "artist": "DUA LIPA",
+        "instrumental": false
+      }
+    ],
+    "79b86011": [
+      "Mo Bamba — SHECK WES",
+      {
+        "artist": "SHECK WES",
+        "instrumental": false
+      }
+    ],
+    "7a456055": [
+      "Lunatic Fringe — RED RIDER",
+      {
+        "artist": "RED RIDER",
+        "instrumental": false
+      }
+    ],
+    "7a4d330c": [
+      "Bumble Bee — BIG MAMA THORNTON",
+      {
+        "artist": "BIG MAMA THORNTON",
+        "instrumental": false
+      }
+    ],
+    "7ab0d92f": [
+      "Big Love — FLEETWOOD MAC / STEVIE NICKS / LINDSAYBUCKINGHAM",
+      {
+        "artist": "FLEETWOOD MAC / STEVIE NICKS / LINDSAYBUCKINGHAM",
+        "instrumental": false
+      }
+    ],
+    "7ae845a8": [
+      "This Rhythm — PROSPA FT. RAHH",
+      {
+        "artist": "PROSPA FT. RAHH",
+        "instrumental": false
+      }
+    ],
+    "7c270d57": [
+      "So Hot — PROSPA & HALSEY",
+      {
+        "artist": "PROSPA & HALSEY",
+        "instrumental": false
+      }
+    ],
+    "7c5bf041": [
+      "Run Away With Me — CARLY RAE JEPSEN",
+      {
+        "artist": "CARLY RAE JEPSEN",
+        "instrumental": false
+      }
+    ],
+    "7c89633c": [
+      "FIEN — TRAVIS SCOTT / PLAYBOI CARTI",
+      {
+        "artist": "TRAVIS SCOTT / PLAYBOI CARTI",
+        "instrumental": false
+      }
+    ],
+    "7c8a2770": [
+      "Pullin' Me Back — CHINGY FT. TYRESE",
+      {
+        "artist": "CHINGY FT. TYRESE",
+        "instrumental": false
+      }
+    ],
+    "7c9f0754": [
+      "Candy — ROSALÍA",
+      {
+        "artist": "ROSALÍA",
+        "instrumental": false
+      }
+    ],
+    "7cac42c3": [
+      "MONEY DONT LIE — REAL DIMEZ / SPECIAL",
+      {
+        "artist": "REAL DIMEZ / SPECIAL",
+        "instrumental": false
+      }
+    ],
+    "7d7d3934": [
+      "In The Mood — ROBERT PLANT",
+      {
+        "artist": "ROBERT PLANT",
+        "instrumental": false
+      }
+    ],
+    "7ddd95eb": [
+      "IKYFL — TEE GRIZZLEY",
+      {
+        "artist": "TEE GRIZZLEY",
+        "instrumental": false
+      }
+    ],
+    "7e1de288": [
+      "712PM — FUTURE",
+      {
+        "artist": "FUTURE",
+        "instrumental": false
+      }
+    ],
+    "7e4d200a": [
+      "Lunch — BILLIE EILISH",
+      {
+        "artist": "BILLIE EILISH",
+        "instrumental": false
+      }
+    ],
+    "7ec1baa0": [
+      "Land Of Confusion — GENESIS / PHIL COLLINS",
+      {
+        "artist": "GENESIS / PHIL COLLINS",
+        "instrumental": false
+      }
+    ],
+    "7f1d2482": [
+      "Blow The House Down — LIVING IN A BOX",
+      {
+        "artist": "LIVING IN A BOX",
+        "instrumental": false
+      }
+    ],
+    "7f308abf": [
+      "Between Two Worlds — TOM PETTY AND THE HEARTBREAKERS",
+      {
+        "artist": "TOM PETTY AND THE HEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "7fa130e7": [
+      "Flanm — EMELINE MICHEL",
+      {
+        "artist": "EMELINE MICHEL",
+        "instrumental": false
+      }
+    ],
+    "7fc36b02": [
+      "Bi Magni — SOULEY KANTÉ",
+      {
+        "artist": "SOULEY KANTÉ",
+        "instrumental": false
+      }
+    ],
+    "80355214": [
+      "WHATS ON YOUR MIND — INFORMATION SOCIETY",
+      {
+        "artist": "INFORMATION SOCIETY",
+        "instrumental": false
+      }
+    ],
+    "81fbb3e8": [
+      "TGIF — GLORILLA",
+      {
+        "artist": "GLORILLA",
+        "instrumental": false
+      }
+    ],
+    "82bb85b8": [
+      "A Milli — LIL WAYNE",
+      {
+        "artist": "LIL WAYNE",
+        "instrumental": false
+      }
+    ],
+    "82e0c959": [
+      "White Tee — DEM FRANCHIZE BOYZ",
+      {
+        "artist": "DEM FRANCHIZE BOYZ",
+        "instrumental": false
+      }
+    ],
+    "835862d6": [
+      "Chains And Things — B.B. KING",
+      {
+        "artist": "B.B. KING",
+        "instrumental": false
+      }
+    ],
+    "836c456d": [
+      "Love Bites — DEF LEPPARD",
+      {
+        "artist": "DEF LEPPARD",
+        "instrumental": false
+      }
+    ],
+    "83c24faf": [
+      "Feels — CALVIN HARRIS FT. PHARRELL WILLIAMS, KATY PERRY & BIG SEAN",
+      {
+        "artist": "CALVIN HARRIS FT. PHARRELL WILLIAMS, KATY PERRY & BIG SEAN",
+        "instrumental": false
+      }
+    ],
+    "83d023b9": [
+      "Rock 'N' Roll Fantasy — BAD COMPANY",
+      {
+        "artist": "BAD COMPANY",
+        "instrumental": false
+      }
+    ],
+    "8470acd5": [
+      "Sopa de Caracol — BANDA BLANCA",
+      {
+        "artist": "BANDA BLANCA",
+        "instrumental": false
+      }
+    ],
+    "84b6cbf4": [
+      "Besito — JUDELINE",
+      {
+        "artist": "JUDELINE",
+        "instrumental": false
+      }
+    ],
+    "855305bd": [
+      "Sure Know Something — KISS",
+      {
+        "artist": "KISS",
+        "instrumental": false
+      }
+    ],
+    "8554c100": [
+      "Disco Hi-Life — ORLANDO JULIUS",
+      {
+        "artist": "ORLANDO JULIUS",
+        "instrumental": false
+      }
+    ],
+    "85683820": [
+      "Strict Machine — GOLDFRAPP",
+      {
+        "artist": "GOLDFRAPP",
+        "instrumental": false
+      }
+    ],
+    "85a02dcf": [
+      "What About Your Friends — TLC",
+      {
+        "artist": "TLC",
+        "instrumental": false
+      }
+    ],
+    "85f9fead": [
+      "Tèt Kale Bobis — KODAK BLACK & MICHAËL BRUN",
+      {
+        "artist": "KODAK BLACK & MICHAËL BRUN",
+        "instrumental": false
+      }
+    ],
+    "8605ea72": [
+      "Periódico de Ayer — HÉCTOR LAVOE",
+      {
+        "artist": "HÉCTOR LAVOE",
+        "instrumental": false
+      }
+    ],
+    "864b9094": [
+      "Where Dem Dollas At — GANGSTA BOO FT. DJ PAUL & JUICY J",
+      {
+        "artist": "GANGSTA BOO FT. DJ PAUL & JUICY J",
+        "instrumental": false
+      }
+    ],
+    "8707191c": [
+      "CLOWN — THE GHOSTBUSTERS",
+      {
+        "artist": "THE GHOSTBUSTERS",
+        "instrumental": false
+      }
+    ],
+    "8740b9b9": [
+      "Holy Ghost — OMAH LAY",
+      {
+        "artist": "OMAH LAY",
+        "instrumental": false
+      }
+    ],
+    "87ef26db": [
+      "Wadibusa — UNCLEWAFFLES / ROYALMUSIQ / OHPSAGE / PCEE / DJYBIZA",
+      {
+        "artist": "UNCLEWAFFLES / ROYALMUSIQ / OHPSAGE / PCEE / DJYBIZA",
+        "instrumental": false
+      }
+    ],
+    "885ec605": [
+      "Livin' On The Edge — AEROSMITH",
+      {
+        "artist": "AEROSMITH",
+        "instrumental": false
+      }
+    ],
+    "886b7915": [
+      "SIDE TO SIDE — THREE 6 MAFIA",
+      {
+        "artist": "THREE 6 MAFIA",
+        "instrumental": false
+      }
+    ],
+    "88dcd34e": [
+      "Boogie Chillen' — JOHN LEE HOOKER",
+      {
+        "artist": "JOHN LEE HOOKER",
+        "instrumental": false
+      }
+    ],
+    "897d4ac9": [
+      "Off The Grid — CHIKCHIKCHIK / MEAHPACE",
+      {
+        "artist": "CHIKCHIKCHIK / MEAHPACE",
+        "instrumental": false
+      }
+    ],
+    "899a2431": [
+      "Lemonade — GUCCI MANE",
+      {
+        "artist": "GUCCI MANE",
+        "instrumental": false
+      }
+    ],
+    "89cfc992": [
+      "KAKALIKA — DOPENATION",
+      {
+        "artist": "DOPENATION",
+        "instrumental": false
+      }
+    ],
+    "8a54db51": [
+      "You Move Me — NEIL FRANCES",
+      {
+        "artist": "NEIL FRANCES",
+        "instrumental": false
+      }
+    ],
+    "8a6ce980": [
+      "Let My Love Open The Door — PETE TOWNSHEND",
+      {
+        "artist": "PETE TOWNSHEND",
+        "instrumental": false
+      }
+    ],
+    "8a6cf7c9": [
+      "Twisted — KEITH SWEAT",
+      {
+        "artist": "KEITH SWEAT",
+        "instrumental": false
+      }
+    ],
+    "8a770ceb": [
+      "The Night's Coming — JUSTICE",
+      {
+        "artist": "JUSTICE",
+        "instrumental": false
+      }
+    ],
+    "8afce074": [
+      "Wild Dog — STANLEY CLARKE & GEORGE DUKE",
+      {
+        "artist": "STANLEY CLARKE & GEORGE DUKE",
+        "instrumental": true
+      }
+    ],
+    "8b0a82ba": [
+      "Caballo Viejo — ROBERTO TORRES",
+      {
+        "artist": "ROBERTO TORRES",
+        "instrumental": false
+      }
+    ],
+    "8b0b431d": [
+      "Do It For You — MOSES IDEKA & PHIL",
+      {
+        "artist": "MOSES IDEKA & PHIL",
+        "instrumental": false
+      }
+    ],
+    "8b5a57bc": [
+      "Afterimage — JUSTICE FT. RIMON",
+      {
+        "artist": "JUSTICE FT. RIMON",
+        "instrumental": false
+      }
+    ],
+    "8b5e9526": [
+      "Devil Woman — CLIFF RICHARD",
+      {
+        "artist": "CLIFF RICHARD",
+        "instrumental": false
+      }
+    ],
+    "8c7f5721": [
+      "I Saw The Light — TODD RUNDGREN",
+      {
+        "artist": "TODD RUNDGREN",
+        "instrumental": false
+      }
+    ],
+    "8ca34a33": [
+      "DIMEZ FTH CLEAN — REAL DIMEZ / SPECIAL",
+      {
+        "artist": "REAL DIMEZ / SPECIAL",
+        "instrumental": false
+      }
+    ],
+    "8d396ff1": [
+      "Skhaftin Saka Fonque — ATMOSBLACK",
+      {
+        "artist": "ATMOSBLACK",
+        "instrumental": false
+      }
+    ],
+    "8d3d71c4": [
+      "CRAZY FOR YOU — LANA DEL REY",
+      {
+        "artist": "LANA DEL REY",
+        "instrumental": false
+      }
+    ],
+    "8d48dc87": [
+      "Never Come Back — CARIBOU",
+      {
+        "artist": "CARIBOU",
+        "instrumental": false
+      }
+    ],
+    "8e33c40e": [
+      "Take The Money And Run — STEVE MILLER BAND",
+      {
+        "artist": "STEVE MILLER BAND",
+        "instrumental": false
+      }
+    ],
+    "8e7252aa": [
+      "I'm A Thug — TRICK DADDY",
+      {
+        "artist": "TRICK DADDY",
+        "instrumental": false
+      }
+    ],
+    "8e8bcde4": [
+      "Assanssan — ALAFIA",
+      {
+        "artist": "ALAFIA",
+        "instrumental": false
+      }
+    ],
+    "8f09a67f": [
+      "WHEN YOURE HOT — JERRY REED",
+      {
+        "artist": "JERRY REED",
+        "instrumental": false
+      }
+    ],
+    "8f3471d3": [
+      "Catalina la O — PETE \"EL CONDE\" RODRÍGUEZ",
+      {
+        "artist": "PETE \"EL CONDE\" RODRÍGUEZ",
+        "instrumental": false
+      }
+    ],
+    "904a0e80": [
+      "Fleer Ultra — THUNDERCAT",
+      {
+        "artist": "THUNDERCAT",
+        "instrumental": false
+      }
+    ],
+    "904f30c4": [
+      "You Wreck Me — TOM PETTY / THEHEARTBREAKERS",
+      {
+        "artist": "TOM PETTY / THEHEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "90a9afa7": [
+      "Guap Up — ZAYLEVELTEN",
+      {
+        "artist": "ZAYLEVELTEN",
+        "instrumental": false
+      }
+    ],
+    "914c527a": [
+      "Loverboy — BILLY OCEAN",
+      {
+        "artist": "BILLY OCEAN",
+        "instrumental": false
+      }
+    ],
+    "91b53687": [
+      "Polk Salad Annie — TONY JOE WHITE",
+      {
+        "artist": "TONY JOE WHITE",
+        "instrumental": false
+      }
+    ],
+    "927a8f69": [
+      "CAPTAIN OF HER HEART — DOUBLE",
+      {
+        "artist": "DOUBLE",
+        "instrumental": false
+      }
+    ],
+    "927d0efc": [
+      "MOJABI GHOST — TAINY & BAD BUNNY",
+      {
+        "artist": "TAINY & BAD BUNNY",
+        "instrumental": false
+      }
+    ],
+    "927d72d6": [
+      "MY LOVE YOUR LOVE — ZENA",
+      {
+        "artist": "ZENA",
+        "instrumental": false
+      }
+    ],
+    "93259c60": [
+      "Intocable — DON OMAR",
+      {
+        "artist": "DON OMAR",
+        "instrumental": false
+      }
+    ],
+    "9342a639": [
+      "Alive and Kicking — SIMPLE MINDS",
+      {
+        "artist": "SIMPLE MINDS",
+        "instrumental": false
+      }
+    ],
+    "934d623b": [
+      "Boss Shit — ATL JACOB, BIG BOSS VETTE & RUSHDEE",
+      {
+        "artist": "ATL JACOB, BIG BOSS VETTE & RUSHDEE",
+        "instrumental": false
+      }
+    ],
+    "93af197c": [
+      "Spinning Around — KYLIE MINOGUE",
+      {
+        "artist": "KYLIE MINOGUE",
+        "instrumental": false
+      }
+    ],
+    "93e75999": [
+      "BABY I LOVE YOUR WAY — WILL TO POWER",
+      {
+        "artist": "WILL TO POWER",
+        "instrumental": false
+      }
+    ],
+    "940fb12e": [
+      "Adventure of a Lifetime — COLDPLAY",
+      {
+        "artist": "COLDPLAY",
+        "instrumental": false
+      }
+    ],
+    "947c52fd": [
+      "Sweet Love — ANITA BAKER",
+      {
+        "artist": "ANITA BAKER",
+        "instrumental": false
+      }
+    ],
+    "9481f293": [
+      "Mister Magic — GROVER WASHINGTON, JR.",
+      {
+        "artist": "GROVER WASHINGTON, JR.",
+        "instrumental": true
+      }
+    ],
+    "952b669b": [
+      "Space Invaders — DIGITALISM",
+      {
+        "artist": "DIGITALISM",
+        "instrumental": false
+      }
+    ],
+    "95dfc616": [
+      "MANGETOUT DARE REMIX — WET LEG / THE DARE",
+      {
+        "artist": "WET LEG / THE DARE",
+        "instrumental": false
+      }
+    ],
+    "96069a54": [
+      "Even Angels Ghost — OVERMONO & KINDORA",
+      {
+        "artist": "OVERMONO & KINDORA",
+        "instrumental": false
+      }
+    ],
+    "9628f35f": [
+      "Sometimes — ERASURE",
+      {
+        "artist": "ERASURE",
+        "instrumental": false
+      }
+    ],
+    "96417e3f": [
+      "HIT EM UP — BLU CANTRELL",
+      {
+        "artist": "BLU CANTRELL",
+        "instrumental": false
+      }
+    ],
+    "970fd918": [
+      "Emotional Rescue — THE ROLLING STONES",
+      {
+        "artist": "THE ROLLING STONES",
+        "instrumental": false
+      }
+    ],
+    "98152b38": [
+      "Stone Crazy — BUDDY GUY",
+      {
+        "artist": "BUDDY GUY",
+        "instrumental": false
+      }
+    ],
+    "982759a5": [
+      "SLOW MOTION DSC — JUVENILE / SOULJASLIM",
+      {
+        "artist": "JUVENILE / SOULJASLIM",
+        "instrumental": false
+      }
+    ],
+    "985555ae": [
+      "HECHO PARA TI — LATINMAFIA / OMAR APOLLO",
+      {
+        "artist": "LATINMAFIA / OMAR APOLLO",
+        "instrumental": false
+      }
+    ],
+    "98f5a27d": [
+      "WHAT YOU WONT DO — BOBBY CALDWELL",
+      {
+        "artist": "BOBBY CALDWELL",
+        "instrumental": false
+      }
+    ],
+    "9967c2b6": [
+      "SymphonyFM LUTOSLAWSKI Concerto Intrada Allegro — LUTOSLAWSKI",
+      {
+        "artist": "LUTOSLAWSKI",
+        "instrumental": true
+      }
+    ],
+    "99a402e2": [
+      "HOT TO GO! — CHAPPELL ROAN",
+      {
+        "artist": "CHAPPELL ROAN",
+        "instrumental": false
+      }
+    ],
+    "9aa0d93b": [
+      "Helluvalife — GORILLA ZOE FT. GUCCI MANE & OJ DA JUICEMAN",
+      {
+        "artist": "GORILLA ZOE FT. GUCCI MANE & OJ DA JUICEMAN",
+        "instrumental": false
+      }
+    ],
+    "9ab486e5": [
+      "Mr. Cool — KENYA GRACE",
+      {
+        "artist": "KENYA GRACE",
+        "instrumental": false
+      }
+    ],
+    "9ae9f03a": [
+      "Thunder Island — JAY FERGUSON",
+      {
+        "artist": "JAY FERGUSON",
+        "instrumental": false
+      }
+    ],
+    "9b4b395c": [
+      "Precious Little Diamond — Fox The Fox",
+      {
+        "artist": "Fox The Fox",
+        "instrumental": false
+      }
+    ],
+    "9c6ebf1c": [
+      "Dogs On The Run — TOM PETTY AND THE HEARTBREAKERS",
+      {
+        "artist": "TOM PETTY AND THE HEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "9c79a0a0": [
+      "Stro Kyat — KAIDITATHAM / STROELLIOT",
+      {
+        "artist": "KAIDITATHAM / STROELLIOT",
+        "instrumental": true
+      }
+    ],
+    "9caec0a0": [
+      "Don't Chart — CARDI B",
+      {
+        "artist": "CARDI B",
+        "instrumental": false
+      }
+    ],
+    "9cc277db": [
+      "Don't Tell Me — BLANCMANGE",
+      {
+        "artist": "BLANCMANGE",
+        "instrumental": false
+      }
+    ],
+    "9d3203c7": [
+      "Sugar — SYSTEM OF A DOWN",
+      {
+        "artist": "SYSTEM OF A DOWN",
+        "instrumental": false
+      }
+    ],
+    "9d33fa78": [
+      "BORN AND RAISED — DJKHALED / TRICK DADDY / RICK ROSS / PITBULL",
+      {
+        "artist": "DJKHALED / TRICK DADDY / RICK ROSS / PITBULL",
+        "instrumental": false
+      }
+    ],
+    "9dd059c2": [
+      "DNT CM HM A DRNKN — LORETTA LYNN",
+      {
+        "artist": "LORETTA LYNN",
+        "instrumental": false
+      }
+    ],
+    "9e79a157": [
+      "ROCKMI — MAP.ACHE",
+      {
+        "artist": "MAP.ACHE",
+        "instrumental": false
+      }
+    ],
+    "9eecc7fb": [
+      "Take It On The Run — REO Speedwagon",
+      {
+        "artist": "REO Speedwagon",
+        "instrumental": false
+      }
+    ],
+    "9f7b785f": [
+      "McDonald's Drug Money — ROYAYERSUBIQUITY / ROYAYERS / THUNDERCAT / KEITHOMMAS",
+      {
+        "artist": "ROYAYERSUBIQUITY / ROYAYERS / THUNDERCAT / KEITHOMMAS",
+        "instrumental": false
+      }
+    ],
+    "9fa21ba2": [
+      "Hotel Alphonso — JOE ARMON-JONES",
+      {
+        "artist": "JOE ARMON-JONES",
+        "instrumental": false
+      }
+    ],
+    "a04a77b6": [
+      "No Stress — CMD/CTRL",
+      {
+        "artist": "CMD/CTRL",
+        "instrumental": false
+      }
+    ],
+    "a06b3bcd": [
+      "敢爱敢做 — GEORGE LAM",
+      {
+        "artist": "GEORGE LAM",
+        "instrumental": false
+      }
+    ],
+    "a1421187": [
+      "Passion — THE FLIRTS",
+      {
+        "artist": "THE FLIRTS",
+        "instrumental": false
+      }
+    ],
+    "a16ef313": [
+      "Hit The Freeway — TONI BRAXTON FT. LOON",
+      {
+        "artist": "TONI BRAXTON FT. LOON",
+        "instrumental": false
+      }
+    ],
+    "a23ed6b7": [
+      "Bickering (Max Dean Remix) — BLACK LOUNGE / MAXDEAN",
+      {
+        "artist": "BLACK LOUNGE / MAXDEAN",
+        "instrumental": false
+      }
+    ],
+    "a28985f9": [
+      "Nightmare — HEALTH",
+      {
+        "artist": "HEALTH",
+        "instrumental": false
+      }
+    ],
+    "a2b8ffa2": [
+      "MORAL TEM HORA — CRISTINA CAMARGO / RAYMANG",
+      {
+        "artist": "CRISTINA CAMARGO / RAYMANG",
+        "instrumental": false
+      }
+    ],
+    "a310962e": [
+      "Brujeria — EL GRAN COMBO DE PUERTO RICO",
+      {
+        "artist": "EL GRAN COMBO DE PUERTO RICO",
+        "instrumental": false
+      }
+    ],
+    "a3153694": [
+      "Lawyers, Guns And Money — WARREN ZEVON",
+      {
+        "artist": "WARREN ZEVON",
+        "instrumental": false
+      }
+    ],
+    "a345df60": [
+      "INTERNET STAR — SLAYYYTER",
+      {
+        "artist": "SLAYYYTER",
+        "instrumental": false
+      }
+    ],
+    "a38077a7": [
+      "Baby — BRANDY",
+      {
+        "artist": "BRANDY",
+        "instrumental": false
+      }
+    ],
+    "a3b0afb2": [
+      "Al Zman Saib — FADOUL",
+      {
+        "artist": "FADOUL",
+        "instrumental": false
+      }
+    ],
+    "a497fd01": [
+      "Blow A Check — ZOEY DOLLAZ",
+      {
+        "artist": "ZOEY DOLLAZ",
+        "instrumental": false
+      }
+    ],
+    "a5764a1e": [
+      "Good Lies — OVERMONO",
+      {
+        "artist": "OVERMONO",
+        "instrumental": false
+      }
+    ],
+    "a58c2657": [
+      "Birdland — WEATHER REPORT",
+      {
+        "artist": "WEATHER REPORT",
+        "instrumental": false
+      }
+    ],
+    "a6045d3e": [
+      "Countess Bathory — VENOM",
+      {
+        "artist": "VENOM",
+        "instrumental": false
+      }
+    ],
+    "a60da86b": [
+      "DARE — GORILLAZ FT. SHAUN RYDER & ROSES GABOR",
+      {
+        "artist": "GORILLAZ FT. SHAUN RYDER & ROSES GABOR",
+        "instrumental": false
+      }
+    ],
+    "a613fbea": [
+      "1901 — PHOENIX",
+      {
+        "artist": "PHOENIX",
+        "instrumental": false
+      }
+    ],
+    "a67459ff": [
+      "Gabriela — KATSEYE",
+      {
+        "artist": "KATSEYE",
+        "instrumental": false
+      }
+    ],
+    "a7040021": [
+      "On My Way — THE KOUNT & CARRTOONS",
+      {
+        "artist": "THE KOUNT & CARRTOONS",
+        "instrumental": false
+      }
+    ],
+    "a70a7b8c": [
+      "WHIM WHAMIEE — PLUTO & YKNIECE",
+      {
+        "artist": "PLUTO & YKNIECE",
+        "instrumental": false
+      }
+    ],
+    "a78407e2": [
+      "FROM LONDON TO LAGOS BAYAKA — EPARAPO / DELESOSIMI / BAYAKA",
+      {
+        "artist": "EPARAPO / DELESOSIMI / BAYAKA",
+        "instrumental": false
+      }
+    ],
+    "a7cd8184": [
+      "Skylarking — HORACE ANDY",
+      {
+        "artist": "HORACE ANDY",
+        "instrumental": false
+      }
+    ],
+    "a8171eed": [
+      "The Vampire That Ate Miami — BLOWFLY",
+      {
+        "artist": "BLOWFLY",
+        "instrumental": false
+      }
+    ],
+    "a81fa8b9": [
+      "You Might Think — The Cars",
+      {
+        "artist": "The Cars",
+        "instrumental": false
+      }
+    ],
+    "a865e51f": [
+      "I Need a Freak — EGYPTIAN LOVER",
+      {
+        "artist": "EGYPTIAN LOVER",
+        "instrumental": false
+      }
+    ],
+    "a8d15ccb": [
+      "No Hay Cama Pa' Tanta Gente — EL GRAN COMBO DE PUERTO RICO",
+      {
+        "artist": "EL GRAN COMBO DE PUERTO RICO",
+        "instrumental": false
+      }
+    ],
+    "a9b12730": [
+      "Angel Of The Morning — JUICE NEWTON",
+      {
+        "artist": "JUICE NEWTON",
+        "instrumental": false
+      }
+    ],
+    "aa17e1b9": [
+      "You're Makin' Me High — TONI BRAXTON",
+      {
+        "artist": "TONI BRAXTON",
+        "instrumental": false
+      }
+    ],
+    "aa4921f7": [
+      "French Dip — PSYCHIC MIRRORS",
+      {
+        "artist": "PSYCHIC MIRRORS",
+        "instrumental": false
+      }
+    ],
+    "aaaa378f": [
+      "What's Happenin! — YING YANG TWINS FT. TRICK DADDY",
+      {
+        "artist": "YING YANG TWINS FT. TRICK DADDY",
+        "instrumental": false
+      }
+    ],
+    "ab0b973f": [
+      "Cars And Girls — PREFAB SPROUT",
+      {
+        "artist": "PREFAB SPROUT",
+        "instrumental": false
+      }
+    ],
+    "ab5ea645": [
+      "Gye Wani — PAT THOMAS FT. EBO TAYLOR",
+      {
+        "artist": "PAT THOMAS FT. EBO TAYLOR",
+        "instrumental": false
+      }
+    ],
+    "ac65cef7": [
+      "Bad Love — ERIC CLAPTON",
+      {
+        "artist": "ERIC CLAPTON",
+        "instrumental": false
+      }
+    ],
+    "ac9ce3b3": [
+      "Rich Girl — GWEN STEFANI FT. EVE",
+      {
+        "artist": "GWEN STEFANI FT. EVE",
+        "instrumental": false
+      }
+    ],
+    "ad1353f1": [
+      "SILK FREAK ME — SILK",
+      {
+        "artist": "SILK",
+        "instrumental": false
+      }
+    ],
+    "ad14ac08": [
+      "H TWO O — DON TOLIVER",
+      {
+        "artist": "DON TOLIVER",
+        "instrumental": false
+      }
+    ],
+    "ad16ee6c": [
+      "Don't You Know — JAN HAMMER GROUP",
+      {
+        "artist": "JAN HAMMER GROUP",
+        "instrumental": false
+      }
+    ],
+    "ad75a26f": [
+      "Forever More — MOLOKO",
+      {
+        "artist": "MOLOKO",
+        "instrumental": true
+      }
+    ],
+    "ad8988fa": [
+      "REBIRTH OF SLICK — KASSA OVERALL / DIGABLE PLANETS",
+      {
+        "artist": "KASSA OVERALL / DIGABLE PLANETS",
+        "instrumental": false
+      }
+    ],
+    "adc5771a": [
+      "Maputo — BOB JAMES & DAVID SANBORN",
+      {
+        "artist": "BOB JAMES & DAVID SANBORN",
+        "instrumental": true
+      }
+    ],
+    "adccdc4e": [
+      "Symphonyfm Tchaikovsky SymphonyNo5 — TCHAIKOVSKY",
+      {
+        "artist": "TCHAIKOVSKY",
+        "instrumental": true
+      }
+    ],
+    "addab64b": [
+      "Love The One You're With — STEPHEN STILLS",
+      {
+        "artist": "STEPHEN STILLS",
+        "instrumental": false
+      }
+    ],
+    "ade20c9c": [
+      "Bright Lights, Big City — KEITH RICHARDS",
+      {
+        "artist": "KEITH RICHARDS",
+        "instrumental": false
+      }
+    ],
+    "ae0be946": [
+      "HEAT — TOVE LO & SG LEWIS",
+      {
+        "artist": "TOVE LO & SG LEWIS",
+        "instrumental": false
+      }
+    ],
+    "ae594350": [
+      "Skrilla — KODAK BLACK",
+      {
+        "artist": "KODAK BLACK",
+        "instrumental": false
+      }
+    ],
+    "ae6daebd": [
+      "Child Support — ZENGLEN",
+      {
+        "artist": "ZENGLEN",
+        "instrumental": false
+      }
+    ],
+    "ae8cea2f": [
+      "Go Go Go — BUNNAB",
+      {
+        "artist": "BUNNAB",
+        "instrumental": false
+      }
+    ],
+    "aec4bfb6": [
+      "No Regrets — THE WALKER BROTHERS",
+      {
+        "artist": "THE WALKER BROTHERS",
+        "instrumental": false
+      }
+    ],
+    "af03fa54": [
+      "Trouble In Mind — ELLA FITZGERALD",
+      {
+        "artist": "ELLA FITZGERALD",
+        "instrumental": false
+      }
+    ],
+    "af26496d": [
+      "She Works Hard For The Money — DONNA SUMMER",
+      {
+        "artist": "DONNA SUMMER",
+        "instrumental": false
+      }
+    ],
+    "af46f16c": [
+      "Baby Scratch My Back — SLIM HARPO",
+      {
+        "artist": "SLIM HARPO",
+        "instrumental": false
+      }
+    ],
+    "af5823a3": [
+      "Unforgettable — FRENCH MONTANA FT. SWAE LEE",
+      {
+        "artist": "FRENCH MONTANA FT. SWAE LEE",
+        "instrumental": false
+      }
+    ],
+    "b0432f0f": [
+      "SEX BILLS BASS THRILLS — AYRA STARR",
+      {
+        "artist": "AYRA STARR",
+        "instrumental": false
+      }
+    ],
+    "b19a85b3": [
+      "Chorrito Pa Las Animas — FEID",
+      {
+        "artist": "FEID",
+        "instrumental": false
+      }
+    ],
+    "b1f4a352": [
+      "Someday — MARIAH CAREY",
+      {
+        "artist": "MARIAH CAREY",
+        "instrumental": false
+      }
+    ],
+    "b20ad8a7": [
+      "ONE STUNNA — BIGTYMERS / JUVENILE / LIL WAYNE",
+      {
+        "artist": "BIGTYMERS / JUVENILE / LIL WAYNE",
+        "instrumental": false
+      }
+    ],
+    "b2974779": [
+      "Get It Right Next Time — GERRY RAFFERTY",
+      {
+        "artist": "GERRY RAFFERTY",
+        "instrumental": false
+      }
+    ],
+    "b2b3546e": [
+      "Kumbia Dark — Kumbia Queers",
+      {
+        "artist": "Kumbia Queers",
+        "instrumental": false
+      }
+    ],
+    "b3604403": [
+      "Who Found Who — JELLYBEAN FT. ELISA FIORILLO",
+      {
+        "artist": "JELLYBEAN FT. ELISA FIORILLO",
+        "instrumental": false
+      }
+    ],
+    "b36570f6": [
+      "Cyclone — BABY BASH FT. T-PAIN",
+      {
+        "artist": "BABY BASH FT. T-PAIN",
+        "instrumental": false
+      }
+    ],
+    "b3f6499e": [
+      "Urgent — FOREIGNER",
+      {
+        "artist": "FOREIGNER",
+        "instrumental": false
+      }
+    ],
+    "b46b259b": [
+      "Takin' It To The Streets — THE DOOBIE BROTHERS",
+      {
+        "artist": "THE DOOBIE BROTHERS",
+        "instrumental": false
+      }
+    ],
+    "b46d00eb": [
+      "Kuku-Cha Ku-Cha — HANSEL Y RAUL",
+      {
+        "artist": "HANSEL Y RAUL",
+        "instrumental": false
+      }
+    ],
+    "b478ed68": [
+      "IT KEEPS YOU RUNNING — THE DOOBIE BROTHERS",
+      {
+        "artist": "THE DOOBIE BROTHERS",
+        "instrumental": false
+      }
+    ],
+    "b4e42fa9": [
+      "Let Your Love Flow — THE BELLAMY BROTHERS",
+      {
+        "artist": "THE BELLAMY BROTHERS",
+        "instrumental": false
+      }
+    ],
+    "b57e7ef6": [
+      "All Again — ROSE GRAY",
+      {
+        "artist": "ROSE GRAY",
+        "instrumental": false
+      }
+    ],
+    "b5ae96aa": [
+      "The Boy Is Mine — BRANDY & MONICA",
+      {
+        "artist": "BRANDY & MONICA",
+        "instrumental": false
+      }
+    ],
+    "b6c889af": [
+      "SIX FOUR FIVE — NAÏKA",
+      {
+        "artist": "NAÏKA",
+        "instrumental": false
+      }
+    ],
+    "b6d01c44": [
+      "Rubber Band Man — T.I.",
+      {
+        "artist": "T.I.",
+        "instrumental": false
+      }
+    ],
+    "b70b7289": [
+      "Shine — BOOTY LUV",
+      {
+        "artist": "BOOTY LUV",
+        "instrumental": false
+      }
+    ],
+    "b73a23d6": [
+      "Heart To Heart — KENNY LOGGINS",
+      {
+        "artist": "KENNY LOGGINS",
+        "instrumental": false
+      }
+    ],
+    "b75f0eeb": [
+      "Pavo Real — JOSÉ LUIS RODRÍGUEZ",
+      {
+        "artist": "JOSÉ LUIS RODRÍGUEZ",
+        "instrumental": false
+      }
+    ],
+    "b7e41696": [
+      "OFF MY CHEST — DJ STEVIE J",
+      {
+        "artist": "DJ STEVIE J",
+        "instrumental": false
+      }
+    ],
+    "b82478de": [
+      "Besito De Coco — CELIA CRUZ, JUSTO BETANCOURT, JOHNNY PACHECO & PAPO LUCCA",
+      {
+        "artist": "CELIA CRUZ, JUSTO BETANCOURT, JOHNNY PACHECO & PAPO LUCCA",
+        "instrumental": false
+      }
+    ],
+    "b8471022": [
+      "Free as the Wind — THE CRUSADERS",
+      {
+        "artist": "THE CRUSADERS",
+        "instrumental": true
+      }
+    ],
+    "b8820648": [
+      "Voices — RUSS BALLARD",
+      {
+        "artist": "RUSS BALLARD",
+        "instrumental": false
+      }
+    ],
+    "b9b8ee88": [
+      "Player's Ball — OUTKAST",
+      {
+        "artist": "OUTKAST",
+        "instrumental": false
+      }
+    ],
+    "bafa9ddd": [
+      "Freek-A-Leek — PETEY PABLO",
+      {
+        "artist": "PETEY PABLO",
+        "instrumental": false
+      }
+    ],
+    "bb5b51d7": [
+      "Yoppa Ratta — DONGURIZU",
+      {
+        "artist": "DONGURIZU",
+        "instrumental": false
+      }
+    ],
+    "bb954506": [
+      "Electric Feel — MGMT",
+      {
+        "artist": "MGMT",
+        "instrumental": false
+      }
+    ],
+    "bbbe71d1": [
+      "Smokestack Lightnin' — HOWLIN' WOLF",
+      {
+        "artist": "HOWLIN' WOLF",
+        "instrumental": false
+      }
+    ],
+    "bc0e26cb": [
+      "BIG SHIP — FREDDIE MCGREGOR",
+      {
+        "artist": "FREDDIE MCGREGOR",
+        "instrumental": false
+      }
+    ],
+    "bc5e7181": [
+      "Coming Around Again — CARLY SIMON",
+      {
+        "artist": "CARLY SIMON",
+        "instrumental": false
+      }
+    ],
+    "bcc615f7": [
+      "TU CON EL USUL — FRANKIE RUIZ",
+      {
+        "artist": "FRANKIE RUIZ",
+        "instrumental": false
+      }
+    ],
+    "bd102db1": [
+      "Paradise — ANOTR",
+      {
+        "artist": "ANOTR",
+        "instrumental": false
+      }
+    ],
+    "bd1bdbbf": [
+      "Working With Fire And Steel — CHINA CRISIS",
+      {
+        "artist": "CHINA CRISIS",
+        "instrumental": false
+      }
+    ],
+    "bd2db287": [
+      "Never Look Back — DJ TENNIS FT. TOMIKE",
+      {
+        "artist": "DJ TENNIS FT. TOMIKE",
+        "instrumental": false
+      }
+    ],
+    "bd51cffe": [
+      "Let's Rock — KODAK BLACK & DON TOLIVER",
+      {
+        "artist": "KODAK BLACK & DON TOLIVER",
+        "instrumental": false
+      }
+    ],
+    "bd762440": [
+      "Blood In Your Eyes — TOVE LO",
+      {
+        "artist": "TOVE LO",
+        "instrumental": false
+      }
+    ],
+    "bd7c8140": [
+      "SymphonyFM Sibelius SymphonyNo5E Flat Major IIIAllegroMolto — SIBELIUS",
+      {
+        "artist": "SIBELIUS",
+        "instrumental": true
+      }
+    ],
+    "be396dcc": [
+      "Who Dat — JT MONEY FT. SOLÉ",
+      {
+        "artist": "JT MONEY FT. SOLÉ",
+        "instrumental": false
+      }
+    ],
+    "be9dabbe": [
+      "DEL ORO — FLOATING POINTS",
+      {
+        "artist": "FLOATING POINTS",
+        "instrumental": false
+      }
+    ],
+    "bebef7a5": [
+      "Roll in Peace — KODAK BLACK FT. XXXTENTACION",
+      {
+        "artist": "KODAK BLACK FT. XXXTENTACION",
+        "instrumental": false
+      }
+    ],
+    "bf97e82c": [
+      "Got Your Money — OL' DIRTY BASTARD FT. KELIS",
+      {
+        "artist": "OL' DIRTY BASTARD FT. KELIS",
+        "instrumental": false
+      }
+    ],
+    "c050144f": [
+      "I Gotta Try — MICHAEL MCDONALD",
+      {
+        "artist": "MICHAEL MCDONALD",
+        "instrumental": false
+      }
+    ],
+    "c0fb53be": [
+      "LEFT WRIST — BOSSMAN DLOW",
+      {
+        "artist": "BOSSMAN DLOW",
+        "instrumental": false
+      }
+    ],
+    "c1b75316": [
+      "Lean On — MAJORLAZER / DJSNAKE / M0",
+      {
+        "artist": "MAJORLAZER / DJSNAKE / M0",
+        "instrumental": false
+      }
+    ],
+    "c24d4631": [
+      "Listen To Your Heart — ROXETTE",
+      {
+        "artist": "ROXETTE",
+        "instrumental": false
+      }
+    ],
+    "c283630c": [
+      "Naughty Naughty — JOHN PARR",
+      {
+        "artist": "JOHN PARR",
+        "instrumental": false
+      }
+    ],
+    "c2deddec": [
+      "Gold Dust Woman — WAYLON JENNINGS",
+      {
+        "artist": "WAYLON JENNINGS",
+        "instrumental": false
+      }
+    ],
+    "c2f5590e": [
+      "CELOS — TOKISCHA & BULIN 47",
+      {
+        "artist": "TOKISCHA & BULIN 47",
+        "instrumental": false
+      }
+    ],
+    "c30e5225": [
+      "Cheap Thrills — SIA",
+      {
+        "artist": "SIA",
+        "instrumental": false
+      }
+    ],
+    "c3f3cb76": [
+      "Crush — JENNIFER PAIGE",
+      {
+        "artist": "JENNIFER PAIGE",
+        "instrumental": false
+      }
+    ],
+    "c44dd030": [
+      "MONEYS TOO TIGHT — SIMPLY RED",
+      {
+        "artist": "SIMPLY RED",
+        "instrumental": false
+      }
+    ],
+    "c4a62567": [
+      "Bulletproof — LA ROUX",
+      {
+        "artist": "LA ROUX",
+        "instrumental": false
+      }
+    ],
+    "c4c8d1af": [
+      "Bad Girl — USHER",
+      {
+        "artist": "USHER",
+        "instrumental": false
+      }
+    ],
+    "c4ec8e7a": [
+      "Cocaine — ERIC CLAPTON",
+      {
+        "artist": "ERIC CLAPTON",
+        "instrumental": false
+      }
+    ],
+    "c5608ae6": [
+      "No Rain, No Flowers — THE BLACK KEYS",
+      {
+        "artist": "THE BLACK KEYS",
+        "instrumental": false
+      }
+    ],
+    "c639c1b8": [
+      "SymphonyFM Liszt LesPreludes — LISZT",
+      {
+        "artist": "LISZT",
+        "instrumental": true
+      }
+    ],
+    "c6830170": [
+      "Get Your Number — MARIAH CAREY FT. JERMAINE DUPRI",
+      {
+        "artist": "MARIAH CAREY FT. JERMAINE DUPRI",
+        "instrumental": false
+      }
+    ],
+    "c6a3f2b1": [
+      "STONE KOLD KRAZY LOVE — DAMFUNK / JESSEJOHNSON",
+      {
+        "artist": "DAMFUNK / JESSEJOHNSON",
+        "instrumental": false
+      }
+    ],
+    "c6ae1de2": [
+      "Just Wanna Rock — LIL UZI VERT",
+      {
+        "artist": "LIL UZI VERT",
+        "instrumental": false
+      }
+    ],
+    "c6bd0bc7": [
+      "Get It On Tonite — MONTELL JORDAN",
+      {
+        "artist": "MONTELL JORDAN",
+        "instrumental": false
+      }
+    ],
+    "c6d022df": [
+      "Let it Go — MIND AGAINST",
+      {
+        "artist": "MIND AGAINST",
+        "instrumental": false
+      }
+    ],
+    "c6df704b": [
+      "Got Dat — POOH SHIESTY",
+      {
+        "artist": "POOH SHIESTY",
+        "instrumental": false
+      }
+    ],
+    "c6e29b0f": [
+      "Black Pepper — YORUBA SINGERS",
+      {
+        "artist": "YORUBA SINGERS",
+        "instrumental": false
+      }
+    ],
+    "c7303bb8": [
+      "4EVA — SHYGIRL, EMPRESS OF & KINGDOM",
+      {
+        "artist": "SHYGIRL, EMPRESS OF & KINGDOM",
+        "instrumental": false
+      }
+    ],
+    "c7ca648a": [
+      "Across That Fine Line — NATION OF LANGUAGE",
+      {
+        "artist": "NATION OF LANGUAGE",
+        "instrumental": false
+      }
+    ],
+    "c7d35961": [
+      "I Just Came To Pop It — OFFSET",
+      {
+        "artist": "OFFSET",
+        "instrumental": false
+      }
+    ],
+    "c82b9eef": [
+      "Turn Me On — KEVIN LYTTLE",
+      {
+        "artist": "KEVIN LYTTLE",
+        "instrumental": false
+      }
+    ],
+    "c89c771d": [
+      "Step In The Arena — GANG STARR",
+      {
+        "artist": "GANG STARR",
+        "instrumental": false
+      }
+    ],
+    "c8b89d3b": [
+      "Black Cars — Gino Vannelli",
+      {
+        "artist": "Gino Vannelli",
+        "instrumental": false
+      }
+    ],
+    "c8d58133": [
+      "Sorceress — RETURN TO FOREVER",
+      {
+        "artist": "RETURN TO FOREVER",
+        "instrumental": true
+      }
+    ],
+    "c994a2e9": [
+      "Say It Right — ALIM QASIMOV & FARGANA QASIMOVA",
+      {
+        "artist": "ALIM QASIMOV & FARGANA QASIMOVA",
+        "instrumental": false
+      }
+    ],
+    "c9cce455": [
+      "THE FIRST TIME — ROBERTA FLACK",
+      {
+        "artist": "ROBERTA FLACK",
+        "instrumental": false
+      }
+    ],
+    "c9ee0656": [
+      "Frontline Dub — CREATION REBEL",
+      {
+        "artist": "CREATION REBEL",
+        "instrumental": false
+      }
+    ],
+    "c9fd6894": [
+      "Sandunguea — ARCA",
+      {
+        "artist": "ARCA",
+        "instrumental": false
+      }
+    ],
+    "ca0da289": [
+      "MACACOA — RAUW ALEJANDRO",
+      {
+        "artist": "RAUW ALEJANDRO",
+        "instrumental": false
+      }
+    ],
+    "ca4d2d60": [
+      "Que Bueno Baila Usted — BENNY MORÉ",
+      {
+        "artist": "BENNY MORÉ",
+        "instrumental": false
+      }
+    ],
+    "ca6e79f2": [
+      "E=MC2 — BIG AUDIO DYNAMITE",
+      {
+        "artist": "BIG AUDIO DYNAMITE",
+        "instrumental": false
+      }
+    ],
+    "cb1dd5e1": [
+      "Talkin' To Myself Again — TAMMY WYNETTE",
+      {
+        "artist": "TAMMY WYNETTE",
+        "instrumental": false
+      }
+    ],
+    "cb2320da": [
+      "El Tigueron — JOSSIE ESTEBAN & LA PATRULLA 15",
+      {
+        "artist": "JOSSIE ESTEBAN & LA PATRULLA 15",
+        "instrumental": false
+      }
+    ],
+    "cbf8de03": [
+      "Bargain — THE WHO",
+      {
+        "artist": "THE WHO",
+        "instrumental": false
+      }
+    ],
+    "cc4188da": [
+      "Feenin' — JODECI",
+      {
+        "artist": "JODECI",
+        "instrumental": false
+      }
+    ],
+    "cc692393": [
+      "Roller — APRIL WINE",
+      {
+        "artist": "APRIL WINE",
+        "instrumental": false
+      }
+    ],
+    "cc73653f": [
+      "Winners — STANLEY CLARKE & GEORGE DUKE",
+      {
+        "artist": "STANLEY CLARKE & GEORGE DUKE",
+        "instrumental": false
+      }
+    ],
+    "ccb35341": [
+      "Night Crawler — BOB JAMES",
+      {
+        "artist": "BOB JAMES",
+        "instrumental": true
+      }
+    ],
+    "ccfd29bf": [
+      "BEETHOVEN SYMPHONY SEVEN — BEETHOVEN",
+      {
+        "artist": "BEETHOVEN",
+        "instrumental": true
+      }
+    ],
+    "cdc7d69f": [
+      "Illegal — PINKPANTHERESS",
+      {
+        "artist": "PINKPANTHERESS",
+        "instrumental": false
+      }
+    ],
+    "cdf1e14b": [
+      "SymphonyFM Prokofiev PianoConcertoNo2 Finale — PROKOFIEV",
+      {
+        "artist": "PROKOFIEV",
+        "instrumental": true
+      }
+    ],
+    "ce0e7931": [
+      "WE DONT NEED ANOTHER HERO — TINA TURNER",
+      {
+        "artist": "TINA TURNER",
+        "instrumental": false
+      }
+    ],
+    "cf2e5550": [
+      "Deep N Sexy — ROSSI. & DEMI",
+      {
+        "artist": "ROSSI. & DEMI",
+        "instrumental": false
+      }
+    ],
+    "cff99969": [
+      "Blue Guitar — EARL HOOKER",
+      {
+        "artist": "EARL HOOKER",
+        "instrumental": true
+      }
+    ],
+    "d004e5ee": [
+      "Canalla — ROMEO SANTOS & EL CHAVAL DE LA BACHATA",
+      {
+        "artist": "ROMEO SANTOS & EL CHAVAL DE LA BACHATA",
+        "instrumental": false
+      }
+    ],
+    "d0263f80": [
+      "COOTIES — REAL DIMEZ / SPECIAL",
+      {
+        "artist": "REAL DIMEZ / SPECIAL",
+        "instrumental": false
+      }
+    ],
+    "d2c59a22": [
+      "Walking On The Moon — THE POLICE / STING",
+      {
+        "artist": "THE POLICE / STING",
+        "instrumental": false
+      }
+    ],
+    "d2c9bbfb": [
+      "I'm A Sucker For Your Love — TEENA MARIE",
+      {
+        "artist": "TEENA MARIE",
+        "instrumental": false
+      }
+    ],
+    "d2cd3d72": [
+      "Thank You Deeply — MYSTERYTIME",
+      {
+        "artist": "MYSTERYTIME",
+        "instrumental": false
+      }
+    ],
+    "d2f146fe": [
+      "BUY U A DRANK — TPAIN / YUNGJOC",
+      {
+        "artist": "TPAIN / YUNGJOC",
+        "instrumental": false
+      }
+    ],
+    "d351ad4b": [
+      "Mine O' Mine — ALUNA & JAYDA G",
+      {
+        "artist": "ALUNA & JAYDA G",
+        "instrumental": false
+      }
+    ],
+    "d3e0c2a7": [
+      "Kiss You All Over — EXILE",
+      {
+        "artist": "EXILE",
+        "instrumental": false
+      }
+    ],
+    "d4309c9b": [
+      "Better Be Good To Me — TINA TURNER",
+      {
+        "artist": "TINA TURNER",
+        "instrumental": false
+      }
+    ],
+    "d464c962": [
+      "FLA Flow — DENZEL CURRY / 454 / DWNPLY",
+      {
+        "artist": "DENZEL CURRY / 454 / DWNPLY",
+        "instrumental": false
+      }
+    ],
+    "d57df41e": [
+      "You Can Have Her — GEORGE JONES & JOHNNY PAYCHECK",
+      {
+        "artist": "GEORGE JONES & JOHNNY PAYCHECK",
+        "instrumental": false
+      }
+    ],
+    "d58c0341": [
+      "BLOW MY MIND — ROBYN / CA7RIEL / PACOAMOROSO",
+      {
+        "artist": "ROBYN / CA7RIEL / PACOAMOROSO",
+        "instrumental": false
+      }
+    ],
+    "d5b2b56f": [
+      "In The Air Tonight — PHIL COLLINS / GENESIS",
+      {
+        "artist": "PHIL COLLINS / GENESIS",
+        "instrumental": false
+      }
+    ],
+    "d5b8165d": [
+      "Panorama — Voivod",
+      {
+        "artist": "Voivod",
+        "instrumental": false
+      }
+    ],
+    "d60204d9": [
+      "FRIED — FUTURE / METROBOOMIN",
+      {
+        "artist": "FUTURE / METROBOOMIN",
+        "instrumental": false
+      }
+    ],
+    "d60b2406": [
+      "AHH YEAH — PLAYBOI CARTI",
+      {
+        "artist": "PLAYBOI CARTI",
+        "instrumental": false
+      }
+    ],
+    "d6908799": [
+      "Nothin' But A Good Time — POISON",
+      {
+        "artist": "POISON",
+        "instrumental": false
+      }
+    ],
+    "d696704e": [
+      "Tenderoni — KELE",
+      {
+        "artist": "KELE",
+        "instrumental": false
+      }
+    ],
+    "d6a34b79": [
+      "Sports Car — TATE MCRAE",
+      {
+        "artist": "TATE MCRAE",
+        "instrumental": false
+      }
+    ],
+    "d6f9464e": [
+      "How Long — ACE",
+      {
+        "artist": "ACE",
+        "instrumental": false
+      }
+    ],
+    "d7aa4fa3": [
+      "Politik — DWNPLY / DENZEL CURRY",
+      {
+        "artist": "DWNPLY / DENZEL CURRY",
+        "instrumental": false
+      }
+    ],
+    "d8121f93": [
+      "Interesting — THE DARE",
+      {
+        "artist": "THE DARE",
+        "instrumental": false
+      }
+    ],
+    "d86a93e6": [
+      "Locked Up — AKON FT. STYLES P",
+      {
+        "artist": "AKON FT. STYLES P",
+        "instrumental": false
+      }
+    ],
+    "d8879bf4": [
+      "Ragnampaiza Version — THE REVOLUTIONARIES",
+      {
+        "artist": "THE REVOLUTIONARIES",
+        "instrumental": true
+      }
+    ],
+    "d89f15ab": [
+      "Over the Wall — TESTAMENT",
+      {
+        "artist": "TESTAMENT",
+        "instrumental": false
+      }
+    ],
+    "d8e96a56": [
+      "Thieves Like Us — NEW ORDER",
+      {
+        "artist": "NEW ORDER",
+        "instrumental": false
+      }
+    ],
+    "d8ebe8d5": [
+      "Take Me Home Tonight — Eddie Money",
+      {
+        "artist": "Eddie Money",
+        "instrumental": false
+      }
+    ],
+    "d9af49b7": [
+      "Oe Batla Kae — DE MOGUL SA FT. MS MO & MAKHENSA",
+      {
+        "artist": "DE MOGUL SA FT. MS MO & MAKHENSA",
+        "instrumental": false
+      }
+    ],
+    "d9c273dd": [
+      "Blood And Thunder — MASTODON",
+      {
+        "artist": "MASTODON",
+        "instrumental": false
+      }
+    ],
+    "da9ec73c": [
+      "Star Chasers — 4HERO",
+      {
+        "artist": "4HERO",
+        "instrumental": false
+      }
+    ],
+    "db377a75": [
+      "Love Don't Live Here Anymore — ROSE ROYCE",
+      {
+        "artist": "ROSE ROYCE",
+        "instrumental": false
+      }
+    ],
+    "db6ec2bd": [
+      "Friends And Strangers — DAVE GRUSIN",
+      {
+        "artist": "DAVE GRUSIN",
+        "instrumental": true
+      }
+    ],
+    "db7ce170": [
+      "SYMPHONYFM BRAHMS SYMPHONYNO3 POCOALLEGRETTO — BRAHMS",
+      {
+        "artist": "BRAHMS",
+        "instrumental": true
+      }
+    ],
+    "dba61108": [
+      "Just Like Heaven — THE CURE",
+      {
+        "artist": "THE CURE",
+        "instrumental": false
+      }
+    ],
+    "dc4883fc": [
+      "Ville — TOP ADLERMAN",
+      {
+        "artist": "TOP ADLERMAN",
+        "instrumental": false
+      }
+    ],
+    "dc936c54": [
+      "Bling Bling — B.G. FT. HOT BOYS & BIG TYMERS",
+      {
+        "artist": "B.G. FT. HOT BOYS & BIG TYMERS",
+        "instrumental": false
+      }
+    ],
+    "dce2b326": [
+      "On My Own — PATTI LABELLE AND MICHAEL MCDONALD",
+      {
+        "artist": "PATTI LABELLE AND MICHAEL MCDONALD",
+        "instrumental": false
+      }
+    ],
+    "dcfd9531": [
+      "Ni Le Cabe — YOUNG MIKO",
+      {
+        "artist": "YOUNG MIKO",
+        "instrumental": false
+      }
+    ],
+    "dd15e527": [
+      "Always There — RONNIE LAWS",
+      {
+        "artist": "RONNIE LAWS",
+        "instrumental": true
+      }
+    ],
+    "dd99ab5c": [
+      "Aaj Shanibar — RUPA",
+      {
+        "artist": "RUPA",
+        "instrumental": false
+      }
+    ],
+    "dd9dac37": [
+      "COLLECT THE COMMAS — PAWSA",
+      {
+        "artist": "PAWSA",
+        "instrumental": false
+      }
+    ],
+    "dda599f6": [
+      "Million Dollar Baby — TOMMY RICHMAN",
+      {
+        "artist": "TOMMY RICHMAN",
+        "instrumental": false
+      }
+    ],
+    "ddfc581e": [
+      "Back To New Orleans — LIGHTNIN' HOPKINS",
+      {
+        "artist": "LIGHTNIN' HOPKINS",
+        "instrumental": false
+      }
+    ],
+    "de4544d4": [
+      "Nobel — TOURÉ KUNDA",
+      {
+        "artist": "TOURÉ KUNDA",
+        "instrumental": false
+      }
+    ],
+    "df8dc55b": [
+      "I Feel Love — CHLOÉ CAILLET & MYD",
+      {
+        "artist": "CHLOÉ CAILLET & MYD",
+        "instrumental": false
+      }
+    ],
+    "dfa40d28": [
+      "All There — JEEZY FT. BANKROLL FRESH",
+      {
+        "artist": "JEEZY FT. BANKROLL FRESH",
+        "instrumental": false
+      }
+    ],
+    "dfe95c01": [
+      "Brasil da Capoeira — FEJAO & SAMTHEMAN",
+      {
+        "artist": "FEJAO & SAMTHEMAN",
+        "instrumental": false
+      }
+    ],
+    "dfedd49a": [
+      "Inner Smile — TEXAS",
+      {
+        "artist": "TEXAS",
+        "instrumental": false
+      }
+    ],
+    "dfef7d9a": [
+      "ROBYN SHOW ME LOVE — ROBYN",
+      {
+        "artist": "ROBYN",
+        "instrumental": false
+      }
+    ],
+    "e02ae1b8": [
+      "Bakerman — LAID BACK",
+      {
+        "artist": "LAID BACK",
+        "instrumental": false
+      }
+    ],
+    "e0779562": [
+      "Don Da Da — YOUNG NUDY",
+      {
+        "artist": "YOUNG NUDY",
+        "instrumental": false
+      }
+    ],
+    "e09d1563": [
+      "Maybach Coupe — KEY GLOCK & TAY KEITH",
+      {
+        "artist": "KEY GLOCK & TAY KEITH",
+        "instrumental": false
+      }
+    ],
+    "e0b61835": [
+      "Comin' Under Fire — DEF LEPPARD",
+      {
+        "artist": "DEF LEPPARD",
+        "instrumental": false
+      }
+    ],
+    "e0cef0c4": [
+      "Pax — DWNPLY / DENZEL CURRY",
+      {
+        "artist": "DWNPLY / DENZEL CURRY",
+        "instrumental": false
+      }
+    ],
+    "e10acc3e": [
+      "Love Song — SIMPLE MINDS",
+      {
+        "artist": "SIMPLE MINDS",
+        "instrumental": false
+      }
+    ],
+    "e1393a56": [
+      "I — BLACK SABBATH / DIO",
+      {
+        "artist": "BLACK SABBATH / DIO",
+        "instrumental": false
+      }
+    ],
+    "e179f5d0": [
+      "Miss Me Blind — CULTURE CLUB",
+      {
+        "artist": "CULTURE CLUB",
+        "instrumental": false
+      }
+    ],
+    "e1bfe441": [
+      "Disparate Youth — SANTIGOLD",
+      {
+        "artist": "SANTIGOLD",
+        "instrumental": false
+      }
+    ],
+    "e284371c": [
+      "Love Is A Long Road — TOM PETTY / THEHEARTBREAKERS",
+      {
+        "artist": "TOM PETTY / THEHEARTBREAKERS",
+        "instrumental": false
+      }
+    ],
+    "e2a14ea8": [
+      "Driven To Tears — THE POLICE / STING",
+      {
+        "artist": "THE POLICE / STING",
+        "instrumental": false
+      }
+    ],
+    "e3411b7d": [
+      "LOVE FROM THE SUN — ELEMENTSOFLIFE / RAHSAANPATTERSON / CINDYMIZELLE / LOUIEVEGA",
+      {
+        "artist": "ELEMENTSOFLIFE / RAHSAANPATTERSON / CINDYMIZELLE / LOUIEVEGA",
+        "instrumental": false
+      }
+    ],
+    "e3624823": [
+      "Fame Is A Gun — ADDISON RAE",
+      {
+        "artist": "ADDISON RAE",
+        "instrumental": false
+      }
+    ],
+    "e3c55542": [
+      "Do I (Remix) — PHYNO & BURNA BOY",
+      {
+        "artist": "PHYNO & BURNA BOY",
+        "instrumental": false
+      }
+    ],
+    "e4043396": [
+      "Sicily' Box — VENNA / YUSSEFDAYES / MARCOBERNARDIS / ROCCOPALLADINO",
+      {
+        "artist": "VENNA / YUSSEFDAYES / MARCOBERNARDIS / ROCCOPALLADINO",
+        "instrumental": false
+      }
+    ],
+    "e487e941": [
+      "Bootlicker — SETH TROXLER",
+      {
+        "artist": "SETH TROXLER",
+        "instrumental": false
+      }
+    ],
+    "e51166a6": [
+      "Sober — TOOL",
+      {
+        "artist": "TOOL",
+        "instrumental": false
+      }
+    ],
+    "e58bf67b": [
+      "When the Lights Go Out — NAKED EYES",
+      {
+        "artist": "NAKED EYES",
+        "instrumental": false
+      }
+    ],
+    "e6059474": [
+      "Father Figure — GEORGE MICHAEL",
+      {
+        "artist": "GEORGE MICHAEL",
+        "instrumental": false
+      }
+    ],
+    "e62901c4": [
+      "JACK AND DIANE — John Mellencamp",
+      {
+        "artist": "John Mellencamp",
+        "instrumental": false
+      }
+    ],
+    "e7467541": [
+      "White Horse — LAID BACK",
+      {
+        "artist": "LAID BACK",
+        "instrumental": false
+      }
+    ],
+    "e7cd1680": [
+      "Shooting Shark — Blue Öyster Cult",
+      {
+        "artist": "Blue Öyster Cult",
+        "instrumental": false
+      }
+    ],
+    "e7f0ec5f": [
+      "How Far — NO11 & AYJAY BOBO FT. MONOCHROME",
+      {
+        "artist": "NO11 & AYJAY BOBO FT. MONOCHROME",
+        "instrumental": false
+      }
+    ],
+    "e82cfcd7": [
+      "KNUCK IF YOU BUCK DSC — CRIMEMOB / SPECIAL / LILSCRAPPY",
+      {
+        "artist": "CRIMEMOB / SPECIAL / LILSCRAPPY",
+        "instrumental": false
+      }
+    ],
+    "e861713f": [
+      "Another Life — KANO",
+      {
+        "artist": "KANO",
+        "instrumental": false
+      }
+    ],
+    "e8631ab8": [
+      "Payback — SLAYER",
+      {
+        "artist": "SLAYER",
+        "instrumental": false
+      }
+    ],
+    "e86f8efe": [
+      "SE ME NOTA — CHIMBALA / OMEGA / BONE",
+      {
+        "artist": "CHIMBALA / OMEGA / BONE",
+        "instrumental": false
+      }
+    ],
+    "e8c37827": [
+      "Kiss And Tell — Bryan Ferry",
+      {
+        "artist": "Bryan Ferry",
+        "instrumental": false
+      }
+    ],
+    "e9186953": [
+      "Girls — TSHA FT. ROSE GRAY",
+      {
+        "artist": "TSHA FT. ROSE GRAY",
+        "instrumental": false
+      }
+    ],
+    "e92d9afe": [
+      "SHE BLEW MY MIND — RICK JAMES",
+      {
+        "artist": "RICK JAMES",
+        "instrumental": false
+      }
+    ],
+    "e978dea5": [
+      "Fanga — NARASIMHA",
+      {
+        "artist": "NARASIMHA",
+        "instrumental": false
+      }
+    ],
+    "e98bbd9f": [
+      "This Is The Day — THE THE",
+      {
+        "artist": "THE THE",
+        "instrumental": false
+      }
+    ],
+    "e9dab9aa": [
+      "Humpty Dumpty — PLACEBO",
+      {
+        "artist": "PLACEBO",
+        "instrumental": true
+      }
+    ],
+    "ea24e08c": [
+      "GLAD TO KNOW YOU REMIX — CHAZ JANKEL / TODDTERJE",
+      {
+        "artist": "CHAZ JANKEL / TODDTERJE",
+        "instrumental": false
+      }
+    ],
+    "ea482ea9": [
+      "Help Me — REAL BOSTON RICHEY",
+      {
+        "artist": "REAL BOSTON RICHEY",
+        "instrumental": false
+      }
+    ],
+    "ea8eefe7": [
+      "Giza — BURNA BOY FT. SEYI VIBEZ",
+      {
+        "artist": "BURNA BOY FT. SEYI VIBEZ",
+        "instrumental": false
+      }
+    ],
+    "eadfa7ec": [
+      "Everything I Own — KEN BOOTHE",
+      {
+        "artist": "KEN BOOTHE",
+        "instrumental": false
+      }
+    ],
+    "eb10c1b2": [
+      "TRDWFE — RINA SAWAYAMA",
+      {
+        "artist": "RINA SAWAYAMA",
+        "instrumental": false
+      }
+    ],
+    "eb5dc18a": [
+      "Rokkibaby — ROLF BERGSTRÖM & PYHIMYKSET",
+      {
+        "artist": "ROLF BERGSTRÖM & PYHIMYKSET",
+        "instrumental": false
+      }
+    ],
+    "ebdfb9a4": [
+      "I'm Alright — Kenny Loggins",
+      {
+        "artist": "Kenny Loggins",
+        "instrumental": false
+      }
+    ],
+    "ebef8e8e": [
+      "Modaji — DAVE GRUSIN",
+      {
+        "artist": "DAVE GRUSIN",
+        "instrumental": false
+      }
+    ],
+    "ec033135": [
+      "GET MONEY ANTHEM — JT / SPECIAL / CITYGIRLS",
+      {
+        "artist": "JT / SPECIAL / CITYGIRLS",
+        "instrumental": false
+      }
+    ],
+    "ec342d7b": [
+      "Amanece — ANUELAA / HAZE",
+      {
+        "artist": "ANUELAA / HAZE",
+        "instrumental": false
+      }
+    ],
+    "ec6970ff": [
+      "Águia Não Come Mosca — AZYMUTH",
+      {
+        "artist": "AZYMUTH",
+        "instrumental": true
+      }
+    ],
+    "ecbf6238": [
+      "LIKE A PIMP DSC — DAVIDBANNER / LILFLIP",
+      {
+        "artist": "DAVIDBANNER / LILFLIP",
+        "instrumental": false
+      }
+    ],
+    "edb586a0": [
+      "SkeeYee — SEXYY RED",
+      {
+        "artist": "SEXYY RED",
+        "instrumental": false
+      }
+    ],
+    "ee251418": [
+      "Waymore's Blues — WAYLON JENNINGS",
+      {
+        "artist": "WAYLON JENNINGS",
+        "instrumental": false
+      }
+    ],
+    "ee34a54b": [
+      "Everybody Wants You — BILLY SQUIER",
+      {
+        "artist": "BILLY SQUIER",
+        "instrumental": false
+      }
+    ],
+    "ee4cc2ec": [
+      "International Man — CHAMPION, BAKEY & JAMAKABI",
+      {
+        "artist": "CHAMPION, BAKEY & JAMAKABI",
+        "instrumental": false
+      }
+    ],
+    "ee4e3a0a": [
+      "Back Then — MIKE JONES",
+      {
+        "artist": "MIKE JONES",
+        "instrumental": false
+      }
+    ],
+    "eeab569e": [
+      "ISAKA — CIZA / THUKUTHELA / JAZZWORX",
+      {
+        "artist": "CIZA / THUKUTHELA / JAZZWORX",
+        "instrumental": false
+      }
+    ],
+    "ef2bc6e1": [
+      "WISHING — A Flock Of Seagulls",
+      {
+        "artist": "A Flock Of Seagulls",
+        "instrumental": false
+      }
+    ],
+    "efa67a19": [
+      "Give Me All Your Love — WHITESNAKE",
+      {
+        "artist": "WHITESNAKE",
+        "instrumental": false
+      }
+    ],
+    "efa6fd48": [
+      "STOP DRAGGIN MY HEART — STEVIE NICKS / TOM PETTY / THEHEARTBREAKERS / FLEETWOOD MAC",
+      {
+        "artist": "STEVIE NICKS / TOM PETTY / THEHEARTBREAKERS / FLEETWOOD MAC",
+        "instrumental": false
+      }
+    ],
+    "f003be00": [
+      "ALL NIGHT LONG — LIONEL RICHIE",
+      {
+        "artist": "LIONEL RICHIE",
+        "instrumental": false
+      }
+    ],
+    "f055b73e": [
+      "Hai Capito O No? — RON",
+      {
+        "artist": "RON",
+        "instrumental": false
+      }
+    ],
+    "f0626293": [
+      "Vision Of Love — MARIAH CAREY",
+      {
+        "artist": "MARIAH CAREY",
+        "instrumental": false
+      }
+    ],
+    "f149d5c1": [
+      "FOOL — CHRIS REA",
+      {
+        "artist": "CHRIS REA",
+        "instrumental": false
+      }
+    ],
+    "f157e8ab": [
+      "Cherry Pie — WARRANT",
+      {
+        "artist": "WARRANT",
+        "instrumental": false
+      }
+    ],
+    "f170376a": [
+      "Militant Don — MALA & MAGUGU",
+      {
+        "artist": "MALA & MAGUGU",
+        "instrumental": false
+      }
+    ],
+    "f1945fa1": [
+      "La Familia — DJAKOUT",
+      {
+        "artist": "DJAKOUT",
+        "instrumental": false
+      }
+    ],
+    "f235c22f": [
+      "Good Thing — FINE YOUNG CANNIBALS",
+      {
+        "artist": "FINE YOUNG CANNIBALS",
+        "instrumental": false
+      }
+    ],
+    "f2c9b1f9": [
+      "Give Me All Your Luvin' — MADONNA FT. NICKI MINAJ & M.I.A.",
+      {
+        "artist": "MADONNA FT. NICKI MINAJ & M.I.A.",
+        "instrumental": false
+      }
+    ],
+    "f396642e": [
+      "Too Much Time On My Hands — STYX",
+      {
+        "artist": "STYX",
+        "instrumental": false
+      }
+    ],
+    "f3ad792c": [
+      "Things Can Only Get Better — HOWARD JONES",
+      {
+        "artist": "HOWARD JONES",
+        "instrumental": false
+      }
+    ],
+    "f3bfc55f": [
+      "SymphonyFM Mahler SymphonyNo6 AllegroEnergico — MAHLER",
+      {
+        "artist": "MAHLER",
+        "instrumental": true
+      }
+    ],
+    "f3cd1206": [
+      "Tennessee Flat Top Box — ROSANNE CASH",
+      {
+        "artist": "ROSANNE CASH",
+        "instrumental": false
+      }
+    ],
+    "f445131c": [
+      "Time Machine — KITTY CA$H, THUNDERCAT & JAMES FAUNTLEROY",
+      {
+        "artist": "KITTY CA$H, THUNDERCAT & JAMES FAUNTLEROY",
+        "instrumental": false
+      }
+    ],
+    "f546b096": [
+      "Good Ones — CHARLI XCX",
+      {
+        "artist": "CHARLI XCX",
+        "instrumental": false
+      }
+    ],
+    "f5758f05": [
+      "Creep — TLC",
+      {
+        "artist": "TLC",
+        "instrumental": false
+      }
+    ],
+    "f57a71e9": [
+      "Abusadora — WILFRIDO VARGAS",
+      {
+        "artist": "WILFRIDO VARGAS",
+        "instrumental": false
+      }
+    ],
+    "f5ddae29": [
+      "Dancing On The Ceiling — LIONEL RICHIE",
+      {
+        "artist": "LIONEL RICHIE",
+        "instrumental": false
+      }
+    ],
+    "f66ccd77": [
+      "Wild Ones — JESSIE MURPH & JELLY ROLL",
+      {
+        "artist": "JESSIE MURPH & JELLY ROLL",
+        "instrumental": false
+      }
+    ],
+    "f67961da": [
+      "SHAKE DAT ASS — BOSSMAN DLOW",
+      {
+        "artist": "BOSSMAN DLOW",
+        "instrumental": false
+      }
+    ],
+    "f67f0996": [
+      "Hoodoo Blues — LIGHTNINSLIM",
+      {
+        "artist": "LIGHTNINSLIM",
+        "instrumental": false
+      }
+    ],
+    "f6ba785a": [
+      "CeeSeeMee — PIONAL",
+      {
+        "artist": "PIONAL",
+        "instrumental": false
+      }
+    ],
+    "f6ba9f8d": [
+      "Soon — HOLYGHOST",
+      {
+        "artist": "HOLYGHOST",
+        "instrumental": false
+      }
+    ],
+    "f6d7935c": [
+      "The Trooper — IRON MAIDEN",
+      {
+        "artist": "IRON MAIDEN",
+        "instrumental": false
+      }
+    ],
+    "f6f5dfab": [
+      "Shattered Dreams — JOHNNY HATES JAZZ",
+      {
+        "artist": "JOHNNY HATES JAZZ",
+        "instrumental": false
+      }
+    ],
+    "f7aac57f": [
+      "Ride Wit U — JOE FT. G-UNIT",
+      {
+        "artist": "JOE FT. G-UNIT",
+        "instrumental": false
+      }
+    ],
+    "f7f889b5": [
+      "Nonstop — DRAKE",
+      {
+        "artist": "DRAKE",
+        "instrumental": false
+      }
+    ],
+    "f81b0c02": [
+      "Rotation — HERB ALPERT",
+      {
+        "artist": "HERB ALPERT",
+        "instrumental": true
+      }
+    ],
+    "f861691f": [
+      "Type Shit — FUTURE, METRO BOOMIN, TRAVIS SCOTT & PLAYBOI CARTI",
+      {
+        "artist": "FUTURE, METRO BOOMIN, TRAVIS SCOTT & PLAYBOI CARTI",
+        "instrumental": false
+      }
+    ],
+    "f86687c8": [
+      "Motivation — KELLYROWLAND",
+      {
+        "artist": "KELLYROWLAND",
+        "instrumental": false
+      }
+    ],
+    "f8fc95bf": [
+      "La Pari — MJ NEBREDA",
+      {
+        "artist": "MJ NEBREDA",
+        "instrumental": false
+      }
+    ],
+    "f90d9b6f": [
+      "Don't Break My Heart — JIMI JULES",
+      {
+        "artist": "JIMI JULES",
+        "instrumental": false
+      }
+    ],
+    "f91b3496": [
+      "Ou Paka Gangster — BARIKAD CREW",
+      {
+        "artist": "BARIKAD CREW",
+        "instrumental": false
+      }
+    ],
+    "f99716c4": [
+      "Bring It On Home — SONNY BOY WILLIAMSON II",
+      {
+        "artist": "SONNY BOY WILLIAMSON II",
+        "instrumental": false
+      }
+    ],
+    "fa590228": [
+      "Wanderlust — THE WEEKND",
+      {
+        "artist": "THE WEEKND",
+        "instrumental": false
+      }
+    ],
+    "fa6fd24b": [
+      "Digits — YOUNG THUG",
+      {
+        "artist": "YOUNG THUG",
+        "instrumental": false
+      }
+    ],
+    "fb363992": [
+      "DVNO — JUSTICE",
+      {
+        "artist": "JUSTICE",
+        "instrumental": false
+      }
+    ],
+    "fb4be36e": [
+      "Shake You Down — GREGORY ABBOTT",
+      {
+        "artist": "GREGORY ABBOTT",
+        "instrumental": false
+      }
+    ],
+    "fbcc3206": [
+      "Silver Lines — ANOTR FT. EMILY WARREN",
+      {
+        "artist": "ANOTR FT. EMILY WARREN",
+        "instrumental": false
+      }
+    ],
+    "fc314156": [
+      "Nuestra Canción — ELVIS CRESPO",
+      {
+        "artist": "ELVIS CRESPO",
+        "instrumental": false
+      }
+    ],
+    "fc5f720a": [
+      "Chokola — ALAN CAVÉ",
+      {
+        "artist": "ALAN CAVÉ",
+        "instrumental": false
+      }
+    ],
+    "fc74241b": [
+      "That's All Right — JIMMYRODGERS",
+      {
+        "artist": "JIMMYRODGERS",
+        "instrumental": false
+      }
+    ],
+    "fca7162a": [
+      "Sin City — AC/DC",
+      {
+        "artist": "AC/DC",
+        "instrumental": false
+      }
+    ],
+    "fcb9247a": [
+      "Only Happy When It Rains — GARBAGE",
+      {
+        "artist": "GARBAGE",
+        "instrumental": false
+      }
+    ],
+    "fcdd6cd2": [
+      "Lie To Me — CHRIS ISAAK",
+      {
+        "artist": "CHRIS ISAAK",
+        "instrumental": false
+      }
+    ],
+    "fd51b63f": [
+      "Lost — FRANK OCEAN",
+      {
+        "artist": "FRANK OCEAN",
+        "instrumental": false
+      }
+    ],
+    "fd5d862f": [
+      "Imma Zoe — BLACK DADA",
+      {
+        "artist": "BLACK DADA",
+        "instrumental": false
+      }
+    ],
+    "fdf36de9": [
+      "I Got What It Takes — KOKO TAYLOR",
+      {
+        "artist": "KOKO TAYLOR",
+        "instrumental": false
+      }
+    ],
+    "fe1610f4": [
+      "My Only Vice — JUSTICE FT. THE WEEKND",
+      {
+        "artist": "JUSTICE FT. THE WEEKND",
+        "instrumental": false
+      }
+    ],
+    "fe34feae": [
+      "Baby — BRANDY",
+      {
+        "artist": "BRANDY",
+        "instrumental": false
+      }
+    ],
+    "fe4dc724": [
+      "Choppa Style — CHOPPA STYLE FT. MASTER P",
+      {
+        "artist": "CHOPPA STYLE FT. MASTER P",
+        "instrumental": false
+      }
+    ],
+    "fea22a86": [
+      "Largate — KALI UCHIS & HELADO NEGRO",
+      {
+        "artist": "KALI UCHIS & HELADO NEGRO",
+        "instrumental": false
+      }
+    ],
+    "fec88187": [
+      "Freewheel Burning — JUDAS PRIEST",
+      {
+        "artist": "JUDAS PRIEST",
+        "instrumental": false
+      }
+    ],
+    "fef21aa7": [
+      "Freedom Overspill — STEVE WINWOOD",
+      {
+        "artist": "STEVE WINWOOD",
+        "instrumental": false
+      }
+    ],
+    "feff70af": [
+      "Pour Some Sugar On Me — DEF LEPPARD",
+      {
+        "artist": "DEF LEPPARD",
+        "instrumental": false
+      }
+    ],
+    "ff250c0d": [
+      "Just To Satisfy You — WAYLON JENNINGS & WILLIE NELSON",
+      {
+        "artist": "WAYLON JENNINGS & WILLIE NELSON",
+        "instrumental": false
+      }
+    ],
+    "ff7def3a": [
+      "Only One — FCUKERS",
+      {
+        "artist": "FCUKERS",
+        "instrumental": false
+      }
+    ]
+  }
+}

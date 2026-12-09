@@ -1,21 +1,28 @@
 # GTA6LocalizationPlus Translations
 
-Community subtitle translations for [Veyra LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus).
+Community subtitles for [Veyra LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus): radio, music, NPC dialogue, and police dispatch.
 
-This is a private pilot. The sample below is original demonstration text. The translation website and the subtitle release pipeline are not connected yet.
+[简体中文](#参与字幕翻译) · [Contributing](CONTRIBUTING.md) · [Glossary / 术语表](glossary/) · [Data specification](SPEC.md) · [Language packs](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases)
 
-## What belongs here
+**Download a grouped worksheet → translate offline → upload the same TSV → GitHub validates it and rebuilds the subtitle databases.**
 
-| Path | Contents |
-| --- | --- |
-| `catalog/` | Approved source text, stable cue IDs, timing, source language and speaker/context notes for content cleared for this collaboration. |
-| `l10n/` | Reviewed translations, grouped by content and target locale. XLIFF 1.2 carries cue IDs, context and review state for the planned Weblate workflow. |
-| [`glossary/`](glossary/) | Preferred translations of names, places, radio terms and recurring phrases, with context when it matters. |
-| [`examples/`](examples/radio/original-demo/episode-01/) | A fictional sample that shows the source and translation formats without using game dialogue. |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to translate, report a source issue and review a translation. |
+| Resource | Download | How the worksheets are arranged |
+| --- | --- | --- |
+| Radio / 电台 | [Radio worksheets](worksheets/translation-kit.radio.zip?raw=1) | Complete podcast and talk episodes; other clips by station and segment type |
+| Music / 音乐 | [Music worksheets](worksheets/translation-kit.music.zip?raw=1) | One song per sheet, with title, artist, and lyrics in time order |
+| NPC | [NPC worksheets](worksheets/translation-kit.npc.zip?raw=1) | Conversation groups, roles, and clip order |
+| Police dispatch / 警频 | [Police worksheets](worksheets/translation-kit.police_unified.zip?raw=1) | Clip batches indexed by audio track |
 
-`catalog/` and `l10n/` will be created when the first real content is selected. SQLite language packs and downloadable SRT files are intended as versioned release artifacts. The Veyra player, audio fingerprints and raw game assets stay with the main project or its existing storage.
+Open the archive's `INDEX.tsv` and pick a sheet. Read the original and Chinese reference, then fill only the `translation` column on rows marked `translate`. Upload the same file in a pull request to `submissions/<locale>/`, such as [`submissions/es-419/`](submissions/es-419/). See [the contribution guide](CONTRIBUTING.md) for the upload steps.
 
-## 中文说明
+The pull request builds preview databases. After merge, GitHub rebuilds the approved databases; tagged versions are attached to [Releases](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases). Every pack identifies the audio revision it matches.
 
-这是 LocalizationPlus 的字幕协作仓库。计划用网页按语言、节目和集数领翻译任务，由各语种审校者核对后回写到这里，再生成播放器用的 SQLite 语言包和预览用的 SRT。当前只有自编样例；真实游戏台词、歌词、官方译文和试听音视频须先确定可分享范围，再导入对应内容。
+## 参与字幕翻译
+
+**下载按语境分组的表格 → 本地翻译 → 上传原文件 → 程序自动校验并重建数据库。**
+
+从上表下载工作包，在 `INDEX.tsv` 选一张表，用 Excel 或 LibreOffice 打开。对照原文、简中参考和语境，只给标为 `translate` 的行填写译文；`context-only` 行用来读前后文。
+
+翻完将同名 TSV 上传到对应的 [`submissions/`](submissions/) 语种目录并发起 Pull Request。你可以只翻几句，其他行留空。GitHub 会检查文件并生成预览数据库；合并后自动重建正式库，打版本标签时上传到 [Releases](https://github.com/liusihang/GTA6LocalizationPlus-Translations/releases)。
+
+仓库里的 `catalog/` 保存原文和时间轴，`l10n/` 保存基准译文，`submissions/` 保存提交的工作表，`glossary/` 保存术语参考。具体操作见 [`CONTRIBUTING.md`](CONTRIBUTING.md)，数据和打包格式见 [`SPEC.md`](SPEC.md)。

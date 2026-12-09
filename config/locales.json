@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "locales": {
+    "zh-Hans": {"native_name": "简体中文", "fallback": [], "cps_warn": 15},
+    "zh-Hant": {"native_name": "繁體中文", "fallback": ["zh-Hans"], "cps_warn": 15},
+    "es-419": {"native_name": "Español (Latinoamérica)", "fallback": ["es"], "cps_warn": 20},
+    "es": {"native_name": "Español", "fallback": [], "cps_warn": 20},
+    "pt-BR": {"native_name": "Português (Brasil)", "fallback": [], "cps_warn": 20},
+    "ja": {"native_name": "日本語", "fallback": [], "cps_warn": 12},
+    "ko": {"native_name": "한국어", "fallback": [], "cps_warn": 14},
+    "fr": {"native_name": "Français", "fallback": [], "cps_warn": 20},
+    "de": {"native_name": "Deutsch", "fallback": [], "cps_warn": 20},
+    "ru": {"native_name": "Русский", "fallback": [], "cps_warn": 20}
+  }
+}

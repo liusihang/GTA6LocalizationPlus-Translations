@@ -1,0 +1,702 @@
+{
+  "audio_31c27d000_1fd2d7a6": {
+    "title": "NPC闲聊 · listening_big_accused_male_part1_setup_big_upset_01",
+    "duration_ms": 1414,
+    "source_kind": "npc"
+  },
+  "audio_322a69000_06b1d5bd": {
+    "title": "NPC闲聊 · group_vc_party_scene_initiate_part1_01",
+    "duration_ms": 11834,
+    "source_kind": "npc"
+  },
+  "audio_3267aa000_0d6b19a8": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_05",
+    "duration_ms": 12334,
+    "source_kind": "npc"
+  },
+  "audio_32a7a0000_1741ab15": {
+    "title": "NPC闲聊 · listening_impressed_02",
+    "duration_ms": 1134,
+    "source_kind": "npc"
+  },
+  "audio_32bb7e000_198cfba9": {
+    "title": "NPC电话 · phone_conv1_agitated_chat2_01",
+    "duration_ms": 13974,
+    "source_kind": "npc"
+  },
+  "audio_3335ba000_189f54bc": {
+    "title": "NPC闲聊 · group_vc_party_scene_initiate_part4_01",
+    "duration_ms": 11094,
+    "source_kind": "npc"
+  },
+  "audio_33660d000_111810dd": {
+    "title": "NPC闲聊 · listening_setup_agree_lazy_01",
+    "duration_ms": 5674,
+    "source_kind": "npc"
+  },
+  "audio_33859b000_194cf30e": {
+    "title": "NPC闲聊 · listening_relaxed_01",
+    "duration_ms": 1174,
+    "source_kind": "npc"
+  },
+  "audio_33af4a000_1a77fd63": {
+    "title": "NPC闲聊 · blathering1_setup_party_female_rant_02",
+    "duration_ms": 10034,
+    "source_kind": "npc"
+  },
+  "audio_34040f000_051288f6": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_01",
+    "duration_ms": 9234,
+    "source_kind": "npc"
+  },
+  "audio_34acb4000_06b1d5bd": {
+    "title": "NPC闲聊 · group_vc_party_scene_initiate_part1_01",
+    "duration_ms": 1674,
+    "source_kind": "npc"
+  },
+  "audio_34acb4000_1be3c84a": {
+    "title": "NPC闲聊 · blathering1_button_anywhere_female_01",
+    "duration_ms": 1094,
+    "source_kind": "npc"
+  },
+  "audio_34d0d4000_0dd8001f": {
+    "title": "NPC闲聊 · blathering1_setup_party_rant_02",
+    "duration_ms": 7534,
+    "source_kind": "npc"
+  },
+  "audio_351eee000_0e5cb095": {
+    "title": "NPC闲聊 · listening_setup_hurried_loco_01",
+    "duration_ms": 5914,
+    "source_kind": "npc"
+  },
+  "audio_35860d000_1358503e": {
+    "title": "NPC闲聊 · listening_setup_couple_01",
+    "duration_ms": 13174,
+    "source_kind": "npc"
+  },
+  "audio_35da10000_0c435954": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_male_rant_03",
+    "duration_ms": 14434,
+    "source_kind": "npc"
+  },
+  "audio_3613d1000_070d8b51": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_female_rant_04",
+    "duration_ms": 11814,
+    "source_kind": "npc"
+  },
+  "audio_36b291000_0592f4b3": {
+    "title": "NPC闲聊 · listening_setup_couple_02",
+    "duration_ms": 7954,
+    "source_kind": "npc"
+  },
+  "audio_36c312000_02378187": {
+    "title": "NPC闲聊 · blathering1_button_anywhere_01",
+    "duration_ms": 3214,
+    "source_kind": "npc"
+  },
+  "audio_370813000_1b70717e": {
+    "title": "NPC闲聊 · listening_agitated_01",
+    "duration_ms": 954,
+    "source_kind": "npc"
+  },
+  "audio_371868000_174178d6": {
+    "title": "NPC电话 · phone_conv1_agitated_chat1_01",
+    "duration_ms": 9034,
+    "source_kind": "npc"
+  },
+  "audio_373ad5000_0e5cb095": {
+    "title": "NPC闲聊 · listening_setup_hurried_loco_01",
+    "duration_ms": 6914,
+    "source_kind": "npc"
+  },
+  "audio_37c880000_12d2c850": {
+    "title": "NPC闲聊 · listening_bored_02",
+    "duration_ms": 1334,
+    "source_kind": "npc"
+  },
+  "audio_38580e000_09ee9f87": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_male_rant_07",
+    "duration_ms": 9834,
+    "source_kind": "npc"
+  },
+  "audio_388c40000_0408719a": {
+    "title": "NPC闲聊 · listening_setup_crew_male_01",
+    "duration_ms": 2234,
+    "source_kind": "npc"
+  },
+  "audio_38f33e000_1507f941": {
+    "title": "NPC电话 · phone_conv1_agitated_outro_01",
+    "duration_ms": 11194,
+    "source_kind": "npc"
+  },
+  "audio_3923f4000_1ae0b438": {
+    "title": "NPC闲聊 · listening_setup_crew_female_01",
+    "duration_ms": 6814,
+    "source_kind": "npc"
+  },
+  "audio_39bc47000_1afa36bf": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_male_rant_09",
+    "duration_ms": 7674,
+    "source_kind": "npc"
+  },
+  "audio_3a9a84000_1f71bc18": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_female_rant_09",
+    "duration_ms": 15014,
+    "source_kind": "npc"
+  },
+  "audio_3b4d4f000_14bc755f": {
+    "title": "NPC闲聊 · blathering1_button_anywhere_male_01",
+    "duration_ms": 2654,
+    "source_kind": "npc"
+  },
+  "audio_3bc557000_0408719a": {
+    "title": "NPC闲聊 · listening_setup_crew_male_01",
+    "duration_ms": 11474,
+    "source_kind": "npc"
+  },
+  "audio_3d4727000_070d8b51": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_female_rant_04",
+    "duration_ms": 8194,
+    "source_kind": "npc"
+  },
+  "audio_3d4727000_1f31bd35": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_04",
+    "duration_ms": 6114,
+    "source_kind": "npc"
+  },
+  "audio_3d639b000_131f787e": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_female_rant_11",
+    "duration_ms": 5654,
+    "source_kind": "npc"
+  },
+  "audio_3e2e31000_1d708674": {
+    "title": "NPC闲聊 · listening_setup_group_01",
+    "duration_ms": 14714,
+    "source_kind": "npc"
+  },
+  "audio_3e5c5d000_146be798": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_06",
+    "duration_ms": 7534,
+    "source_kind": "npc"
+  },
+  "audio_3f47fe000_0f00c557": {
+    "title": "NPC闲聊 · listening_couple_yes_01",
+    "duration_ms": 1714,
+    "source_kind": "npc"
+  },
+  "audio_3f6206000_174178d6": {
+    "title": "NPC电话 · phone_conv1_agitated_chat1_01",
+    "duration_ms": 10094,
+    "source_kind": "npc"
+  },
+  "audio_413255000_146be798": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_06",
+    "duration_ms": 11194,
+    "source_kind": "npc"
+  },
+  "audio_414986000_10326bf0": {
+    "title": "NPC闲聊 · listening_setup_relaxed_01",
+    "duration_ms": 9314,
+    "source_kind": "npc"
+  },
+  "audio_417878000_11a59c9b": {
+    "title": "NPC闲聊 · group_conspiracies_respond_part2_01",
+    "duration_ms": 2254,
+    "source_kind": "npc"
+  },
+  "audio_417878000_1358503e": {
+    "title": "NPC闲聊 · listening_setup_couple_01",
+    "duration_ms": 13714,
+    "source_kind": "npc"
+  },
+  "audio_41eb22000_0596add7": {
+    "title": "NPC闲聊 · listening_bored_03",
+    "duration_ms": 1234,
+    "source_kind": "npc"
+  },
+  "audio_42387d000_00ee941b": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_female_rant_19",
+    "duration_ms": 14034,
+    "source_kind": "npc"
+  },
+  "audio_4330b2000_044d2338": {
+    "title": "NPC闲聊 · listening_setup_mean_01",
+    "duration_ms": 8554,
+    "source_kind": "npc"
+  },
+  "audio_4330b2000_0e5cb095": {
+    "title": "NPC闲聊 · listening_setup_hurried_loco_01",
+    "duration_ms": 5894,
+    "source_kind": "npc"
+  },
+  "audio_43c464000_14bc755f": {
+    "title": "NPC闲聊 · blathering1_button_anywhere_male_01",
+    "duration_ms": 2814,
+    "source_kind": "npc"
+  },
+  "audio_440d18000_0c631ad7": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_male_rant_10",
+    "duration_ms": 13794,
+    "source_kind": "npc"
+  },
+  "audio_461bee000_14022081": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_01",
+    "duration_ms": 6634,
+    "source_kind": "npc"
+  },
+  "audio_463fde000_07b4533e": {
+    "title": "NPC闲聊 · group_conspiracies_initiate_part2_01",
+    "duration_ms": 7114,
+    "source_kind": "npc"
+  },
+  "audio_4669f0000_0974245c": {
+    "title": "NPC · 遛狗 · dogwalker_jog_chat_to_dog_02",
+    "duration_ms": 1134,
+    "source_kind": "npc"
+  },
+  "audio_4718f1000_1afa4b6b": {
+    "title": "NPC闲聊 · group_vc_party_scene_respond_part2_01",
+    "duration_ms": 3374,
+    "source_kind": "npc"
+  },
+  "audio_472bb5000_149c91ce": {
+    "title": "NPC闲聊 · listening_setup_no_response_01",
+    "duration_ms": 7054,
+    "source_kind": "npc"
+  },
+  "audio_474542000_14a537ca": {
+    "title": "NPC闲聊 · listening_cool_01",
+    "duration_ms": 914,
+    "source_kind": "npc"
+  },
+  "audio_476552000_196ceb56": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_03",
+    "duration_ms": 15014,
+    "source_kind": "npc"
+  },
+  "audio_47e3f0000_0a744d65": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_02",
+    "duration_ms": 13854,
+    "source_kind": "npc"
+  },
+  "audio_4827fd000_095d919f": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_27",
+    "duration_ms": 9334,
+    "source_kind": "npc"
+  },
+  "audio_485d77000_06f7576d": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_10",
+    "duration_ms": 9494,
+    "source_kind": "npc"
+  },
+  "audio_48711f000_10326bf0": {
+    "title": "NPC闲聊 · listening_setup_relaxed_01",
+    "duration_ms": 8334,
+    "source_kind": "npc"
+  },
+  "audio_48ee5e000_0cca598a": {
+    "title": "NPC闲聊 · listening_intrigued_01",
+    "duration_ms": 894,
+    "source_kind": "npc"
+  },
+  "audio_48ee5e000_128d8840": {
+    "title": "NPC闲聊 · listening_couple_no_01",
+    "duration_ms": 1774,
+    "source_kind": "npc"
+  },
+  "audio_490526000_1b70717e": {
+    "title": "NPC闲聊 · listening_agitated_01",
+    "duration_ms": 2694,
+    "source_kind": "npc"
+  },
+  "audio_492910000_0592f4b3": {
+    "title": "NPC闲聊 · listening_setup_couple_02",
+    "duration_ms": 8214,
+    "source_kind": "npc"
+  },
+  "audio_4954b6000_108d459e": {
+    "title": "NPC闲聊 · group_wealthy_problems_respond_part1_01",
+    "duration_ms": 1334,
+    "source_kind": "npc"
+  },
+  "audio_49690e000_06b1d5bd": {
+    "title": "NPC闲聊 · group_vc_party_scene_initiate_part1_01",
+    "duration_ms": 3174,
+    "source_kind": "npc"
+  },
+  "audio_49690e000_0f813efb": {
+    "title": "NPC闲聊 · listening_setup_agitated_01",
+    "duration_ms": 3214,
+    "source_kind": "npc"
+  },
+  "audio_49b0da000_1829b9aa": {
+    "title": "NPC闲聊 · group_wealthy_problems_initiate_part1_01",
+    "duration_ms": 9934,
+    "source_kind": "npc"
+  },
+  "audio_49c735000_004df7c8": {
+    "title": "NPC闲聊 · gang_riff_stimulant_chill_01",
+    "duration_ms": 1954,
+    "source_kind": "npc"
+  },
+  "audio_4a45ae000_174178d6": {
+    "title": "NPC电话 · phone_conv1_agitated_chat1_01",
+    "duration_ms": 14654,
+    "source_kind": "npc"
+  },
+  "audio_4b1107000_1355ea19": {
+    "title": "NPC闲聊 · listening_big_accused_male_part2_response_medium_upset_01",
+    "duration_ms": 5714,
+    "source_kind": "npc"
+  },
+  "audio_4b1107000_1d708674": {
+    "title": "NPC闲聊 · listening_setup_group_01",
+    "duration_ms": 12954,
+    "source_kind": "npc"
+  },
+  "audio_4b27c8000_089bcfae": {
+    "title": "NPC闲聊 · listening_setup_crew_female_02",
+    "duration_ms": 14974,
+    "source_kind": "npc"
+  },
+  "audio_4b4ca4000_0e26d821": {
+    "title": "NPC闲聊 · listening_not_impressed_01",
+    "duration_ms": 1874,
+    "source_kind": "npc"
+  },
+  "audio_4b6b99000_0e5505d0": {
+    "title": "NPC闲聊 · listening_big_funny_part3_setup_wind_down_01",
+    "duration_ms": 1694,
+    "source_kind": "npc"
+  },
+  "audio_4b8618000_0d6b19a8": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_05",
+    "duration_ms": 15074,
+    "source_kind": "npc"
+  },
+  "audio_4ba21e000_1481029c": {
+    "title": "NPC闲聊 · listening_big_accused_male_part1_response_big_upset_01",
+    "duration_ms": 5614,
+    "source_kind": "npc"
+  },
+  "audio_4c06cd000_0f0f969b": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_05",
+    "duration_ms": 15014,
+    "source_kind": "npc"
+  },
+  "audio_4c06cd000_106c336f": {
+    "title": "NPC闲聊 · group_wealthy_problems_initiate_part2_01",
+    "duration_ms": 7114,
+    "source_kind": "npc"
+  },
+  "audio_4c7f67000_0eb2dc26": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_07",
+    "duration_ms": 15034,
+    "source_kind": "npc"
+  },
+  "audio_4c9987000_013d4325": {
+    "title": "NPC电话 · phone_conv1_agitated_intro_01",
+    "duration_ms": 13074,
+    "source_kind": "npc"
+  },
+  "audio_4cab85000_1a1cbdb9": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_11",
+    "duration_ms": 13694,
+    "source_kind": "npc"
+  },
+  "audio_4d4c78000_1bfa5396": {
+    "title": "NPC电话 · phone_conv1_agitated_chat3_01",
+    "duration_ms": 9294,
+    "source_kind": "npc"
+  },
+  "audio_4dfbba000_0a3b0e54": {
+    "title": "NPC闲聊 · group_kolt_in_compound_respond_part4_01",
+    "duration_ms": 1274,
+    "source_kind": "npc"
+  },
+  "audio_4dfbba000_0f33939a": {
+    "title": "NPC闲聊 · group_kolt_in_compound_respond_part1_01",
+    "duration_ms": 2554,
+    "source_kind": "npc"
+  },
+  "audio_4dfbba000_0f915cd3": {
+    "title": "NPC闲聊 · gang_riff_weed_puff_02",
+    "duration_ms": 7334,
+    "source_kind": "npc"
+  },
+  "audio_4dfbba000_1c20e205": {
+    "title": "NPC闲聊 · group_kolt_ambient_initiate_part3_01",
+    "duration_ms": 1734,
+    "source_kind": "npc"
+  },
+  "audio_4e3c92000_061904ad": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_09",
+    "duration_ms": 10354,
+    "source_kind": "npc"
+  },
+  "audio_4e3c92000_0fa917d0": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_04",
+    "duration_ms": 11754,
+    "source_kind": "npc"
+  },
+  "audio_4e6eb9000_16a5d6e1": {
+    "title": "NPC闲聊 · listening_setup_crew_male_02",
+    "duration_ms": 8994,
+    "source_kind": "npc"
+  },
+  "audio_4e6eb9000_174178d6": {
+    "title": "NPC电话 · phone_conv1_agitated_chat1_01",
+    "duration_ms": 15034,
+    "source_kind": "npc"
+  },
+  "audio_4e99de000_0485c6bb": {
+    "title": "NPC闲聊 · gang_riff_weed_puff_03",
+    "duration_ms": 2634,
+    "source_kind": "npc"
+  },
+  "audio_4ee94b000_02dd44fc": {
+    "title": "NPC闲聊 · group_gang_ambient_respond_part4_01",
+    "duration_ms": 5114,
+    "source_kind": "npc"
+  },
+  "audio_4ee94b000_110d0ff2": {
+    "title": "NPC闲聊 · listening_gang_big_funny_part4_closeout_01",
+    "duration_ms": 1174,
+    "source_kind": "npc"
+  },
+  "audio_4f96d8000_10a459c4": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_07",
+    "duration_ms": 11874,
+    "source_kind": "npc"
+  },
+  "audio_4fcb67000_1b70717e": {
+    "title": "NPC闲聊 · listening_agitated_01",
+    "duration_ms": 2494,
+    "source_kind": "npc"
+  },
+  "audio_50798e000_1f8ada59": {
+    "title": "NPC闲聊 · gang_riff_depressant_chill_02",
+    "duration_ms": 3634,
+    "source_kind": "npc"
+  },
+  "audio_50e522000_19830185": {
+    "title": "NPC闲聊 · listening_cool_02",
+    "duration_ms": 1134,
+    "source_kind": "npc"
+  },
+  "audio_51d63b000_051288f6": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_01",
+    "duration_ms": 14254,
+    "source_kind": "npc"
+  },
+  "audio_51d63b000_10326bf0": {
+    "title": "NPC闲聊 · listening_setup_relaxed_01",
+    "duration_ms": 5534,
+    "source_kind": "npc"
+  },
+  "audio_522b2c000_0d3d0cf9": {
+    "title": "NPC闲聊 · listening_setup_no_response_grayson_real_estate_01",
+    "duration_ms": 10014,
+    "source_kind": "npc"
+  },
+  "audio_522b2c000_1c26ce67": {
+    "title": "NPC闲聊 · listening_setup_no_response_grayson_arson_stage4_01",
+    "duration_ms": 12334,
+    "source_kind": "npc"
+  },
+  "audio_524c54000_0adaad0c": {
+    "title": "NPC闲聊 · listening_setup_no_response_martha_and_lyle_01",
+    "duration_ms": 11254,
+    "source_kind": "npc"
+  },
+  "audio_524c54000_1b70717e": {
+    "title": "NPC闲聊 · listening_agitated_01",
+    "duration_ms": 2114,
+    "source_kind": "npc"
+  },
+  "audio_52b23f000_01f3b162": {
+    "title": "NPC闲聊 · listening_gang_big_funny_part2_response_medium_laugh_01",
+    "duration_ms": 8134,
+    "source_kind": "npc"
+  },
+  "audio_52b23f000_054f41cc": {
+    "title": "NPC闲聊 · gang_riff_stimulant_chill_03",
+    "duration_ms": 2254,
+    "source_kind": "npc"
+  },
+  "audio_52c6e5000_04ed9e62": {
+    "title": "NPC闲聊 · listening_gang_big_outraged_part3_response_wind_down_01",
+    "duration_ms": 4093,
+    "source_kind": "npc"
+  },
+  "audio_53090b000_1e0b39c6": {
+    "title": "NPC闲聊 · gang_riff_weed_puff_01",
+    "duration_ms": 5254,
+    "source_kind": "npc"
+  },
+  "audio_53378a000_0d6252e6": {
+    "title": "NPC闲聊 · group_gang_in_compound_initiate_part4_01",
+    "duration_ms": 5474,
+    "source_kind": "npc"
+  },
+  "audio_5361b4000_019e81bd": {
+    "title": "NPC闲聊 · homeless_riff_weed_chill_02",
+    "duration_ms": 1294,
+    "source_kind": "npc"
+  },
+  "audio_5361b4000_0408719a": {
+    "title": "NPC闲聊 · listening_setup_crew_male_01",
+    "duration_ms": 13174,
+    "source_kind": "npc"
+  },
+  "audio_5393c3000_0e26d821": {
+    "title": "NPC闲聊 · listening_not_impressed_01",
+    "duration_ms": 3274,
+    "source_kind": "npc"
+  },
+  "audio_5479ea000_1c74f5ac": {
+    "title": "NPC · 街头成对步行 · homeless_listening_setup_group_01",
+    "duration_ms": 10914,
+    "source_kind": "npc"
+  },
+  "audio_54d8d5000_19830185": {
+    "title": "NPC闲聊 · listening_cool_02",
+    "duration_ms": 954,
+    "source_kind": "npc"
+  },
+  "audio_551827000_095ab7e1": {
+    "title": "NPC闲聊 · blathering1_setup_dogwalker_rant_05",
+    "duration_ms": 13874,
+    "source_kind": "npc"
+  },
+  "audio_56a1f4000_0d7584fb": {
+    "title": "NPC闲聊 · group_vc_hookup_guys_initiate_part1_01",
+    "duration_ms": 8994,
+    "source_kind": "npc"
+  },
+  "audio_56a1f4000_1b994f60": {
+    "title": "NPC · 街头成对步行 · beach_listening_setup_swim_01",
+    "duration_ms": 1754,
+    "source_kind": "npc"
+  },
+  "audio_56a1f4000_1e5efcf2": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_12",
+    "duration_ms": 8014,
+    "source_kind": "npc"
+  },
+  "audio_56de42000_0cca598a": {
+    "title": "NPC闲聊 · listening_intrigued_01",
+    "duration_ms": 2134,
+    "source_kind": "npc"
+  },
+  "audio_5750b0000_0f0f969b": {
+    "title": "NPC闲聊 · blathering2_setup_anywhere_rant_05",
+    "duration_ms": 7354,
+    "source_kind": "npc"
+  },
+  "audio_57febf000_0883eef3": {
+    "title": "NPC闲聊 · blathering1_setup_couple_rant_07",
+    "duration_ms": 9614,
+    "source_kind": "npc"
+  },
+  "audio_57febf000_1d0038c1": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_08",
+    "duration_ms": 14994,
+    "source_kind": "npc"
+  },
+  "audio_584607000_0e26d821": {
+    "title": "NPC闲聊 · listening_not_impressed_01",
+    "duration_ms": 974,
+    "source_kind": "npc"
+  },
+  "audio_5ba67c000_0843ec04": {
+    "title": "NPC闲聊 · gang_riff_depressant_chill_01",
+    "duration_ms": 2914,
+    "source_kind": "npc"
+  },
+  "audio_5bbb1c000_04f4a0b7": {
+    "title": "NPC闲聊 · gang_riff_weed_chill_03",
+    "duration_ms": 8414,
+    "source_kind": "npc"
+  },
+  "audio_5bd66e000_1f31bd35": {
+    "title": "NPC闲聊 · blathering1_setup_anywhere_rant_04",
+    "duration_ms": 13954,
+    "source_kind": "npc"
+  },
+  "audio_5c0d19000_06ef3673": {
+    "title": "NPC闲聊 · listening_setup_no_response_02",
+    "duration_ms": 12114,
+    "source_kind": "npc"
+  },
+  "audio_5c6397000_1f8ada59": {
+    "title": "NPC闲聊 · gang_riff_depressant_chill_02",
+    "duration_ms": 774,
+    "source_kind": "npc"
+  },
+  "audio_5c7573000_1d708674": {
+    "title": "NPC闲聊 · listening_setup_group_01",
+    "duration_ms": 10774,
+    "source_kind": "npc"
+  },
+  "audio_5cb323000_02dd44fc": {
+    "title": "NPC闲聊 · group_gang_ambient_respond_part4_01",
+    "duration_ms": 9054,
+    "source_kind": "npc"
+  },
+  "audio_5e72b9000_1e0b39c6": {
+    "title": "NPC闲聊 · gang_riff_weed_puff_01",
+    "duration_ms": 2634,
+    "source_kind": "npc"
+  },
+  "audio_5f3b6c000_01f3b162": {
+    "title": "NPC闲聊 · listening_gang_big_funny_part2_response_medium_laugh_01",
+    "duration_ms": 2414,
+    "source_kind": "npc"
+  },
+  "audio_5fb913000_14a537ca": {
+    "title": "NPC闲聊 · listening_cool_01",
+    "duration_ms": 714,
+    "source_kind": "npc"
+  },
+  "audio_5fcca2000_044d2338": {
+    "title": "NPC闲聊 · listening_setup_mean_01",
+    "duration_ms": 3374,
+    "source_kind": "npc"
+  },
+  "audio_601897000_0ad53b97": {
+    "title": "NPC闲聊 · dancer_delights_on_floor_riff_02",
+    "duration_ms": 8134,
+    "source_kind": "npc"
+  },
+  "audio_603931000_0aba7b01": {
+    "title": "NPC闲聊 · dancer_patron_nine1nine_riff_02",
+    "duration_ms": 8674,
+    "source_kind": "npc"
+  },
+  "audio_61eb14000_1ef5eb99": {
+    "title": "NPC闲聊 · bartender_coworker_club_riff_01",
+    "duration_ms": 3694,
+    "source_kind": "npc"
+  },
+  "audio_6334a8000_09caf63e": {
+    "title": "NPC闲聊 · listening_bored_01",
+    "duration_ms": 774,
+    "source_kind": "npc"
+  },
+  "audio_63ecf0000_1c5734d6": {
+    "title": "NPC闲聊 · group_gang_ambient_initiate_part4_01",
+    "duration_ms": 14034,
+    "source_kind": "npc"
+  },
+  "audio_6400a5000_0da348af": {
+    "title": "NPC闲聊 · group_gang_ambient_initiate_part2_01",
+    "duration_ms": 14014,
+    "source_kind": "npc"
+  },
+  "audio_648659000_1d80a86b": {
+    "title": "NPC闲聊 · group_gang_in_compound_initiate_part2_01",
+    "duration_ms": 14914,
+    "source_kind": "npc"
+  }
+}

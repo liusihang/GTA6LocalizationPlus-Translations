@@ -1,0 +1,47 @@
+name: Validate submissions and rebuild databases
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the toolchain
+        run: python3 -m unittest discover -s tools/tests -v
+      - name: Validate uploads and build SQLite
+        env:
+          SUBMISSION_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          root=.
+          if [[ ! -d catalog ]]; then root=examples; fi
+          status=approved
+          tier=approved
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            status=draft
+            tier=community
+          fi
+          base=()
+          if [[ "$root" == . && "$SUBMISSION_BASE" =~ ^[0-9a-f]{40}$ && ! "$SUBMISSION_BASE" =~ ^0+$ ]]; then
+            base=(--submission-base "$SUBMISSION_BASE")
+          fi
+          python3 tools/build_pack.py --root "$root" --out dist --revision "$GITHUB_SHA" \
+            --submissions "$status" "${base[@]}" --tier "$tier" --translated-resources-only --skip-srt
+          python3 tools/verify_pack.py dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: subtitle-databases
+          path: dist/
+          if-no-files-found: error

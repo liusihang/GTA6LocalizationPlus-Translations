@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "speakers": {
+    "host": {"default_name": "Host", "description": "Overnight radio show host"},
+    "caller": {"default_name": "Caller", "description": "Listener calling in by phone"}
+  }
+}

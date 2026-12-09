@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "resource_id": "radio",
+  "audio_revision": "demo-audio-rev-v1",
+  "tracks": {
+    "fictional_demo_radio_01": {
+      "title": "Original Demo - Episode 01",
+      "duration_ms": 12000,
+      "source_kind": "radio"
+    }
+  }
+}
