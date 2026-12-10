@@ -154,6 +154,12 @@ def selected_locales(dataset, selection):
 
 
 def build(dataset, args):
+    previous = previous_rows(args.previous_dir)
+    if args.locales is None:
+        for locale, _, _ in previous:
+            meta = dataset.metadata_for(locale)
+            if meta is not None:
+                dataset.locales.setdefault(locale, meta)
     locales = selected_locales(dataset, args.locales)
     units_by_resource = {rid: [] for rid in dataset.resources}
     for unit_id, unit in sorted(dataset.units.items()):
@@ -171,7 +177,6 @@ def build(dataset, args):
     index = {"schema_version": SCHEMA_VERSION,
              "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
              "repository": args.repo_slug, "release_tag": args.release_tag, "packs": []}
-    previous = previous_rows(args.previous_dir)
     if args.updates:
         index.update(update_format=UPDATE_FORMAT, minimum_player_api=1,
                      locale_fallbacks={tag: row.get("fallback", []) for tag, row in dataset.registry.items()})
