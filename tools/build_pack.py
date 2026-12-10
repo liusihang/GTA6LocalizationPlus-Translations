@@ -16,7 +16,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from _common import (SCHEMA_VERSION, STATES, TIERS, add_root_arg, check_string, json_text,
                      ordered_cue, srt_text, state, under, unpack_auxiliary, write_json)
 from validate import require_canonical, validated
-from history import check_source_history
+from history import check_source_history, check_translation_history
 from release_updates import DB_FORMAT, UPDATE_FORMAT, generate, hash_row, previous_rows
 
 DEFAULT_REPOSITORY = "liusihang/GTAVI-LocalizationPlus-Translations"
@@ -287,6 +287,7 @@ def main(argv=None):
         dataset = validated(args.root)
         if args.catalog_base:
             check_source_history(dataset, args.catalog_base)
+            check_translation_history(dataset, args.catalog_base)
         if args.submissions:
             from submissions import overlay_submissions
             print(f"Validated {overlay_submissions(dataset, args.submissions, args.submission_base)} submitted translation(s).", flush=True)

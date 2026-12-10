@@ -50,3 +50,26 @@ def check_source_history(dataset, base):
                 elif (current["source_rev"] == old["source_rev"] and
                       any(current[key] != old[key] for key in ("source_text", "source_language", "speaker", "context"))):
                     raise ValueError(f"{path}: {cue_id} source changed without a source_rev increment")
+
+
+def check_translation_history(dataset, base):
+    """Only text/revision edits to active canonical rows require a current source."""
+    for path in changed(dataset.root, base, "l10n/"):
+        parts = PurePosixPath(path).parts
+        if len(parts) != 5 or not path.endswith(".jsonl"):
+            continue
+        locale, unit_id = parts[1], "/".join(parts[2:]).removesuffix(".jsonl")
+        unit = dataset.units.get(unit_id)
+        if unit is None:
+            continue
+        rows = dataset.translations.get((locale, unit_id), {})
+        stale_edits = [(cue_id, row) for cue_id, row in rows.items()
+                       if cue_id in unit.cues and row["source_rev"] != unit.cues[cue_id]["source_rev"]]
+        if not stale_edits:
+            continue
+        previous = prior_file(dataset.root, base, path) or ""
+        old = {row["cue_id"]: (row["source_rev"], row["text"])
+               for row in map(decode_json, previous.splitlines())}
+        for cue_id, row in stale_edits:
+            if old.get(cue_id) != (row["source_rev"], row["text"]):
+                raise ValueError(f"{path}: {cue_id}: edited translation requires the current source_rev")

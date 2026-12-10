@@ -100,6 +100,17 @@ class PipelineTests(unittest.TestCase):
         self.write_rows(self.cues, sample)
         self.assertIn("retirement record removed", self.cli("build_pack", *args, ok=False).stderr)
 
+    def test_direct_canonical_edits_do_not_reapprove_stale_text(self):
+        self.start_history()
+        self.edit_row(self.translations, 0, text="Texto revisado.")
+        args = ("--out", self.temp / "dist", "--revision", "test", "--catalog-base", "HEAD")
+        self.cli("build_pack", *args)
+        self.edit_row(self.translations, 2, text="Edición con la revisión incorrecta.")
+        self.assertIn("edited translation requires the current source_rev",
+                      self.cli("build_pack", *args, ok=False).stderr)
+        self.edit_row(self.translations, 2, source_rev=2)
+        self.cli("build_pack", *args)
+
     def test_revisionless_srt_and_old_edited_tsv_are_rejected(self):
         path = self.temp / "old.tsv"
         cue = self.read_rows(self.cues)[2]
