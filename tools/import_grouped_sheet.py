@@ -3,23 +3,26 @@
 import argparse
 from collections import defaultdict
 import csv
+import io
 from pathlib import Path
 import re
 
 from _common import (REPO_ROOT, SCHEMA_VERSION, TRANSLATION_KEYS, add_root_arg, check_cue_id,
                      check_string, decode_json, read_json, read_jsonl, under, unit_parts, write_json, write_jsonl)
 from validate import require_canonical, translation_schema
+from _common import check_edit_revision
 
 
 def jsonl(path):
     return (decode_json(line) for _, line in read_jsonl(path))
 
 
-def read_submission(path):
+def read_submission(path, *, raw=False):
     edits = defaultdict(dict)
     seen = set()
     required = {"unit_id", "cue_id", "source_rev", "entry_mode", "translation"}
-    with path.open(encoding="utf-8-sig", newline="") as stream:
+    with (io.StringIO(path.removeprefix("\ufeff"), newline="") if raw else
+          path.open(encoding="utf-8-sig", newline="")) as stream:
         reader = csv.DictReader(stream, dialect="excel-tab", strict=True)
         header = reader.fieldnames or []
         if len(header) != len(set(header)) or not required <= set(header):
@@ -28,14 +31,24 @@ def read_submission(path):
             if None in row or any(value is None for value in row.values()):
                 raise ValueError(f"TSV line {reader.line_num}: row does not match its header")
             text = row["translation"]
-            if not text.strip():
+            op = (row.get("operation") or "").strip()
+            if op not in {"", "set_translation", "clear_translation"}:
+                raise ValueError(f"TSV line {reader.line_num}: unknown operation {op!r}")
+            if op == "clear_translation":
+                if text.strip():
+                    raise ValueError("clear_translation requires an empty translation cell")
+                text = None
+            elif not text.strip():
+                if op:
+                    raise ValueError("set_translation requires text")
                 continue
             if row["entry_mode"] != "translate":
                 raise ValueError(f"TSV line {reader.line_num}: translation entered on a context-only row")
             unit_id, cue_id, version = row["unit_id"], row["cue_id"], row["source_rev"]
             unit_parts(unit_id)
             check_cue_id(cue_id)
-            check_string(text, nonempty=True)
+            if text is not None:
+                check_string(text, nonempty=True)
             if not re.fullmatch(r"[1-9][0-9]*", version):
                 raise ValueError(f"TSV line {reader.line_num}: invalid source_rev")
             if cue_id in seen:
@@ -68,23 +81,27 @@ def import_submission(root, locale, path):
         parts = unit_parts(unit_id)
         source = under(root, "catalog", *parts, "cues.jsonl")
         current = {row["cue_id"]: row["source_rev"] for row in jsonl(source)}
+        retired = set(read_json(source.with_name("unit.json"))["retired_ids"])
         target = under(locale_root, *parts[:-1], parts[-1] + ".jsonl")
         original = {}
         if target.exists():
             for row in jsonl(target):
                 translation_schema(row)
                 cue_id = row["cue_id"]
-                if cue_id in original or cue_id not in current or row["source_rev"] > current[cue_id]:
+                if cue_id in original or (cue_id not in current and cue_id not in retired) or (cue_id in current and row["source_rev"] > current[cue_id]):
                     raise ValueError(f"invalid existing translation entry for {unit_id}: {cue_id}")
                 original[cue_id] = row
         changed = 0
         for cue_id, (version, text) in update.items():
-            if cue_id not in current:
-                raise ValueError(f"{cue_id} does not belong to {unit_id}")
-            if version != current[cue_id]:
-                raise ValueError(f"{cue_id}: source_rev changed; ask for a fresh worksheet")
             old = original.get(cue_id)
             if old and old["source_rev"] == version and old["text"] == text:
+                continue
+            if cue_id not in current:
+                raise ValueError(f"{cue_id} does not belong to {unit_id}")
+            check_edit_revision(cue_id, version, current[cue_id])
+            if text is None:
+                if original.pop(cue_id, None) is not None:
+                    changed += 1
                 continue
             row = {"cue_id": cue_id, "source_rev": version, "text": text, "status": "draft"}
             if old and "note" in old:
@@ -92,7 +109,8 @@ def import_submission(root, locale, path):
             original[cue_id] = row
             changed += 1
         if changed:
-            planned.append((target, [original[cue_id] for cue_id in current if cue_id in original]))
+            planned.append((target, [original[cue_id] for cue_id in current if cue_id in original] +
+                            [row for cue_id, row in original.items() if cue_id in retired]))
             affected += changed
 
     if planned and locale_data is not None:

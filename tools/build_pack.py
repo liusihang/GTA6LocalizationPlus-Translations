@@ -16,6 +16,8 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from _common import (SCHEMA_VERSION, STATES, TIERS, add_root_arg, check_string, json_text,
                      ordered_cue, srt_text, state, under, unpack_auxiliary, write_json)
 from validate import require_canonical, validated
+from history import check_source_history
+from release_updates import DB_FORMAT, UPDATE_FORMAT, generate, hash_row, previous_rows
 
 DEFAULT_REPOSITORY = "liusihang/GTAVI-LocalizationPlus-Translations"
 REQUIRED_AUXILIARY = {"npc": "npc_group", "police_unified": "subtitle_sources"}
@@ -30,7 +32,7 @@ def sqlite_identifier(name):
     return '"' + name.replace('"', '""') + '"'
 
 
-def copy_auxiliary(destination, source, resource):
+def copy_auxiliary(destination, source, resource, structure):
     """Copy only the auxiliary tables from a trusted, revision-matched local DB."""
     rid = resource["resource_id"]
     family = REQUIRED_AUXILIARY[rid]
@@ -43,6 +45,7 @@ def copy_auxiliary(destination, source, resource):
         ) if name == family or (rid == "npc" and (name.startswith(family + "_") or name == "npc_cue_origin"))]
         if family not in {name for name, _ in tables}:
             raise ValueError(f"{source}: missing required auxiliary table(s): {family}")
+        sql_by_name = dict(tables)
         for _, sql in tables:
             destination.execute(sql)
         for name, _ in tables:
@@ -52,26 +55,39 @@ def copy_auxiliary(destination, source, resource):
                                 db.execute(f"PRAGMA table_xinfo({table})") if row[6] == 0)
             rows = db.execute(f"SELECT {columns} FROM {table}")
             markers = ", ".join("?" for _ in rows.description)
-            destination.executemany(f"INSERT INTO {table} ({columns}) VALUES ({markers})", rows)
+            def recorded():
+                for row in rows:
+                    hash_row(structure, row)
+                    yield row
+            hash_row(structure, (name, sql_by_name[name]))
+            destination.executemany(f"INSERT INTO {table} ({columns}) VALUES ({markers})", recorded())
             for sql, in db.execute("SELECT sql FROM sqlite_schema "
                                    "WHERE type='index' AND tbl_name=? AND sql IS NOT NULL "
                                    "ORDER BY name", (name,)):
+                hash_row(structure, (sql,))
                 destination.execute(sql)
 
 
 def build_sqlite(path, metadata, entries, auxiliary, resource):
     with closing(sqlite3.connect(path)) as db:
         db.execute("CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT)")
-        db.execute("CREATE TABLE subtitle_cue(audio_id TEXT, a REAL, b REAL, src TEXT, zh TEXT, speaker TEXT)")
+        db.execute("CREATE TABLE subtitle_cue(audio_id TEXT, a REAL, b REAL, src TEXT, zh TEXT, speaker TEXT, "
+                   "cue_id TEXT NOT NULL, source_rev INTEGER NOT NULL CHECK(source_rev>0))")
         db.execute("CREATE INDEX cue_time ON subtitle_cue(audio_id, a)")
         db.executemany("INSERT INTO meta VALUES (?, ?)", metadata.items())
-        db.executemany("INSERT INTO subtitle_cue VALUES (?, ?, ?, ?, ?, ?)", (
-            (cue["audio_id"], cue["start_ms"] / 1000.0, cue["end_ms"] / 1000.0,
-             cue["source_text"], translation, cue["speaker"])
-            for cue, translation in entries
-        ))
+        structure = hashlib.sha256(b"GameSub subtitle structure 1\n")
+        def records():
+            for cue, translation in entries:
+                row = (cue["audio_id"], cue["start_ms"] / 1000.0, cue["end_ms"] / 1000.0,
+                       cue["source_text"], translation, cue["speaker"], cue["cue_id"], cue["source_rev"])
+                hash_row(structure, row[:4] + row[5:])
+                yield row
+        db.executemany("INSERT INTO subtitle_cue VALUES (?, ?, ?, ?, ?, ?, ?, ?)", records())
+        db.execute("CREATE UNIQUE INDEX cue_identity ON subtitle_cue(cue_id)")
         if auxiliary is not None:
-            copy_auxiliary(db, auxiliary, resource)
+            copy_auxiliary(db, auxiliary, resource, structure)
+        db.executemany("INSERT INTO meta VALUES (?,?)",
+                       (("subtitle_db_format", DB_FORMAT), ("structure_sha256", structure.hexdigest())))
         db.commit()
         db.execute("VACUUM")
         if db.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
@@ -155,6 +171,10 @@ def build(dataset, args):
     index = {"schema_version": SCHEMA_VERSION,
              "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
              "repository": args.repo_slug, "release_tag": args.release_tag, "packs": []}
+    previous = previous_rows(args.previous_dir)
+    if args.updates:
+        index.update(update_format=UPDATE_FORMAT, minimum_player_api=1,
+                     locale_fallbacks={tag: row.get("fallback", []) for tag, row in dataset.registry.items()})
     tiers = TIERS if args.tier == "both" else (args.tier,)
     args.out.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".packs-", dir=args.out) as staging:
@@ -164,6 +184,7 @@ def build(dataset, args):
             prepared = {rid: subtitle_entries(dataset, locale, units)
                         for rid, units in sorted(units_by_resource.items())
                         if not args.translated_resources_only or
+                        any((locale, rid, tier) in previous for tier in tiers) or
                         any(dataset.translations.get((locale, unit.unit_id)) for unit in units)}
             if not prepared:
                 raise ValueError(f"no resources selected for {locale}")
@@ -186,6 +207,8 @@ def build(dataset, args):
                         entries_in_order = merge(*(visible(lines) for lines in entries.values()),
                                                  key=lambda entry: ordered_cue(entry[0]))
                         build_sqlite(sqlite_path, metadata, entries_in_order, auxiliary.get(rid), resource)
+                        updated = generate(sqlite_path, previous.get((locale, rid, tier)), args.previous_dir,
+                                           output, lambda path: release_descriptor(path, args)) if args.updates else {}
                         zip_file(bundle, f"{locale}/{rid}.sqlite", sqlite_path)
                         srt_asset = None
                         if not (args.skip_srt or args.bundle_only):
@@ -205,7 +228,7 @@ def build(dataset, args):
                             "locale": locale, "native_name": native_name, "resource_id": rid,
                             "audio_revision": resource["audio_revision"], "subtitle_revision": args.revision,
                             "tier": tier, "coverage": coverage, "sqlite": sqlite_asset,
-                            "bundle_zip": None, "srt_zip": srt_asset,
+                            "bundle_zip": None, "srt_zip": srt_asset, **updated,
                         })
                     pack = {"schema_version": SCHEMA_VERSION, "locale": locale,
                             "native_name": native_name, "pack_tier": tier, "subtitle_revision": args.revision}
@@ -215,6 +238,11 @@ def build(dataset, args):
                     row["bundle_zip"] = descriptor
                 index["packs"].extend(bundle_rows)
 
+        if args.updates:
+            missing = previous.keys() - {(row["locale"], row["resource_id"], row["tier"]) for row in index["packs"]}
+            if missing:
+                raise ValueError(f"release would drop previously published resources: {sorted(missing)}")
+            write_json(output / "outdated.json", dataset.outdated)
         write_json(output / "index.json", index)
         manifest = "".join(f"{checksum(path)}  {path.name}\n" for path in sorted(output.iterdir()))
         (output / "SHA256SUMS.txt").write_text(manifest, encoding="utf-8", newline="\n")
@@ -243,10 +271,17 @@ def main(argv=None):
     parser.add_argument("--submissions", choices=("approved", "draft"),
                         help="include uploaded worksheets in the build with this status")
     parser.add_argument("--submission-base", help="Git revision before the change; check new submissions against current source revisions")
+    parser.add_argument("--updates", action="store_true", help="emit per-resource baselines and update index")
+    parser.add_argument("--previous-dir", type=Path, help="directory containing the last published index and optional assets")
+    parser.add_argument("--catalog-base", help="check permanent cue IDs and source revisions against this Git revision")
     args = parser.parse_args(argv)
+    if args.previous_dir and not args.updates:
+        parser.error("--previous-dir requires --updates")
     try:
         check_string(args.revision, nonempty=True, allow_lf=False)
         dataset = validated(args.root)
+        if args.catalog_base:
+            check_source_history(dataset, args.catalog_base)
         if args.submissions:
             from submissions import overlay_submissions
             print(f"Validated {overlay_submissions(dataset, args.submissions, args.submission_base)} submitted translation(s).", flush=True)
