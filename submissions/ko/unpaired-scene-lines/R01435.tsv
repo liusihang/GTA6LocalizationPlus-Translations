@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Come on, we need to haul ass.	快点，咱们得赶紧走了。	빨리, 존나 서둘러야 해.	translate	R01435	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_4cab85000_0e5cb095	00:00:00,120 --> 00:00:01,650	00:00:00,120 --> 00:00:01,650	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a4e8edad | Take / 版本: 1	npc/clips/clip-b1	npc_audio_4cab85000_0e5cb095_c000001	1

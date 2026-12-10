@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yeah, okay.	嗯，行吧。	그래, 그러시겠지.	translate	R00779	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_36d45e000_0e26d821	00:00:00,520 --> 00:00:01,630	00:00:00,520 --> 00:00:01,630	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5a6c098e | Take / 版本: 1	npc/clips/clip-2b	npc_audio_36d45e000_0e26d821_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Drag me then!	那你倒是拖我啊！	그럼 나 질질 끌고 가든가!	translate	R02058	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_490526000_1c5af547	00:00:00,080 --> 00:00:01,190	00:00:00,080 --> 00:00:01,190	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: eddadbea | Take / 版本: 1 | “Drag me”也可能是俚语，意为“骂我”或“挖苦我”；缺乏上下文，无法确定。	npc/clips/clip-44	npc_audio_490526000_1c5af547_c000001	1

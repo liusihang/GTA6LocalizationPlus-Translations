@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Get the mud out of your ass. Let's go!	别他妈磨蹭了，快走！	엉덩이에 진흙이라도 붙었냐? 빨리 가!	translate	R00775	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_372a8c000_0e5cb095	00:00:00,120 --> 00:00:02,290	00:00:00,120 --> 00:00:02,290	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5a1fb275 | Take / 版本: 1	npc/clips/clip-e3	npc_audio_372a8c000_0e5cb095_c000001	1

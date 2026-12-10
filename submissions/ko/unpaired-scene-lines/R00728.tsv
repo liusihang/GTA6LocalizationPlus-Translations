@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, that right.	哦，是这样啊。	아, 맞아.	translate	R00728	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_38b1a1000_0cca598a	00:00:00,080 --> 00:00:00,970	00:00:00,080 --> 00:00:00,970	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 53229d99 | Take / 版本: 1 | 原文缺少动词，按口语反应理解。	npc/clips/clip-b4	npc_audio_38b1a1000_0cca598a_c000001	1

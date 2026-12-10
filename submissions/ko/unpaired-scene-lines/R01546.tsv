@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Quit be clowning yourself.	别再让自己出洋相了。	그만 좀 쪽팔린 짓 해.	translate	R01546	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3a163c000_0e26d821	00:00:00,120 --> 00:00:01,550	00:00:00,120 --> 00:00:01,550	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: b19f09e4 | Take / 版本: 1 | 原文“Quit be clowning”语法不顺，按“Quit clowning”理解。	npc/clips/clip-fd	npc_audio_3a163c000_0e26d821_c000001	1

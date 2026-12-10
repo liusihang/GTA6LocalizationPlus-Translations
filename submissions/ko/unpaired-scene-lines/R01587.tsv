@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Let's go. You're moving like pond water.	快点，你慢得跟池塘里的死水似的。	가자. 연못에 고인 물처럼 느려 터졌네.	translate	R01587	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_51d63b000_0e5cb095	00:00:00,080 --> 00:00:02,690	00:00:00,080 --> 00:00:02,690	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: b58f65ec | Take / 版本: 1	npc/clips/clip-5b	npc_audio_51d63b000_0e5cb095_c000001	1

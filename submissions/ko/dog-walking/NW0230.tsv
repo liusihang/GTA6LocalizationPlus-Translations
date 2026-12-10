@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Mommy puppy photo shoot later.	待会儿拍一组妈妈和小狗的合照。	이따 엄마랑 강아지랑 사진 찍자.	translate	NW0230	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	audio_3e5c5d000_1cbdc97b	00:00:00,160 --> 00:00:01,830	00:00:00,160 --> 00:00:01,830	独立录音，保留各段的声线和录音版本 | Voice / 声线: 2b733051 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-75	npc_audio_3e5c5d000_1cbdc97b_c000001	1

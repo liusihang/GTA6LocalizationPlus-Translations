@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ah, esta es la mierda que te dan cuando estás preñada.	啊，这就是你怀孕时他们给你的那破玩意儿。	아, 이건 임신했을 때 주는 그 빌어먹을 물건이네.	translate	R02518	gang_riff_depressant_chill	1	A	NPC闲聊 · gang_riff_depressant_chill_01	audio_5cc94d000_0843ec04	00:00:00,240 --> 00:00:05,230	00:00:00,240 --> 00:00:05,230	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2ad8c1fb | Take / 版本: 1	npc/clips/clip-91	npc_audio_5cc94d000_0843ec04_c000001	1
+			context-only	R02518	gang_riff_depressant_chill	2	A	NPC闲聊 · gang_riff_depressant_chill_02	audio_5cc94d000_1f8ada59			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 2ad8c1fb | Take / 版本: 2			
+			context-only	R02518	gang_riff_depressant_chill	3	A	NPC闲聊 · gang_riff_depressant_chill_03	audio_5cc94d000_04d1251f			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 2ad8c1fb | Take / 版本: 3			

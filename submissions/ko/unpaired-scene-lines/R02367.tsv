@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02367	elderly_riff_weed_puff	1	A	NPC闲聊 · elderly_riff_weed_puff_01	audio_4e6eb9000_15ee7ece			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 0e91fe5d | Take / 版本: 1			
+Ay, padre.	哎呀，天父啊。	아이고, 주여.	translate	R02367	elderly_riff_weed_puff	2	A	NPC闲聊 · elderly_riff_weed_puff_02	audio_4e6eb9000_176301b8	00:00:00,160 --> 00:00:01,830	00:00:04,814 --> 00:00:06,484	Voice / 声线: 0e91fe5d | Take / 版本: 2 | 西语感叹语，padre 的具体所指不明。	npc/clips/clip-18	npc_audio_4e6eb9000_176301b8_c000001	1

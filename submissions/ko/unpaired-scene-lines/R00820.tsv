@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+So my friends are gonna come shopping with me in LS, okay?	所以我朋友们要陪我在LS逛街，好吗？	그래서 친구들이 로스 산토스에서 나랑 쇼핑할 거야, 알겠지?	translate	R00820	listening_setup_sugar_baby	1	A	NPC闲聊 · listening_setup_sugar_baby_01	audio_5490f0000_1e6f2bf7	00:00:00,320 --> 00:00:04,610	00:00:00,320 --> 00:00:04,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5d27498e | Take / 版本: 1 | LS为原文缩写，具体所指未确认。	npc/clips/clip-63	npc_audio_5490f0000_1e6f2bf7_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+And set your way.	然后定好你要走的路。	그리고 갈 길을 정해.	translate	R01520	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4669f0000_0cca598a	00:00:00,160 --> 00:00:01,010	00:00:00,160 --> 00:00:01,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: afd93bb7 | Take / 版本: 1 | 原文“set your way”表述不常见，缺少上下文，此处暂按确定方向理解。	npc/clips/clip-18	npc_audio_4669f0000_0cca598a_c000001	1

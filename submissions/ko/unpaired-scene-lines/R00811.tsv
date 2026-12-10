@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Way.	真的。	진짜야.	translate	R00811	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_50b0d2000_0cca598a	00:00:00,160 --> 00:00:00,910	00:00:00,160 --> 00:00:00,910	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5d0dbab7 | Take / 版本: 1 | 单独的“Way”语境不明，暂按口语中的肯定回应理解。	npc/clips/clip-37	npc_audio_50b0d2000_0cca598a_c000001	1

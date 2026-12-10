@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+This better be fucking worth it.	这事最好他妈值得。	씨발, 이럴 만한 가치가 있어야 할 텐데.	translate	R03215	crime_scene_riff_low	1	A	NPC闲聊 · crime_scene_riff_low_01	audio_58bd90000_09899b48	00:00:00,080 --> 00:00:01,470	00:00:00,080 --> 00:00:01,470	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: bd279d63 | Take / 版本: 1	npc/clips/clip-e3	npc_audio_58bd90000_09899b48_c000001	1

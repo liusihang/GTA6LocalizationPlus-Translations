@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Bet you flodging and your breath stank.	我敢打赌你在瞎扯，而且口气还臭。	분명 구라 치고 있네. 입 냄새도 나고.	translate	R01560	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_46e192000_0e26d821	00:00:00,080 --> 00:00:02,050	00:00:00,080 --> 00:00:02,050	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: b2ad7624 | Take / 版本: 1	npc/clips/clip-b9	npc_audio_46e192000_0e26d821_c000001	1

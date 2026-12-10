@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I'm seeing a wave for you. Vamos!	我看到一个适合你的浪。冲啊！	너한테 딱 맞는 파도가 온다. 가자!	translate	R02216	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3f6206000_0e5cb095	00:00:00,040 --> 00:00:01,950	00:00:00,040 --> 00:00:01,950	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: fc425e54 | Take / 版本: 1 | “wave”缺少具体语境，暂按海浪理解；“Vamos”是西班牙语催促语。	npc/clips/clip-4e	npc_audio_3f6206000_0e5cb095_c000001	1

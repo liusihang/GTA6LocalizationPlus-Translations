@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Damn.	靠。	젠장.	translate	R03346	homeless_riff_weed_puff	1	A	NPC闲聊 · homeless_riff_weed_puff_01	audio_5610f2000_064071b1	00:00:00,160 --> 00:00:00,710	00:00:00,160 --> 00:00:00,710	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: d9690f18 | Take / 版本: 1	npc/clips/clip-b1	npc_audio_5610f2000_064071b1_c000001	1
+Sheesh!	我去！	이야!	translate	R03346	homeless_riff_weed_puff	2	A	NPC闲聊 · homeless_riff_weed_puff_02	audio_5610f2000_090bf74a	00:00:00,240 --> 00:00:00,770	00:00:01,254 --> 00:00:01,784	Voice / 声线: d9690f18 | Take / 版本: 2	npc/clips/clip-f3	npc_audio_5610f2000_090bf74a_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Is that like a normal beach smell or...	这是海滩本来就有的味儿，还是……	이게 원래 해변에서 나는 냄새야, 아니면...	translate	NW0052	NPC · 街头成对步行 · beach_listening_setup_group_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_group_01	audio_3303c4000_09558cd7	00:00:00,120 --> 00:00:03,830	00:00:00,120 --> 00:00:03,830	独立录音，保留各段的声线和录音版本 | Voice / 声线: e02de568 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-bf	npc_audio_3303c4000_09558cd7_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Let's go. We late thanks to you.	快走，都怪你，咱们迟到了。	가자. 너 때문에 늦었잖아.	translate	R00521	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3ccb1c000_0e5cb095	00:00:00,240 --> 00:00:02,150	00:00:00,240 --> 00:00:02,150	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3e07fb3f | Take / 版本: 1	npc/clips/clip-e0	npc_audio_3ccb1c000_0e5cb095_c000001	1

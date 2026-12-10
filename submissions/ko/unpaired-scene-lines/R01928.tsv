@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oi! Bukan;	喂！不是！	야! 아니야!	translate	R01928	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_33af4a000_1c5af547	00:00:00,080 --> 00:00:01,930	00:00:00,080 --> 00:00:01,930	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: dba49acc | Take / 版本: 1 | “Bukan”可作马来语或印尼语否定词；缺少上下文，此处按“不是”理解。	npc/clips/clip-dd	npc_audio_33af4a000_1c5af547_c000001	1
+Wow, wow, okay.	哇，哇，好吧。	와, 와, 그래.	translate	R01928	listening_impressed	2	A	NPC闲聊 · listening_impressed_02	audio_33af4a000_1741ab15	00:00:00,160 --> 00:00:01,810	00:00:02,394 --> 00:00:04,044	Voice / 声线: dba49acc | Take / 版本: 2	npc/clips/clip-ce	npc_audio_33af4a000_1741ab15_c000001	1

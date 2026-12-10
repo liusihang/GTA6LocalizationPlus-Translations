@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, naar!	哦，不是吧！	아, 안 돼!	translate	R00934	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3b679d000_0e26d821	00:00:00,160 --> 00:00:01,070	00:00:00,160 --> 00:00:01,070	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6b6b98fc | Take / 版本: 1 | “naar”疑似“nah”或“no”的口音式发音，按惊讶的感叹理解。	npc/clips/clip-ef	npc_audio_3b679d000_0e26d821_c000001	1

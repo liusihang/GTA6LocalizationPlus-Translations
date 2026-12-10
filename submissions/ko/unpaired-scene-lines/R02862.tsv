@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, good shit.	噢，好货啊。	오, 좋다.	translate	R02862	homeless_riff_weed_puff	1	A	NPC闲聊 · homeless_riff_weed_puff_01	audio_5bf73d000_064071b1	00:00:01,490 --> 00:00:03,670	00:00:01,490 --> 00:00:03,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 70c4bf92 | Take / 版本: 1	npc/clips/clip-60	npc_audio_5bf73d000_064071b1_c000001	1
+			context-only	R02862	homeless_riff_weed_puff	2	A	NPC闲聊 · homeless_riff_weed_puff_02	audio_5bf73d000_090bf74a			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 70c4bf92 | Take / 版本: 2			

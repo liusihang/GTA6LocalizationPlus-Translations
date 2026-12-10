@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yeah, this is exciting, huh?	对啊，挺刺激的，是吧？	그래, 신나지?	translate	NW0027	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	audio_32a7a0000_0974245c	00:00:00,160 --> 00:00:02,410	00:00:00,160 --> 00:00:02,410	独立录音，保留各段的声线和录音版本 | Voice / 声线: b24a8ab3 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-e0	npc_audio_32a7a0000_0974245c_c000001	1

@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02897	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_4d65a3000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 7734033b | Take / 版本: 1			
+Good shit.	好东西。	좋네, 이거.	translate	R02897	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_4d65a3000_0f915cd3	00:00:00,080 --> 00:00:03,410	00:00:02,414 --> 00:00:05,744	Voice / 声线: 7734033b | Take / 版本: 2	npc/clips/clip-94	npc_audio_4d65a3000_0f915cd3_c000001	1
+Ja, das ist Feuer!	对，这玩意儿太猛了！	그래, 이거 존나 끝내주네!	translate	R02897	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_4d65a3000_0485c6bb	00:00:01,650 --> 00:00:02,750	00:00:07,697 --> 00:00:08,797	Voice / 声线: 7734033b | Take / 版本: 3 | 原文为德语；“Feuer”此处按口语赞叹理解。	npc/clips/clip-ea	npc_audio_4d65a3000_0485c6bb_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Shut up!	真的假的！	말도 안 돼!	translate	R01493	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3840fa000_1c5af547	00:00:00,360 --> 00:00:01,310	00:00:00,360 --> 00:00:01,310	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: abdb2aa4 | Take / 版本: 1 | 结合话题按惊讶的感叹理解，也可能是字面上的“闭嘴”。	npc/clips/clip-e2	npc_audio_3840fa000_1c5af547_c000001	1

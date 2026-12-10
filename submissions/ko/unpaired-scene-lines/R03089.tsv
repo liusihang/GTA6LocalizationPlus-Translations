@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+スーッ…よぉ、ロード…	嘶……哟，Lord……	스읍… 어이, 로드…	translate	R03089	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_644462000_1e0b39c6	00:00:00,240 --> 00:00:04,330	00:00:00,240 --> 00:00:04,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a3ae413b | Take / 版本: 1 | 原文“ロード”可能是称呼或名字，所指不明，暂以 Lord 表示。	npc/clips/clip-dc	npc_audio_644462000_1e0b39c6_c000001	1
+			context-only	R03089	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_644462000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: a3ae413b | Take / 版本: 2			
+Goodness me!	哎呀，我的天！	아이고 세상에!	translate	R03089	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_644462000_0485c6bb	00:00:01,600 --> 00:00:03,170	00:00:09,047 --> 00:00:10,617	Voice / 声线: a3ae413b | Take / 版本: 3	npc/clips/clip-24	npc_audio_644462000_0485c6bb_c000001	1

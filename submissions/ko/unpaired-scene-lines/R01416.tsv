@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You serious?	你认真的？	진심이야?	translate	R01416	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_46d246000_1c5af547	00:00:00,120 --> 00:00:01,290	00:00:00,120 --> 00:00:01,290	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a3deec95 | Take / 版本: 1	npc/clips/clip-63	npc_audio_46d246000_1c5af547_c000001	1

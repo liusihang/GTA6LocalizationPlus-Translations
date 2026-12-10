@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ugh, I'm so bored.	唉，真无聊。	으, 너무 지루해.	translate	Q02412	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_3bc557000_10326bf0	00:00:00,160 --> 00:00:04,670	00:00:00,160 --> 00:00:04,670	按应答语境归组，优先搭配不同声线 | Voice / 声线: f7dfd2ff | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-fe	npc_audio_3bc557000_10326bf0_c000001	1
+			context-only	Q02412	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_4aa855000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: e51fcabe | Part / 原片段: 1 | Take / 版本: 1			

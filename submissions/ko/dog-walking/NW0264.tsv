@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Tomorrow I'll take you for a nice drive. How about that?	明天我开车带你去兜个风。怎么样？	내일은 드라이브 시켜 줄게. 어때?	translate	NW0264	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	audio_410116000_00a1d141	00:00:00,080 --> 00:00:02,350	00:00:00,080 --> 00:00:02,350	独立录音，保留各段的声线和录音版本 | Voice / 声线: cc0c4c9f | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-8e	npc_audio_410116000_00a1d141_c000001	1

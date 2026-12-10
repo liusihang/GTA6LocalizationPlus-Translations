@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, hey! Bad boy, no!	嘿，嘿！坏狗，不许！	야, 야! 못된 녀석, 안 돼!	translate	NW0239	NPC · 遛狗 · dogwalker_walk_yell_at_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_yell_at_dog_02	audio_3ee1eb000_1d29e655	00:00:00,080 --> 00:00:01,790	00:00:00,080 --> 00:00:01,790	独立录音，保留各段的声线和录音版本 | Voice / 声线: b9863d7a | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-d4	npc_audio_3ee1eb000_1d29e655_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Stay focused. This situation might seem under control, but that can change in a second.	打起精神。现在局面看着是控制住了，但转眼就可能变。	집중해. 상황이 통제된 것 같아도 순식간에 바뀔 수 있어.	translate	R02393	crime_scene_riff_low	1	A	NPC闲聊 · crime_scene_riff_low_01	audio_594518000_09899b48	00:00:00,200 --> 00:00:05,030	00:00:00,200 --> 00:00:05,030	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 145e634e | Take / 版本: 1	npc/clips/clip-2b	npc_audio_594518000_09899b48_c000001	1

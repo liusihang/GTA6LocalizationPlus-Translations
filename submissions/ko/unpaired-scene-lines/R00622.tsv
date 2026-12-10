@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Nigga what?	哥们儿，你他妈说啥？	야, 씨발 뭐라고?	translate	R00622	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_42aa43000_0e26d821	00:00:00,080 --> 00:00:00,610	00:00:00,080 --> 00:00:00,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4a287fa4 | Take / 版本: 1	npc/clips/clip-26	npc_audio_42aa43000_0e26d821_c000001	1

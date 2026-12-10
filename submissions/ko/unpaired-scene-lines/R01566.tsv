@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Come on now, if my old ass can hustle, so can you.	快点儿，我这把老骨头都能麻利起来，你也行。	빨리 와. 이 늙은 나도 뛰어다니는데 너도 할 수 있잖아.	translate	R01566	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_4afc1a000_0e5cb095	00:00:00,080 --> 00:00:03,170	00:00:00,080 --> 00:00:03,170	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: b2dd4521 | Take / 版本: 1	npc/clips/clip-98	npc_audio_4afc1a000_0e5cb095_c000001	1

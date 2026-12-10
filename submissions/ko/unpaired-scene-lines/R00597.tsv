@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wow, far out.	哇，太酷了。	와, 끝내준다.	translate	R00597	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_4b4ca4000_1c5af547	00:00:00,240 --> 00:00:02,630	00:00:00,240 --> 00:00:02,630	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47da012a | Take / 版本: 1	npc/clips/clip-fb	npc_audio_4b4ca4000_1c5af547_c000001	1

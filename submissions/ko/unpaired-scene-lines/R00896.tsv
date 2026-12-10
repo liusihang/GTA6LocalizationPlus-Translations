@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+え、セリオ？	真的吗？	어, 진짜?	translate	R00896	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4ba21e000_0cca598a	00:00:00,080 --> 00:00:00,830	00:00:00,080 --> 00:00:00,830	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 658a77bd | Take / 版本: 1 | 暂按西语“¿En serio?”理解；“セリオ”也可能是名字 Serio，仅凭初稿无法确定。	npc/clips/clip-c4	npc_audio_4ba21e000_0cca598a_c000001	1

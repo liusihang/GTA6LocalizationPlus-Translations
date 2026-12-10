@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up! Don't let my old ass beat you!	快点！可别输给我这把老骨头！	빨리! 나 같은 늙은이한테 지면 안 되지!	translate	R01469	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_43c464000_0e5cb095	00:00:00,080 --> 00:00:02,680	00:00:00,080 --> 00:00:02,680	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a8854641 | Take / 版本: 1	npc/clips/clip-8b	npc_audio_43c464000_0e5cb095_c000001	1

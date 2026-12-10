@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No, like be serious.	不是，你能不能认真点？	아니, 진지하게 말해 봐.	translate	R00681	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_628884000_0e26d821	00:00:00,240 --> 00:00:01,950	00:00:00,240 --> 00:00:01,950	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4e1c3739 | Take / 版本: 1	npc/clips/clip-b0	npc_audio_628884000_0e26d821_c000001	1

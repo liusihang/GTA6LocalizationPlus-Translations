@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh shit, really.	我操，真的？	오 씨발, 진짜?	translate	R00244	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3d8c60000_0cca598a	00:00:00,160 --> 00:00:01,310	00:00:00,160 --> 00:00:01,310	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 1e877a2d | Take / 版本: 1	npc/clips/clip-a7	npc_audio_3d8c60000_0cca598a_c000001	1

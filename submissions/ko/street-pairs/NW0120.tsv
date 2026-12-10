@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+The water is so clear, I wanna drink it.	这水清得我都想喝一口。	물이 너무 맑아서 마시고 싶어.	translate	NW0120	NPC · 街头成对步行 · beach_listening_setup_fun_swim_02	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_fun_swim_02	audio_345678000_11dc05ac	00:00:00,080 --> 00:00:02,250	00:00:00,080 --> 00:00:02,250	独立录音，保留各段的声线和录音版本 | Voice / 声线: 71cc8765 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-f2	npc_audio_345678000_11dc05ac_c000001	1

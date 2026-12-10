@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh.	啊——	아아아아아아아아아아아아아아아아!	translate	R01692	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_32dedb000_1c5af547	00:00:00,240 --> 00:00:02,330	00:00:00,240 --> 00:00:02,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c1f76f22 | Take / 版本: 1	npc/clips/clip-62	npc_audio_32dedb000_1c5af547_c000001	1
+Wait, what?	等等，什么？	잠깐, 뭐라고?	translate	R01692	listening_impressed	2	A	NPC闲聊 · listening_impressed_02	audio_32dedb000_1741ab15	00:00:00,160 --> 00:00:01,510	00:00:02,794 --> 00:00:04,144	Voice / 声线: c1f76f22 | Take / 版本: 2	npc/clips/clip-19	npc_audio_32dedb000_1741ab15_c000001	1

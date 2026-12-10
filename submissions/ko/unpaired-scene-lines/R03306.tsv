@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+いや。	不。	아니.	translate	R03306	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_5eef2b000_1e0b39c6	00:00:00,080 --> 00:00:00,630	00:00:00,080 --> 00:00:00,630	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: cd8ce749 | Take / 版本: 1	npc/clips/clip-17	npc_audio_5eef2b000_1e0b39c6_c000001	1
+			context-only	R03306	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_5eef2b000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: cd8ce749 | Take / 版本: 2			
+Do I need to put it in?	我需要把它放进去吗？	나 이거 넣어야 해?	translate	R03306	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_5eef2b000_0485c6bb	00:00:01,400 --> 00:00:02,590	00:00:06,087 --> 00:00:07,277	Voice / 声线: cd8ce749 | Take / 版本: 3	npc/clips/clip-66	npc_audio_5eef2b000_0485c6bb_c000001	1

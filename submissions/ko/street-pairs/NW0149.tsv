@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I'm sweating out here. Let's get in the water.	我在这儿汗都冒出来了。咱们下水吧。	여기서 땀이 줄줄 나네. 물에 들어가자.	translate	NW0149	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_34d0d4000_1b994f60	00:00:00,080 --> 00:00:02,470	00:00:00,080 --> 00:00:02,470	独立录音，保留各段的声线和录音版本 | Voice / 声线: 03bff612 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-45	npc_audio_34d0d4000_1b994f60_c000001	1

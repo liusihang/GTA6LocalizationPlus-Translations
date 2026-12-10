@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, come down to the water with me.	嘿，跟我去水边吧。	야, 나랑 물가에 내려가자.	translate	NW0414	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_4c681a000_1b994f60	00:00:00,080 --> 00:00:01,390	00:00:00,080 --> 00:00:01,390	独立录音，保留各段的声线和录音版本 | Voice / 声线: 554ba63f | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-f7	npc_audio_4c681a000_1b994f60_c000001	1

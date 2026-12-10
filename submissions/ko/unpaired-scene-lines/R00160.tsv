@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Fuck yeah, dude!	我操，太他妈棒了，哥们！	씨발 좋지, 야!	translate	R00160	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_5a9349000_1c5af547	00:00:00,320 --> 00:00:01,430	00:00:00,320 --> 00:00:01,430	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 11fa35fa | Take / 版本: 1	npc/clips/clip-7a	npc_audio_5a9349000_1c5af547_c000001	1

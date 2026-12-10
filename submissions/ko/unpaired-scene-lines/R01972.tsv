@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up before all the good electronics get thrown out.	快点，不然好点的电子设备就全被扔了。	쓸 만한 전자제품 다 버려지기 전에 빨리 가자.	translate	R01972	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_416640000_0e5cb095	00:00:00,080 --> 00:00:02,810	00:00:00,080 --> 00:00:02,810	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: e2cbc4a4 | Take / 版本: 1	npc/clips/clip-03	npc_audio_416640000_0e5cb095_c000001	1

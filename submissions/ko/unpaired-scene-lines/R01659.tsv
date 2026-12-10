@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yes, of course.	对，当然。	응, 당연하지.	translate	R01659	listening_dancer_yes	1	A	NPC闲聊 · listening_dancer_yes_01	audio_609ae7000_0e1a6f02	00:00:00,320 --> 00:00:02,770	00:00:00,320 --> 00:00:02,770	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: bde43144 | Take / 版本: 1	npc/clips/clip-3f	npc_audio_609ae7000_0e1a6f02_c000001	1

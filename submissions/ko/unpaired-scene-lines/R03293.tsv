@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R03293	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_4dd438000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: cbc88ff3 | Take / 版本: 1			
+いやー。	哎呀。	이야.	translate	R03293	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_4dd438000_0f915cd3	00:00:03,710 --> 00:00:04,790	00:00:07,424 --> 00:00:08,503	Voice / 声线: cbc88ff3 | Take / 版本: 2	npc/clips/clip-eb	npc_audio_4dd438000_0f915cd3_c000001	1
+Appreciate it.	谢了。	고마워.	translate	R03293	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_4dd438000_0485c6bb	00:00:02,180 --> 00:00:03,270	00:00:11,767 --> 00:00:12,857	Voice / 声线: cbc88ff3 | Take / 版本: 3	npc/clips/clip-ff	npc_audio_4dd438000_0485c6bb_c000001	1

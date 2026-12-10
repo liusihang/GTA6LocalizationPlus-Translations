@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Steady pace. Don't overdo it.	匀速跑。别太拼。	일정한 속도로 가. 무리하지 말고.	translate	NW0117	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	audio_345678000_0974245c	00:00:00,200 --> 00:00:02,270	00:00:00,200 --> 00:00:02,270	独立录音，保留各段的声线和录音版本 | Voice / 声线: 71cc8765 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-fe	npc_audio_345678000_0974245c_c000001	1

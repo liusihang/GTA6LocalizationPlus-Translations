@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, ain't that something?	哟，这可真了不起啊！	야, 대단하지 않냐?	translate	R00243	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3d8c60000_1c5af547	00:00:00,120 --> 00:00:01,990	00:00:00,120 --> 00:00:01,990	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 1e877a2d | Take / 版本: 1	npc/clips/clip-54	npc_audio_3d8c60000_1c5af547_c000001	1

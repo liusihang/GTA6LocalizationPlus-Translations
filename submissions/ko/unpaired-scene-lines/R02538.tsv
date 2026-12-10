@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, that scratches an itch.	哦，这下可挠到痒处了。	아, 가려운 데를 긁어 주는 느낌이네.	translate	R02538	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_5f3b6c000_1e0b39c6	00:00:01,360 --> 00:00:03,920	00:00:01,360 --> 00:00:03,920	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2c8b9518 | Take / 版本: 1	npc/clips/clip-54	npc_audio_5f3b6c000_1e0b39c6_c000001	1
+God damn!	他妈的！	제기랄!	translate	R02538	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_5f3b6c000_0f915cd3	00:00:01,680 --> 00:00:03,840	00:00:05,994 --> 00:00:08,154	Voice / 声线: 2c8b9518 | Take / 版本: 2	npc/clips/clip-7f	npc_audio_5f3b6c000_0f915cd3_c000001	1
+			context-only	R02538	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_5f3b6c000_0485c6bb			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 2c8b9518 | Take / 版本: 3			

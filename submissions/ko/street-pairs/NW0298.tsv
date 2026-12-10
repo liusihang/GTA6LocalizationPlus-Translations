@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, wanna swim?	嘿，想游泳吗？	야, 수영할래?	translate	NW0298	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_43c464000_1b994f60	00:00:00,120 --> 00:00:01,570	00:00:00,120 --> 00:00:01,570	独立录音，保留各段的声线和录音版本 | Voice / 声线: a8854641 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-a3	npc_audio_43c464000_1b994f60_c000001	1

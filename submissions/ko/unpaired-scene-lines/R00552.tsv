@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"Hurry your ass up!"""	你他妈快点！	빨리 좀 움직여!	translate	R00552	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_36f5ce000_0e5cb095	00:00:00,160 --> 00:00:01,470	00:00:00,160 --> 00:00:01,470	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 42f06e98 | Take / 版本: 1	npc/clips/clip-83	npc_audio_36f5ce000_0e5cb095_c000001	1

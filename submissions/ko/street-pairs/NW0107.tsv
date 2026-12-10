@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I'm gonna take a dip. Wanna come with.	我去泡一下。要一起吗？	나 물에 좀 들어갔다 올게. 같이 갈래?	translate	NW0107	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_34040f000_1b994f60	00:00:00,320 --> 00:00:02,390	00:00:00,320 --> 00:00:02,390	独立录音，保留各段的声线和录音版本 | Voice / 声线: 854a2aa3 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-18	npc_audio_34040f000_1b994f60_c000001	1

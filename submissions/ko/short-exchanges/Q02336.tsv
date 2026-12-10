@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I needed this break from my cats.	我真需要暂时离开我家那几只猫，喘口气。	우리 집 고양이들한테서 벗어나 쉴 시간이 필요했어.	translate	Q02336	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_3e2e31000_10326bf0	00:00:02,320 --> 00:00:04,790	00:00:02,320 --> 00:00:04,790	按应答语境归组，优先搭配不同声线 | Voice / 声线: c258be79 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-0c	npc_audio_3e2e31000_10326bf0_c000001	1
+			context-only	Q02336	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_4afc1a000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: b2dd4521 | Part / 原片段: 1 | Take / 版本: 1			

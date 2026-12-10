@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"You don't say!"""	真的假的！	어련하시겠어!	translate	R01405	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_61c62f000_0cca598a	00:00:00,080 --> 00:00:00,870	00:00:00,080 --> 00:00:00,870	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a166d867 | Take / 版本: 1	npc/clips/clip-6a	npc_audio_61c62f000_0cca598a_c000001	1

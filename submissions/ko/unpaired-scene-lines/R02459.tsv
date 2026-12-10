@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02459	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_64c4e8000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 2280f077 | Take / 版本: 1			
+			context-only	R02459	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_64c4e8000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 2280f077 | Take / 版本: 2			
+The sweet smell bad.	这甜味闻着真难闻。	달콤한 냄새가 역하네.	translate	R02459	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_64c4e8000_0485c6bb	00:00:01,600 --> 00:00:03,550	00:00:12,167 --> 00:00:14,117	Voice / 声线: 2280f077 | Take / 版本: 3 | 原文语法不完整，sweet 的具体所指不明。	npc/clips/clip-43	npc_audio_64c4e8000_0485c6bb_c000001	1

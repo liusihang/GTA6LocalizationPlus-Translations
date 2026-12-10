@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Where are we running? I'm following you, girl.	咱们往哪儿跑？我跟着你，姑娘。	우리 어디로 뛰어가는 거야? 난 너 따라가는 중이야.	translate	NW0419	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	audio_4c7f67000_0974245c	00:00:00,120 --> 00:00:02,850	00:00:00,120 --> 00:00:02,850	独立录音，保留各段的声线和录音版本 | Voice / 声线: 15b8ce03 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-fd	npc_audio_4c7f67000_0974245c_c000001	1

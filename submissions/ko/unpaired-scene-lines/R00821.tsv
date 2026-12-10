@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+And we can stay at your beach house, right?	那我们可以住你那栋海滨别墅吧？	그리고 당신 해변 별장에서 지내도 되는 거죠?	translate	R00821	listening_setup_sugar_baby_followup	1	A	NPC闲聊 · listening_setup_sugar_baby_followup_01	audio_5490f0000_17ced9a6	00:00:00,160 --> 00:00:02,250	00:00:00,160 --> 00:00:02,250	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5d27498e | Take / 版本: 1	npc/clips/clip-c4	npc_audio_5490f0000_17ced9a6_c000001	1

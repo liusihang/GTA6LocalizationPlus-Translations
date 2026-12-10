@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"Are you for real?"""	真的假的？	진심이야?	translate	R00027	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_34d0d4000_1c5af547	00:00:00,080 --> 00:00:01,050	00:00:00,080 --> 00:00:01,050	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 03bff612 | Take / 版本: 1	npc/clips/clip-50	npc_audio_34d0d4000_1c5af547_c000001	1
+Oh shit.	我操。	아, 씨발.	translate	R00027	listening_impressed	2	A	NPC闲聊 · listening_impressed_02	audio_34d0d4000_1741ab15	00:00:00,080 --> 00:00:00,790	00:00:01,434 --> 00:00:02,144	Voice / 声线: 03bff612 | Take / 版本: 2	npc/clips/clip-9f	npc_audio_34d0d4000_1741ab15_c000001	1

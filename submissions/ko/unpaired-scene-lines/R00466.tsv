@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Iya.	是啊。	그래.	translate	R00466	listening_bouncer_yes	1	A	NPC闲聊 · listening_bouncer_yes_01	audio_46b1fb000_0e3940c0	00:00:00,080 --> 00:00:00,410	00:00:00,080 --> 00:00:00,410	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 362392b2 | Take / 版本: 1 | “Iya”结合话题按肯定应答理解。	npc/clips/clip-5c	npc_audio_46b1fb000_0e3940c0_c000001	1

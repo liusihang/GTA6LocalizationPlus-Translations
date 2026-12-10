@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, keep talking.	哦，接着说。	아, 계속 말해.	translate	R01204	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_55d53f000_0cca598a	00:00:00,160 --> 00:00:01,670	00:00:00,160 --> 00:00:01,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 88eb224c | Take / 版本: 1	npc/clips/clip-53	npc_audio_55d53f000_0cca598a_c000001	1

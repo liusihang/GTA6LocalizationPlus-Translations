@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+¡No, qué locura!	不是吧，太疯狂了！	아니, 진짜 미쳤네!	translate	R01489	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_356d10000_1c5af547	00:00:00,160 --> 00:00:01,650	00:00:00,160 --> 00:00:01,650	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ab4ea6b7 | Take / 版本: 1	npc/clips/clip-cc	npc_audio_356d10000_1c5af547_c000001	1
+No way, awesome!	不会吧，太牛了！	말도 안 돼, 끝내준다!	translate	R01489	listening_impressed	2	A	NPC闲聊 · listening_impressed_02	audio_356d10000_1741ab15	00:00:00,240 --> 00:00:01,730	00:00:02,194 --> 00:00:03,684	Voice / 声线: ab4ea6b7 | Take / 版本: 2	npc/clips/clip-ec	npc_audio_356d10000_1741ab15_c000001	1

@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, this is good.	哦，这玩意儿不错。	오, 이거 좋네.	translate	R02797	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_646ef2000_1e0b39c6	00:00:02,570 --> 00:00:04,910	00:00:02,570 --> 00:00:04,910	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 615cbe28 | Take / 版本: 1	npc/clips/clip-40	npc_audio_646ef2000_1e0b39c6_c000001	1
+			context-only	R02797	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_646ef2000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 615cbe28 | Take / 版本: 2			
+Needed that. Thanks.	正需要这个。谢了。	딱 필요했는데. 고마워.	translate	R02797	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_646ef2000_0485c6bb	00:00:02,100 --> 00:00:05,330	00:00:11,107 --> 00:00:14,337	Voice / 声线: 615cbe28 | Take / 版本: 3	npc/clips/clip-9b	npc_audio_646ef2000_0485c6bb_c000001	1

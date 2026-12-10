@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Whoa, fuck.	哇，我操。	와, 씨발.	translate	R00240	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_54123b000_1c5af547	00:00:00,200 --> 00:00:01,950	00:00:00,200 --> 00:00:01,950	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 1de78500 | Take / 版本: 1	npc/clips/clip-58	npc_audio_54123b000_1c5af547_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, Wizzy word.	哦，Wizzy，原来如此。	오, 위지. 그렇구나.	translate	R01313	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4b6b99000_0cca598a	00:00:00,160 --> 00:00:01,370	00:00:00,160 --> 00:00:01,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 96d7892f | Take / 版本: 1 | Wizzy 可能是名字，也可能是 ASR 断词，缺少上下文无法确认；word 暂按口语回应理解。	npc/clips/clip-a5	npc_audio_4b6b99000_0cca598a_c000001	1

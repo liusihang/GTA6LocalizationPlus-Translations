@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Girl, who is your trainer?	姑娘，你的教练是谁啊？	얘, 너 트레이너가 누구야?	translate	NW0053	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_jog_chat_to_dog_02	audio_3303c4000_0974245c	00:00:00,200 --> 00:00:01,830	00:00:00,200 --> 00:00:01,830	独立录音，保留各段的声线和录音版本 | Voice / 声线: e02de568 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-f3	npc_audio_3303c4000_0974245c_c000001	1

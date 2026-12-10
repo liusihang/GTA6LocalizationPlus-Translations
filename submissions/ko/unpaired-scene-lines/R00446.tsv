@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Iya.	嗯。	응.	translate	R00446	listening_waitstaff_yes	1	A	NPC闲聊 · listening_waitstaff_yes_01	audio_56f570000_0baafbdd	00:00:00,080 --> 00:00:00,330	00:00:00,080 --> 00:00:00,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 330f1a38 | Take / 版本: 1 | “Iya”含义不明，结合素材主题暂按肯定应答理解。	npc/clips/clip-94	npc_audio_56f570000_0baafbdd_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wow, that is profound.	哇，这话真深刻。	와, 정말 심오하다.	translate	R00268	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_4adb38000_1c5af547	00:00:00,240 --> 00:00:02,850	00:00:00,240 --> 00:00:02,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2106784a | Take / 版本: 1	npc/clips/clip-16	npc_audio_4adb38000_1c5af547_c000001	1

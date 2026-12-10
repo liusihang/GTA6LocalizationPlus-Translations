@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+에?	诶？	에?	translate	R00938	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3288d2000_0cca598a	00:00:00,120 --> 00:00:00,450	00:00:00,120 --> 00:00:00,450	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6b77678e | Take / 版本: 1	npc/clips/clip-06	npc_audio_3288d2000_0cca598a_c000001	1
+Say more!	多说点！	더 얘기해 봐!	translate	R00938	listening_intrigued	2	A	NPC闲聊 · listening_intrigued_02	audio_3288d2000_1a0c340e	00:00:00,160 --> 00:00:00,850	00:00:00,914 --> 00:00:01,604	Voice / 声线: 6b77678e | Take / 版本: 2	npc/clips/clip-78	npc_audio_3288d2000_1a0c340e_c000001	1

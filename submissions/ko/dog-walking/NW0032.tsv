@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+¡Ay, ya, deja de tirarte, peo! ¡Perro apestoso!	哎呀，你别再放屁了！臭狗！	아, 이제 방귀 좀 그만 뀌어! 냄새나는 개 같으니!	translate	NW0032	NPC · 遛狗 · dogwalker_walk_yell_at_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_yell_at_dog_02	audio_32a7a0000_1d29e655	00:00:00,040 --> 00:00:04,290	00:00:00,040 --> 00:00:04,290	独立录音，保留各段的声线和录音版本 | Voice / 声线: b24a8ab3 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-07	npc_audio_32a7a0000_1d29e655_c000001	1

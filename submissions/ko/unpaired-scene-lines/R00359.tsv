@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I got you.	我懂你的意思。	알겠습니다.	translate	R00359	listening_bartender_yes	1	A	NPC闲聊 · listening_bartender_yes_01	audio_627501000_0cd766b9	00:00:00,080 --> 00:00:00,710	00:00:00,080 --> 00:00:00,710	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2abfa335 | Take / 版本: 1	npc/clips/clip-bd	npc_audio_627501000_0cd766b9_c000001	1

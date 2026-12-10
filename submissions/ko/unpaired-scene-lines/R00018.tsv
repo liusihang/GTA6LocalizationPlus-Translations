@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Okay, okay, I'm sniffing what you're laying.	好好好，你这意思，我闻出味儿来了。	알았어, 알았어. 네 말이 무슨 뜻인지 알겠어.	translate	R00018	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_38f33e000_0cca598a	00:00:00,240 --> 00:00:02,890	00:00:00,240 --> 00:00:02,890	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 01c121f7 | Take / 版本: 1	npc/clips/clip-b4	npc_audio_38f33e000_0cca598a_c000001	1

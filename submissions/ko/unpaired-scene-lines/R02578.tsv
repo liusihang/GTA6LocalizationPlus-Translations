@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02578	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_6418b1000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 39a5bed6 | Take / 版本: 1			
+I need a break, man.	我得歇会儿，老兄。	좀 쉬어야겠어, 친구.	translate	R02578	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_6418b1000_0f915cd3	00:00:02,960 --> 00:00:04,250	00:00:10,914 --> 00:00:12,204	Voice / 声线: 39a5bed6 | Take / 版本: 2	npc/clips/clip-cc	npc_audio_6418b1000_0f915cd3_c000001	1
+Man.	唉。	아, 진짜.	translate	R02578	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_6418b1000_0485c6bb	00:00:00,400 --> 00:00:02,200	00:00:12,907 --> 00:00:14,707	Voice / 声线: 39a5bed6 | Take / 版本: 3	npc/clips/clip-65	npc_audio_6418b1000_0485c6bb_c000001	1

@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02949	elderly_riff_weed_puff	1	A	NPC闲聊 · elderly_riff_weed_puff_01	audio_377b78000_15ee7ece			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 826638ec | Take / 版本: 1			
+Oh, I like this.	哦，我喜欢这个。	오, 이거 마음에 들어.	translate	R02949	elderly_riff_weed_puff	2	A	NPC闲聊 · elderly_riff_weed_puff_02	audio_377b78000_176301b8	00:00:02,800 --> 00:00:05,120	00:00:06,754 --> 00:00:09,074	Voice / 声线: 826638ec | Take / 版本: 2	npc/clips/clip-bd	npc_audio_377b78000_176301b8_c000001	1

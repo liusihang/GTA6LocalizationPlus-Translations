@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+A for real on God.	哎，真的，我对天发誓。	야, 진짜야. 신께 맹세해.	translate	R00491	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4091af000_0cca598a	00:00:00,160 --> 00:00:02,450	00:00:00,160 --> 00:00:02,450	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3af1a428 | Take / 版本: 1 | 开头的“A”按语气词“Ay”理解。	npc/clips/clip-f1	npc_audio_4091af000_0cca598a_c000001	1

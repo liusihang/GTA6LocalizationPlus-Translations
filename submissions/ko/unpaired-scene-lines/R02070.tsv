@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Takes more than that to impress me.	就这点本事，还打动不了我。	그 정도로 내가 감탄할 줄 알아?	translate	R02070	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_524c54000_0e26d821	00:00:00,080 --> 00:00:01,850	00:00:00,080 --> 00:00:01,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ee1ee62d | Take / 版本: 1	npc/clips/clip-16	npc_audio_524c54000_0e26d821_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You are out of control and I love it.	你真是疯得没边了，我太喜欢了！	너 완전 막 나가네. 너무 좋아.	translate	R01124	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_479158000_1c5af547	00:00:00,160 --> 00:00:03,070	00:00:00,160 --> 00:00:03,070	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7e1ebff6 | Take / 版本: 1	npc/clips/clip-cf	npc_audio_479158000_1c5af547_c000001	1

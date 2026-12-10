@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Um, yeah, no.	呃，嗯，不。	어, 그래, 아니.	translate	R01941	listening_no	1	A	NPC闲聊 · listening_no_01	audio_3a9a84000_100c963d	00:00:00,160 --> 00:00:01,330	00:00:00,160 --> 00:00:01,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: dd9906d8 | Take / 版本: 1	npc/clips/clip-e4	npc_audio_3a9a84000_100c963d_c000001	1

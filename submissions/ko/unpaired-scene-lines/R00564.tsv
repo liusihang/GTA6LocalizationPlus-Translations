@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"On that's the ticket!"""	哦，这才对嘛！	오, 바로 그거야!	translate	R00564	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3613d1000_1c5af547	00:00:00,120 --> 00:00:01,370	00:00:00,120 --> 00:00:01,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 442008d8 | Take / 版本: 1 | 开头的“On”疑为“Oh”的识别错误；“that's the ticket”意为“这就对了”。	npc/clips/clip-f3	npc_audio_3613d1000_1c5af547_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Andale, kid, time is money.	快点，小子，时间就是金钱。	어서 가, 꼬마야. 시간이 돈이야.	translate	R00746	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_545d5c000_0e5cb095	00:00:00,120 --> 00:00:01,610	00:00:00,120 --> 00:00:01,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5528f523 | Take / 版本: 1	npc/clips/clip-b9	npc_audio_545d5c000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"Hurry up! We ain't that old yet."""	快点！咱们还没那么老呢！	빨리 좀 가! 우리 아직 그렇게 늙지 않았잖아.	translate	R00955	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3b1786000_0e5cb095	00:00:00,120 --> 00:00:02,130	00:00:00,120 --> 00:00:02,130	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6c8763bb | Take / 版本: 1	npc/clips/clip-57	npc_audio_3b1786000_0e5cb095_c000001	1

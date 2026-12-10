@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wow, that is like really impressive, don't you think?	哇，这真的很厉害，你不觉得吗？	와, 진짜 대단한 것 같은데, 안 그래?	translate	R00022	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_498cb0000_1c5af547	00:00:00,200 --> 00:00:03,990	00:00:00,200 --> 00:00:03,990	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 03740f3e | Take / 版本: 1	npc/clips/clip-f7	npc_audio_498cb0000_1c5af547_c000001	1

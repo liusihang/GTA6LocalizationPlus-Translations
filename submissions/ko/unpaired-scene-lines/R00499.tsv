@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry your ass up. You cutting into the paper chase.	你他妈快点，耽误我挣钱了。	빨리 좀 가. 돈 벌 시간 다 잡아먹잖아.	translate	R00499	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_5361b4000_0e5cb095	00:00:00,120 --> 00:00:03,510	00:00:00,120 --> 00:00:03,510	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3bfe7a64 | Take / 版本: 1	npc/clips/clip-c7	npc_audio_5361b4000_0e5cb095_c000001	1

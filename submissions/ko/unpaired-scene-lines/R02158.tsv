@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up, bro. I ain't trying to be late to this shit.	快点儿，哥们儿，我可不想这破事儿还迟到。	빨리 가자, 야. 이딴 일에 늦고 싶지 않다고.	translate	R02158	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3eff8e000_0e5cb095	00:00:00,080 --> 00:00:02,230	00:00:00,080 --> 00:00:02,230	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: f5fe17e2 | Take / 版本: 1	npc/clips/clip-20	npc_audio_3eff8e000_0e5cb095_c000001	1

@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh yeah?	哦，是吗？	아, 그래?	translate	R00604	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3116ed000_0cca598a	00:00:00,080 --> 00:00:00,530	00:00:00,080 --> 00:00:00,530	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47f6675e | Take / 版本: 1	npc/clips/clip-21	npc_audio_3116ed000_0cca598a_c000001	1
+아하.	啊哈。	아하.	translate	R00604	listening_intrigued	2	A	NPC闲聊 · listening_intrigued_02	audio_3116ed000_1a0c340e	00:00:00,080 --> 00:00:00,450	00:00:00,914 --> 00:00:01,284	Voice / 声线: 47f6675e | Take / 版本: 2	npc/clips/clip-5d	npc_audio_3116ed000_1a0c340e_c000001	1

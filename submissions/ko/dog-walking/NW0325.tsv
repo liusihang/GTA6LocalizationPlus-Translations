@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Let's get a treat from the coffee shop. Vamos.	咱们去咖啡店买点好吃的吧。走！	커피숍 가서 간식 먹자. 가자.	translate	NW0325	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	audio_4669f0000_00a1d141	00:00:00,080 --> 00:00:01,970	00:00:00,080 --> 00:00:01,970	独立录音，保留各段的声线和录音版本 | Voice / 声线: afd93bb7 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-af	npc_audio_4669f0000_00a1d141_c000001	1

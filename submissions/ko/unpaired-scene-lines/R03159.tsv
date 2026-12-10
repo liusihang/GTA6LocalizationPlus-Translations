@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R03159	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_4d9776000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: b50ff2c3 | Take / 版本: 1			
+Yeah, that'll get you right.	对，那玩意儿能让你舒坦起来。	그래, 그거 하면 괜찮아질 거야.	translate	R03159	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_4d9776000_0f915cd3	00:00:01,200 --> 00:00:02,750	00:00:04,234 --> 00:00:05,784	Voice / 声线: b50ff2c3 | Take / 版本: 2	npc/clips/clip-6a	npc_audio_4d9776000_0f915cd3_c000001	1
+Yes, indeed.	没错，就是这样。	그래, 그렇고말고.	translate	R03159	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_4d9776000_0485c6bb	00:00:01,480 --> 00:00:02,870	00:00:07,567 --> 00:00:08,957	Voice / 声线: b50ff2c3 | Take / 版本: 3	npc/clips/clip-12	npc_audio_4d9776000_0485c6bb_c000001	1

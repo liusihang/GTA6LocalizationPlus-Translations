@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+That's the stupidest shit I ever heard.	这他妈是我听过最蠢的话。	살면서 들어 본 가장 멍청한 개소리야.	translate	R01200	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_35eaca000_0e26d821	00:00:00,120 --> 00:00:01,790	00:00:00,120 --> 00:00:01,790	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 88c31bc8 | Take / 版本: 1	npc/clips/clip-0a	npc_audio_35eaca000_0e26d821_c000001	1

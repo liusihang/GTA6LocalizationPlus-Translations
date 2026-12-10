@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Not sorry bro.	哥们，我可不觉得抱歉。	미안하진 않은데, 형씨.	translate	R01810	listening_waitstaff_no	1	A	NPC闲聊 · listening_waitstaff_no_01	audio_4e56a5000_02ee633b	00:00:00,120 --> 00:00:01,010	00:00:00,120 --> 00:00:01,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ce5e9b0e | Take / 版本: 1	npc/clips/clip-3f	npc_audio_4e56a5000_02ee633b_c000001	1

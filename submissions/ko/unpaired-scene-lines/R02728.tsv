@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+This some San Andreas shit.	这玩意儿是圣安地列斯来的。	이건 산 안드레아스 물건이네.	translate	R02728	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_503240000_1e0b39c6	00:00:03,760 --> 00:00:05,870	00:00:03,760 --> 00:00:05,870	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 53de6061 | Take / 版本: 1	npc/clips/clip-dd	npc_audio_503240000_1e0b39c6_c000001	1
+			context-only	R02728	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_503240000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 53de6061 | Take / 版本: 2			
+Shit smell like a skunk.	这玩意儿闻着跟臭鼬似的。	스컹크 냄새가 나네.	translate	R02728	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_503240000_0485c6bb	00:00:01,280 --> 00:00:03,590	00:00:11,367 --> 00:00:13,677	Voice / 声线: 53de6061 | Take / 版本: 3	npc/clips/clip-ed	npc_audio_503240000_0485c6bb_c000001	1

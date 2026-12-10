@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hei.	嘿。	안녕.	translate	R02263	gang_chat_going_no_info_response	1	A	NPC闲聊 · gang_chat_going_no_info_response_01	audio_30ed72000_0e109abd	00:00:00,200 --> 00:00:01,320	00:00:00,200 --> 00:00:01,320	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7e1af50d | Take / 版本: 1	npc/clips/clip-4c	npc_audio_30ed72000_0e109abd_c000001	1
+			context-only	R02263	gang_chat_going_no_info_response	2	A	NPC闲聊 · gang_chat_going_no_info_response_02	audio_30ed72000_00f80089			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 7e1af50d | Take / 版本: 2			

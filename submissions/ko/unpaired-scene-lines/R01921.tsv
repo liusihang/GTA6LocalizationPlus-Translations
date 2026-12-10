@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"Hurry up, it's the only bank that'll give me a loan."""	快点，这可是唯一一家肯贷款给我的银行。	빨리 가자. 나한테 대출해 줄 은행은 거기밖에 없어.	translate	R01921	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3923f4000_0e5cb095	00:00:00,080 --> 00:00:02,550	00:00:00,080 --> 00:00:02,550	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: db5608db | Take / 版本: 1	npc/clips/clip-26	npc_audio_3923f4000_0e5cb095_c000001	1

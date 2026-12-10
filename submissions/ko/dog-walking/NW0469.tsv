@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up, Edith, I don't have all day.	快点，伊迪丝，我没空陪你耗一天。	서둘러, 이디스. 나 시간 많지 않아.	translate	NW0469	NPC · 遛狗 · dogwalker_walk_yell_at_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_yell_at_dog_01	audio_4faec8000_13d1d3aa	00:00:00,080 --> 00:00:01,570	00:00:00,080 --> 00:00:01,570	独立录音，保留各段的声线和录音版本 | Voice / 声线: 2b6e48f9 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-f6	npc_audio_4faec8000_13d1d3aa_c000001	1

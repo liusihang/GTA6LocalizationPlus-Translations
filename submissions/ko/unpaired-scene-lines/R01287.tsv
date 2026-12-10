@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+The spirits can sense when you lie, you know.	灵体能感应到你在撒谎，知道吧。	영혼들은 네가 거짓말하는 걸 알아차린다고.	translate	R01287	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_5264ce000_0e26d821	00:00:00,120 --> 00:00:03,030	00:00:00,120 --> 00:00:03,030	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 952729a0 | Take / 版本: 1	npc/clips/clip-fd	npc_audio_5264ce000_0e26d821_c000001	1

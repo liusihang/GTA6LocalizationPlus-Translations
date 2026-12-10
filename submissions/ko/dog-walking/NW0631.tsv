@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Stop tugging on that leash.	别扯牵引绳。	목줄 좀 그만 당겨.	translate	NW0631	NPC · 遛狗 · dogwalker_walk_yell_at_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_yell_at_dog_01	audio_5610f2000_13d1d3aa	00:00:00,160 --> 00:00:01,410	00:00:00,160 --> 00:00:01,410	独立录音，保留各段的声线和录音版本 | Voice / 声线: d9690f18 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-84	npc_audio_5610f2000_13d1d3aa_c000001	1

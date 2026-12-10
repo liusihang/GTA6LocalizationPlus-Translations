@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Can't lie. This is pretty sweet.	说真的，这感觉还挺爽。	거짓말 안 하고, 꽤 좋네.	translate	Q02318	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_56eb0e000_10326bf0	00:00:00,120 --> 00:00:02,490	00:00:00,120 --> 00:00:02,490	按应答语境归组，优先搭配不同声线 | Voice / 声线: b71c8278 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-3e	npc_audio_56eb0e000_10326bf0_c000001	1
+			context-only	Q02318	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_43c464000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: a8854641 | Part / 原片段: 1 | Take / 版本: 1			

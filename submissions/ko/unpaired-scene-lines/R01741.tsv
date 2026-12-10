@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Keep moving, damn snapper faster. Come on!	别停下，操，snapper，快点！快啊！	계속 움직여, 빌어먹을 스내퍼. 더 빨리, 어서!	translate	R01741	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_4a711e000_0e5cb095	00:00:00,080 --> 00:00:02,070	00:00:00,080 --> 00:00:02,070	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c8a6b606 | Take / 版本: 1 | “snapper”的含义及断句不明，可能是称呼或ASR误识，暂保留原文。	npc/clips/clip-e4	npc_audio_4a711e000_0e5cb095_c000001	1

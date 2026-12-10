@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ah, interesting.	啊，有意思。	아, 흥미롭네.	translate	R02006	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_44d4ed000_0cca598a	00:00:00,120 --> 00:00:01,570	00:00:00,120 --> 00:00:01,570	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: e8ed5971 | Take / 版本: 1	npc/clips/clip-3d	npc_audio_44d4ed000_0cca598a_c000001	1

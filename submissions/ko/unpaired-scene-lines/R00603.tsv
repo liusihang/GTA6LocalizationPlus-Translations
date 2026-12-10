@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ah, you're fucking with me.	啊，你他妈逗我呢吧。	아, 나 놀리는 거지, 씨발.	translate	R00603	listening_disbelief	1	A	NPC闲聊 · listening_disbelief_01	audio_3116ed000_131c8508	00:00:00,160 --> 00:00:01,550	00:00:00,160 --> 00:00:01,550	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47f6675e | Take / 版本: 1	npc/clips/clip-4a	npc_audio_3116ed000_131c8508_c000001	1
+Oh, come on.	哦，得了吧。	아, 좀.	translate	R00603	listening_disbelief	2	A	NPC闲聊 · listening_disbelief_02	audio_3116ed000_098431d1	00:00:00,080 --> 00:00:00,750	00:00:01,934 --> 00:00:02,604	Voice / 声线: 47f6675e | Take / 版本: 2	npc/clips/clip-61	npc_audio_3116ed000_098431d1_c000001	1

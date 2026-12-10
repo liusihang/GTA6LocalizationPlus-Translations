@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Um, Stop.	呃，别说了。	음, 그만해.	translate	R02055	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_470988000_0e26d821	00:00:00,240 --> 00:00:01,410	00:00:00,240 --> 00:00:01,410	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ed538178 | Take / 版本: 1	npc/clips/clip-e6	npc_audio_470988000_0e26d821_c000001	1

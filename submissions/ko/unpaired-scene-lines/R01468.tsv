@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No, no, I don't like it.	不，不，我不喜欢。	아니, 아니, 맘에 안 들어.	translate	R01468	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_43c464000_0e26d821	00:00:00,440 --> 00:00:01,830	00:00:00,440 --> 00:00:01,830	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a8854641 | Take / 版本: 1	npc/clips/clip-d9	npc_audio_43c464000_0e26d821_c000001	1

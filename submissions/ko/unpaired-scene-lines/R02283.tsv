@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Nothing.	什么都没有。	아무것도 없어.	translate	R02283	gang_chat_going_no_info	1	A	NPC闲聊 · gang_chat_going_no_info_01	audio_315340000_03cdcbb7	00:00:00,720 --> 00:00:01,050	00:00:00,720 --> 00:00:01,050	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c1248d89 | Take / 版本: 1	npc/clips/clip-bd	npc_audio_315340000_03cdcbb7_c000001	1
+Not a man.	不是男人。	남자가 아니야.	translate	R02283	gang_chat_going_no_info	2	A	NPC闲聊 · gang_chat_going_no_info_02	audio_315340000_10f42605	00:00:00,120 --> 00:00:00,650	00:00:01,474 --> 00:00:02,003	Voice / 声线: c1248d89 | Take / 版本: 2 | 原文缺少上下文，也可能意为“一个男人都没有”。	npc/clips/clip-e8	npc_audio_315340000_10f42605_c000001	1

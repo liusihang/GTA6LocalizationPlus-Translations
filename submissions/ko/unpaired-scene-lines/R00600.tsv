@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry! I could die from FOMO!	快点！错失恐惧症都快把我逼死了！	빨리! 나만 놓칠까 봐 불안해서 죽겠어!	translate	R00600	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_4b4ca4000_0e5cb095	00:00:00,160 --> 00:00:03,330	00:00:00,160 --> 00:00:03,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47da012a | Take / 版本: 1	npc/clips/clip-ca	npc_audio_4b4ca4000_0e5cb095_c000001	1

@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02294	gang_chat_response_closer_info	1	A	NPC闲聊 · gang_chat_response_closer_info_01	audio_315340000_0966caa0			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: c1248d89 | Take / 版本: 1			
+في الشهر.	每个月。	한 달에.	translate	R02294	gang_chat_response_closer_info	2	A	NPC闲聊 · gang_chat_response_closer_info_02	audio_315340000_17eba7aa	00:00:00,080 --> 00:00:00,530	00:00:01,494 --> 00:00:01,944	Voice / 声线: c1248d89 | Take / 版本: 2 | 阿拉伯语片段，缺少上下文，也可能意为“在这个月里”。	npc/clips/clip-a2	npc_audio_315340000_17eba7aa_c000001	1

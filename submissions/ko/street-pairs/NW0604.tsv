@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You trying to get in that water?	你想下水不？	물에 들어가려고?	translate	NW0604	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_54bfba000_1b994f60	00:00:00,080 --> 00:00:01,650	00:00:00,080 --> 00:00:01,650	独立录音，保留各段的声线和录音版本 | Voice / 声线: 7d89f6fe | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-6e	npc_audio_54bfba000_1b994f60_c000001	1

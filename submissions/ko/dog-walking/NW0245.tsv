@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yo, can you hurry the fuck up, bro?	喂，哥们，你他妈能不能快点？	야, 씨발 좀 빨리 갈 수 없냐?	translate	NW0245	NPC · 遛狗 · dogwalker_walk_yell_at_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_yell_at_dog_01	audio_3eff8e000_13d1d3aa	00:00:00,120 --> 00:00:01,930	00:00:00,120 --> 00:00:01,930	独立录音，保留各段的声线和录音版本 | Voice / 声线: f5fe17e2 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-2c	npc_audio_3eff8e000_13d1d3aa_c000001	1

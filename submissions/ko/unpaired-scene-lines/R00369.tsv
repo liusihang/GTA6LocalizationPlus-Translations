@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I know your knee's bad, but come on, damn.	我知道你膝盖不好，可你倒是快点啊，妈的。	무릎 안 좋은 건 아는데, 아 씨, 빨리 좀 와.	translate	R00369	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_39ec23000_0e5cb095	00:00:00,160 --> 00:00:02,750	00:00:00,160 --> 00:00:02,750	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2b5eb823 | Take / 版本: 1	npc/clips/clip-e3	npc_audio_39ec23000_0e5cb095_c000001	1

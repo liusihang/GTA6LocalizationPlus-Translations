@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, what's good, man?	嘿，哥们儿，最近咋样？	야, 잘 지내냐?	translate	R02269	gang_chat_how_is_gang	1	A	NPC闲聊 · gang_chat_how_is_gang_01	audio_30ed72000_0efad050	00:00:00,120 --> 00:00:01,210	00:00:00,120 --> 00:00:01,210	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7e1af50d | Take / 版本: 1	npc/clips/clip-fd	npc_audio_30ed72000_0efad050_c000001	1
+We are good here.	我们这边挺好的。	여긴 이상 없어.	translate	R02269	gang_chat_how_is_gang	2	A	NPC闲聊 · gang_chat_how_is_gang_02	audio_30ed72000_05733d44	00:00:00,080 --> 00:00:01,030	00:00:01,594 --> 00:00:02,544	Voice / 声线: 7e1af50d | Take / 版本: 2	npc/clips/clip-32	npc_audio_30ed72000_05733d44_c000001	1

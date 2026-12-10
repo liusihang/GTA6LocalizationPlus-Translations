@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+En serio, really.	说真的，真的。	진심이야, 정말로.	translate	R00028	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_34d0d4000_0cca598a	00:00:00,160 --> 00:00:01,570	00:00:00,160 --> 00:00:01,570	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 03bff612 | Take / 版本: 1	npc/clips/clip-cf	npc_audio_34d0d4000_0cca598a_c000001	1
+Oe?	喂？	어?	translate	R00028	listening_intrigued	2	A	NPC闲聊 · listening_intrigued_02	audio_34d0d4000_1a0c340e	00:00:00,120 --> 00:00:00,650	00:00:01,994 --> 00:00:02,524	Voice / 声线: 03bff612 | Take / 版本: 2	npc/clips/clip-d0	npc_audio_34d0d4000_1a0c340e_c000001	1

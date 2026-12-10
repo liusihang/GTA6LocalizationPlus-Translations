@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Maybe.	也许吧。	그럴지도.	translate	R00606	listening_unsure	1	A	NPC闲聊 · listening_unsure_01	audio_3116ed000_1988fbc1	00:00:00,160 --> 00:00:00,570	00:00:00,160 --> 00:00:00,570	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47f6675e | Take / 版本: 1	npc/clips/clip-c8	npc_audio_3116ed000_1988fbc1_c000001	1
+How should I know?	我怎么知道？	내가 어떻게 알아?	translate	R00606	listening_unsure	2	A	NPC闲聊 · listening_unsure_02	audio_3116ed000_0b5b9f64	00:00:00,080 --> 00:00:00,670	00:00:00,954 --> 00:00:01,544	Voice / 声线: 47f6675e | Take / 版本: 2	npc/clips/clip-22	npc_audio_3116ed000_0b5b9f64_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ah, shit. It's cold.	啊，操。好冷。	아, 씨발. 차가워.	translate	NW0140	NPC · 街头成对步行 · beach_listening_setup_fun_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_fun_swim_01	audio_34acb4000_04a8eb1e	00:00:00,120 --> 00:00:01,910	00:00:00,120 --> 00:00:01,910	独立录音，保留各段的声线和录音版本 | Voice / 声线: 9a7002d2 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-38	npc_audio_34acb4000_04a8eb1e_c000001	1

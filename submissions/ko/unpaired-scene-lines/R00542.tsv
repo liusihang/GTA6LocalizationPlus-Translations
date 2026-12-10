@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry the fuck up, time is money.	他妈的快点，时间就是金钱。	씨발, 빨리 좀 가. 시간이 돈이야.	translate	R00542	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3dcb96000_0e5cb095	00:00:00,080 --> 00:00:01,550	00:00:00,080 --> 00:00:01,550	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3f93b7a8 | Take / 版本: 1	npc/clips/clip-77	npc_audio_3dcb96000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Got you.	明白了。	알았어.	translate	R01983	listening_waitstaff_yes	1	A	NPC闲聊 · listening_waitstaff_yes_01	audio_5393c3000_0baafbdd	00:00:00,120 --> 00:00:00,490	00:00:00,120 --> 00:00:00,490	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: e5184044 | Take / 版本: 1	npc/clips/clip-de	npc_audio_5393c3000_0baafbdd_c000001	1

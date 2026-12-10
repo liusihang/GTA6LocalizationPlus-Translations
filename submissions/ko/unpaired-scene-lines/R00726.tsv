@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yeah for sure.	嗯，当然。	응, 당연하지.	translate	R00726	listening_waitstaff_yes	1	A	NPC闲聊 · listening_waitstaff_yes_01	audio_469eaa000_0baafbdd	00:00:00,080 --> 00:00:00,770	00:00:00,080 --> 00:00:00,770	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5306ae14 | Take / 版本: 1	npc/clips/clip-c1	npc_audio_469eaa000_0baafbdd_c000001	1

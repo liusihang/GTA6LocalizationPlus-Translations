@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Stop flagging, you for real.	别蒙我，你说真的？	뻥치지 마. 진짜야?	translate	R01380	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_485d77000_0cca598a	00:00:00,360 --> 00:00:02,230	00:00:00,360 --> 00:00:02,230	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9e18065b | Take / 版本: 1 | “flagging”按俚语中的唬人、说谎理解。	npc/clips/clip-37	npc_audio_485d77000_0cca598a_c000001	1

@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R02846	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_4ed264000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 6acac7a8 | Take / 版本: 1			
+			context-only	R02846	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_4ed264000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 6acac7a8 | Take / 版本: 2			
+Okay，Okay。	好，好。	그래, 그래.	translate	R02846	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_4ed264000_0485c6bb	00:00:03,700 --> 00:00:04,630	00:00:10,587 --> 00:00:11,517	Voice / 声线: 6acac7a8 | Take / 版本: 3	npc/clips/clip-80	npc_audio_4ed264000_0485c6bb_c000001	1

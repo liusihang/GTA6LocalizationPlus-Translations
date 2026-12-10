@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh yeah! That s the good stuff!	哦耶！这才是好东西！	아, 그래! 이게 좋은 물건이지!	translate	R03202	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_509e1a000_1e0b39c6	00:00:00,160 --> 00:00:04,010	00:00:00,160 --> 00:00:04,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: b905cc58 | Take / 版本: 1	npc/clips/clip-e5	npc_audio_509e1a000_1e0b39c6_c000001	1
+			context-only	R03202	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_509e1a000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: b905cc58 | Take / 版本: 2			
+Hell yeah!	爽死了！	존나 좋네!	translate	R03202	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_509e1a000_0485c6bb	00:00:00,320 --> 00:00:01,290	00:00:06,907 --> 00:00:07,877	Voice / 声线: b905cc58 | Take / 版本: 3	npc/clips/clip-2a	npc_audio_509e1a000_0485c6bb_c000001	1

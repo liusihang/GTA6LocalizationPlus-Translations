@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, hold on.	哦，等一下。	어, 잠깐만.	translate	R02258	gang_chat_convo_hold_up	1	A	NPC闲聊 · gang_chat_convo_hold_up_01	audio_30ed72000_0a642162	00:00:00,120 --> 00:00:00,750	00:00:00,120 --> 00:00:00,750	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7e1af50d | Take / 版本: 1	npc/clips/clip-b4	npc_audio_30ed72000_0a642162_c000001	1
+Wait.	等等。	잠깐.	translate	R02258	gang_chat_convo_hold_up	2	A	NPC闲聊 · gang_chat_convo_hold_up_02	audio_30ed72000_1d2f46f5	00:00:00,120 --> 00:00:00,530	00:00:01,174 --> 00:00:01,584	Voice / 声线: 7e1af50d | Take / 版本: 2	npc/clips/clip-4e	npc_audio_30ed72000_1d2f46f5_c000001	1

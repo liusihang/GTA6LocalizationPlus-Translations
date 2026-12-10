@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, what are y'all funky?	哦，怎么，你们都怪怪的？	어, 너희 왜 이렇게 이상해?	translate	Q05509	listening_setup_group / listening_bored	1	A	NPC闲聊 · listening_setup_group_01	audio_438765000_1d708674	00:00:00,160 --> 00:00:02,390	00:00:00,160 --> 00:00:02,390	按应答语境归组，优先搭配不同声线 | Voice / 声线: 4fbb5f91 | Part / 原片段: 1 | Take / 版本: 1 | 原文句式不清，funky 也可能指有异味；此处暂按“古怪”理解。	npc/clips/clip-9e	npc_audio_438765000_1d708674_c000001	1
+			context-only	Q05509	listening_setup_group / listening_bored	2	B	NPC闲聊 · listening_bored_01	audio_3bebbb000_09caf63e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 4184aa91 | Part / 原片段: 1 | Take / 版本: 1			

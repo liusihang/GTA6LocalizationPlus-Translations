@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+The water looks delicious. Anyone care to join?	这水看着可真馋人。谁想一起来？	물 참 맛있어 보이네. 같이 들어갈 사람?	translate	NW0626	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_55d53f000_1b994f60	00:00:00,080 --> 00:00:03,030	00:00:00,080 --> 00:00:03,030	独立录音，保留各段的声线和录音版本 | Voice / 声线: 88eb224c | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-99	npc_audio_55d53f000_1b994f60_c000001	1

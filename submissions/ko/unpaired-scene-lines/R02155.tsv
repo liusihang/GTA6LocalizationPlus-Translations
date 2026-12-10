@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey yo, that sounds some wild shit bro for real.	哎哟，听着也太他妈疯狂了吧，哥们，真的。	야, 진짜 존나 미친 얘기 같은데, 친구야.	translate	R02155	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3eff8e000_1c5af547	00:00:00,160 --> 00:00:03,010	00:00:00,160 --> 00:00:03,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: f5fe17e2 | Take / 版本: 1	npc/clips/clip-21	npc_audio_3eff8e000_1c5af547_c000001	1

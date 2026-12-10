@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No.	不行。	아니.	translate	R00314	listening_bouncer_no	1	A	NPC闲聊 · listening_bouncer_no_01	audio_61fea4000_02b0a3fe	00:00:00,160 --> 00:00:00,670	00:00:00,160 --> 00:00:00,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2616a72d | Take / 版本: 1	npc/clips/clip-85	npc_audio_61fea4000_02b0a3fe_c000001	1

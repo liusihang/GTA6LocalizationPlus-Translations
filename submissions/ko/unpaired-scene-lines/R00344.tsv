@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You stay flaggin', B.	你老瞎扯，哥们儿。	넌 맨날 구라만 치냐, 친구야.	translate	R00344	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_43769a000_0e26d821	00:00:00,080 --> 00:00:01,370	00:00:00,080 --> 00:00:01,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 286228a3 | Take / 版本: 1 | “flaggin’”是俚语，含义不完全确定，此处理解为瞎扯；“B”作称呼。	npc/clips/clip-6c	npc_audio_43769a000_0e26d821_c000001	1

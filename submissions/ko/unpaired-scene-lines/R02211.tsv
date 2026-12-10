@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+If we miss the opener, I'm gonna gut you like a fish.	要是错过了开场，我就像剖鱼一样把你开膛破肚。	오프닝 놓치면 널 생선처럼 배를 갈라 버릴 거야.	translate	R02211	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_612d1b000_0e5cb095	00:00:00,120 --> 00:00:02,550	00:00:00,120 --> 00:00:02,550	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: fc355e74 | Take / 版本: 1	npc/clips/clip-bc	npc_audio_612d1b000_0e5cb095_c000001	1

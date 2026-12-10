@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+嗯嗯，那我。	嗯嗯，那我……	응, 응, 그럼 나…	translate	R02063	listening_bouncer_no	1	A	NPC闲聊 · listening_bouncer_no_01	audio_43ae9b000_02b0a3fe	00:00:00,080 --> 00:00:01,390	00:00:00,080 --> 00:00:01,390	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ee15ad54 | Take / 版本: 1 | 原文话语未完，保留其断句。	npc/clips/clip-72	npc_audio_43ae9b000_02b0a3fe_c000001	1

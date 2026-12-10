@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yeah, right.	是啊，才怪。	그래, 퍽이나.	translate	R00402	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_427f39000_0e26d821	00:00:00,800 --> 00:00:01,750	00:00:00,800 --> 00:00:01,750	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2e14df78 | Take / 版本: 1	npc/clips/clip-33	npc_audio_427f39000_0e26d821_c000001	1

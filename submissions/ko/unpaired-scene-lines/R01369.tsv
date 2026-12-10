@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Que? That's wild, dude.	啥？这也太离谱了吧，哥们儿。	뭐? 대박인데, 친구야.	translate	R01369	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_399f2c000_1c5af547	00:00:00,120 --> 00:00:02,510	00:00:00,120 --> 00:00:02,510	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9c14998f | Take / 版本: 1	npc/clips/clip-28	npc_audio_399f2c000_1c5af547_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Definitely no.	绝对不行。	절대 안 돼.	translate	R00724	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_469eaa000_0e26d821	00:00:00,760 --> 00:00:01,670	00:00:00,760 --> 00:00:01,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5306ae14 | Take / 版本: 1	npc/clips/clip-f8	npc_audio_469eaa000_0e26d821_c000001	1

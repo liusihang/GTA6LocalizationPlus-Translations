@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wow, you're so brave.	哇，你真勇敢。	와, 너 정말 용감하다.	translate	R00587	listening_impressed_flirt	1	A	NPC闲聊 · listening_impressed_flirt_01	audio_608732000_1aa01f07	00:00:00,400 --> 00:00:03,610	00:00:00,400 --> 00:00:03,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47152850 | Take / 版本: 1	npc/clips/clip-8e	npc_audio_608732000_1aa01f07_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You are something else, you know that?	你可真有一套，你知道吗？	너 참 별나다, 그거 알아?	translate	R01969	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_416640000_1c5af547	00:00:00,120 --> 00:00:02,090	00:00:00,120 --> 00:00:02,090	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: e2cbc4a4 | Take / 版本: 1	npc/clips/clip-b4	npc_audio_416640000_1c5af547_c000001	1

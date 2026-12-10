@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Swear.	你说真的？	맹세해 봐.	translate	R00754	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4a87ad000_0cca598a	00:00:00,160 --> 00:00:00,990	00:00:00,160 --> 00:00:00,990	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 576715b9 | Take / 版本: 1 | “Swear”也可能是要求对方发誓；此处按惊讶地确认理解。	npc/clips/clip-21	npc_audio_4a87ad000_0cca598a_c000001	1

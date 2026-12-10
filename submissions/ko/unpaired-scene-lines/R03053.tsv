@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R03053	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_4d79ab000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: 9afa4ce9 | Take / 版本: 1			
+Dave.	戴夫。	데이브.	translate	R03053	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_4d79ab000_0f915cd3	00:00:01,320 --> 00:00:03,670	00:00:05,034 --> 00:00:07,384	Voice / 声线: 9afa4ce9 | Take / 版本: 2	npc/clips/clip-c0	npc_audio_4d79ab000_0f915cd3_c000001	1
+Fuck man.	操，哥们儿。	아, 씨발.	translate	R03053	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_4d79ab000_0485c6bb	00:00:01,520 --> 00:00:03,290	00:00:09,207 --> 00:00:10,977	Voice / 声线: 9afa4ce9 | Take / 版本: 3	npc/clips/clip-4a	npc_audio_4d79ab000_0485c6bb_c000001	1

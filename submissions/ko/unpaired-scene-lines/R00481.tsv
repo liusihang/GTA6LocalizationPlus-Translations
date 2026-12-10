@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hold up. Wait a minute now.	等等，先等一下。	잠깐, 잠깐만 있어 봐.	translate	R00481	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3d4727000_0cca598a	00:00:00,360 --> 00:00:02,270	00:00:00,360 --> 00:00:02,270	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3a5097dc | Take / 版本: 1	npc/clips/clip-cf	npc_audio_3d4727000_0cca598a_c000001	1

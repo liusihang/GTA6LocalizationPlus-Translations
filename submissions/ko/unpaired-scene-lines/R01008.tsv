@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh shit! Oh fucking cat!	我操！啊，他妈的猫！	아, 씨발! 빌어먹을 고양이!	translate	R01008	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_40a55e000_1c5af547	00:00:00,200 --> 00:00:04,650	00:00:00,200 --> 00:00:04,650	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 736a0626 | Take / 版本: 1 | “Oh fucking cat”表达不寻常，此处按原文译为“猫”，不排除ASR有误。	npc/clips/clip-a4	npc_audio_40a55e000_1c5af547_c000001	1

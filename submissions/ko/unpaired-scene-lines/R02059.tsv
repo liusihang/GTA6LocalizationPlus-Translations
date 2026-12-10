@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, you don't say.	哦，还有这事？	아, 그런 일이 있었어?	translate	R02059	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_490526000_0cca598a	00:00:00,200 --> 00:00:02,970	00:00:00,200 --> 00:00:02,970	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: eddadbea | Take / 版本: 1	npc/clips/clip-43	npc_audio_490526000_0cca598a_c000001	1

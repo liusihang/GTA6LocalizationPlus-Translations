@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Well, fuck yeah!	那他妈太棒了！	아, 씨발 좋지!	translate	R01408	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_5e38e3000_1c5af547	00:00:00,160 --> 00:00:01,410	00:00:00,160 --> 00:00:01,410	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a17238f0 | Take / 版本: 1	npc/clips/clip-66	npc_audio_5e38e3000_1c5af547_c000001	1

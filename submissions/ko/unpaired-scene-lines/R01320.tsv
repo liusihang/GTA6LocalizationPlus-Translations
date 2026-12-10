@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up, we can't be late. Bad optics.	快点，我们不能迟到，那样影响不好。	서둘러, 늦으면 안 돼. 보기 안 좋다고.	translate	R01320	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_492910000_0e5cb095	00:00:00,120 --> 00:00:02,710	00:00:00,120 --> 00:00:02,710	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 981eb09b | Take / 版本: 1	npc/clips/clip-12	npc_audio_492910000_0e5cb095_c000001	1

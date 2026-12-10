@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up! The GPS say my ex around here somewhere!	快点！GPS显示我前任就在这附近！	빨리 와! GPS에 내 전 애인이 이 근처에 있다고 뜨잖아!	translate	R01382	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_485d77000_0e5cb095	00:00:00,160 --> 00:00:03,370	00:00:00,160 --> 00:00:03,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9e18065b | Take / 版本: 1	npc/clips/clip-4a	npc_audio_485d77000_0e5cb095_c000001	1

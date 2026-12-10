@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wait, like seriously.	等等，认真的？	잠깐, 진짜로.	translate	R00816	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_5490f0000_0cca598a	00:00:00,160 --> 00:00:01,570	00:00:00,160 --> 00:00:01,570	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5d27498e | Take / 版本: 1	npc/clips/clip-9f	npc_audio_5490f0000_0cca598a_c000001	1

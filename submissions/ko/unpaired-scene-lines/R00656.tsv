@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+哈哈哈，wow。	哈哈哈，哇。	하하하, 와.	translate	R00656	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_4c1dfe000_1c5af547	00:00:00,200 --> 00:00:02,170	00:00:00,200 --> 00:00:02,170	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4d2802b2 | Take / 版本: 1	npc/clips/clip-fa	npc_audio_4c1dfe000_1c5af547_c000001	1

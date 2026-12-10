@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Nope sorry.	不行，抱歉。	아니요, 죄송해요.	translate	R02227	listening_waitstaff_no	1	A	NPC闲聊 · listening_waitstaff_no_01	audio_572621000_02ee633b	00:00:00,160 --> 00:00:01,430	00:00:00,160 --> 00:00:01,430	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: feef197e | Take / 版本: 1	npc/clips/clip-01	npc_audio_572621000_02ee633b_c000001	1

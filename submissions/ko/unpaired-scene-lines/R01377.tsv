@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I get stuck with your slow ass.	我偏偏摊上了你这么个慢吞吞的混蛋。	하필 너 같은 느려 터진 놈이랑 붙어 다니게 됐네.	translate	R01377	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_40c145000_0e5cb095	00:00:00,080 --> 00:00:02,010	00:00:00,080 --> 00:00:02,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9d0c741c | Take / 版本: 1	npc/clips/clip-6b	npc_audio_40c145000_0e5cb095_c000001	1

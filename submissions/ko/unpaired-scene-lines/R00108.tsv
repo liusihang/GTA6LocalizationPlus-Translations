@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Sure hon.	当然，亲爱的。	그래, 자기야.	translate	R00108	listening_bartender_yes	1	A	NPC闲聊 · listening_bartender_yes_01	audio_624cf5000_0cd766b9	00:00:00,120 --> 00:00:00,830	00:00:00,120 --> 00:00:00,830	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 0bc6b0df | Take / 版本: 1	npc/clips/clip-20	npc_audio_624cf5000_0cd766b9_c000001	1
