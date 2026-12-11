@@ -3,5 +3,5 @@
   "locale": "zh-Hant",
   "native_name": "繁體中文",
   "maintainers": [],
-  "notes": "Existing radio and music translations are retained. NPC and police translations were seeded from the v1.1.0 Simplified Chinese catalog using OpenCC 1.4.2 (s2t). This initial conversion has not been manually reviewed line by line."
+  "notes": "Existing radio and music translations are retained. NPC and police translations were seeded from the v1.1.0 Simplified Chinese catalog and the 2026-12-11 police coverage supplement using OpenCC 1.4.2 (s2t). This initial conversion has not been manually reviewed line by line."
 }
