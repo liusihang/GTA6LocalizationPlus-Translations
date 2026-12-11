@@ -75,7 +75,7 @@ def track_titles(resource):
     return tracks
 
 
-def export(root, out, resource_id=None):
+def export(root, out, resource_id=None, group=None):
     catalog = root / "catalog"
     resources = sorted(path for path in catalog.iterdir() if path.is_dir() and not path.name.startswith(".")
                        and (resource_id is None or path.name == resource_id))
@@ -88,11 +88,13 @@ def export(root, out, resource_id=None):
         report = ["| Resource | Worksheets | Subtitle rows | Download |", "| --- | ---: | ---: | --- |"]
         for resource in resources:
             rid = resource.name
-            unit_files = sorted(resource.glob("*/*/unit.json"))
+            unit_files = sorted((resource / group).glob("*/unit.json") if group
+                                else resource.glob("*/*/unit.json"))
             if not unit_files:
                 continue
             tracks = track_titles(resource)
-            archive_name = f"translation-kit.{rid}.zip"
+            suffix = f".{group}" if group else ""
+            archive_name = f"translation-kit.{rid}{suffix}.zip"
             with ZipFile(staging / archive_name, "w") as archive:
                 zip_member(archive, "README.md", INSTRUCTIONS.encode("utf-8"))
                 index = []
@@ -138,9 +140,10 @@ def main(argv=None):
     add_root_arg(parser)
     parser.add_argument("--out", type=Path, required=True, help="new output directory")
     parser.add_argument("--resource", help="only export the selected resource")
+    parser.add_argument("--group", type=safe_segment, help="only export the selected catalog group")
     args = parser.parse_args(argv)
     try:
-        export(args.root, args.out, args.resource)
+        export(args.root, args.out, args.resource, args.group)
     except (ValueError, OSError, csv.Error, KeyError) as exc:
         parser.exit(1, f"error: {exc}\n")
 
