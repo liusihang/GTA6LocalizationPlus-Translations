@@ -1,7 +1,7 @@
 """Export a subtitle editing sheet.
 
 Tagged SRT uses numbered blocks with standard HH:MM:SS,mmm timing,
-followed by a line containing exactly [cue_id], then the existing
+followed by a line containing exactly [cue_id rev=N], then the existing
 translation (if any). Blocks are separated by a blank line. Keep the
 tag and write your translation on the following line(s). A tag without
 translation is skipped on import. Use TSV when you also need the
@@ -30,7 +30,7 @@ def main(argv=None):
         translations = dataset.translations.get((locale, args.unit), {})
         if args.format == "srt":
             contents = srt_text(
-                (cue, "[" + cue["cue_id"] + "]" + ("\n" + row["text"] if row else ""))
+                (cue, "[" + cue["cue_id"] + f" rev={row['source_rev'] if row else cue['source_rev']}]" + ("\n" + row["text"] if row else ""))
                 for cue in cues
                 for row in (translations.get(cue["cue_id"]),)
             )

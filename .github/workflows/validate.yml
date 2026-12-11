@@ -35,10 +35,10 @@ jobs:
           fi
           base=()
           if [[ "$root" == . && "$SUBMISSION_BASE" =~ ^[0-9a-f]{40}$ && ! "$SUBMISSION_BASE" =~ ^0+$ ]]; then
-            base=(--submission-base "$SUBMISSION_BASE")
+            base=(--submission-base "$SUBMISSION_BASE" --catalog-base "$SUBMISSION_BASE")
           fi
           python3 tools/build_pack.py --root "$root" --out dist --revision "$GITHUB_SHA" \
-            --submissions "$status" "${base[@]}" --tier "$tier" --translated-resources-only --skip-srt
+            --submissions "$status" "${base[@]}" --tier "$tier" --translated-resources-only --skip-srt --updates --bundle-only
           python3 tools/verify_pack.py dist
       - uses: actions/upload-artifact@v4
         with:

@@ -27,3 +27,18 @@ Partial translations are welcome. To correct source transcription, segmentation,
 Check worksheet paths, locale codes, translation-process details, and CI results before merging. Source corrections should be separate from translation updates. Increment `source_rev` for semantic changes; retain it for timing or punctuation corrections. See [SPEC.md](SPEC.md).
 
 合并前核对工作表路径、语种代码、翻译方式说明和 CI 结果。原文修订与译文更新分别处理；语义修改递增 `source_rev`，仅修改时间轴或标点时保留原修订号。详见 [SPEC.md](SPEC.md)。
+
+The worksheet is the override for its own `locale + cue_id`. If an accepted
+worksheet already owns a cue, update that row in your PR. For a cue without a
+worksheet override, the corresponding entry under `l10n/` is its baseline.
+Blank cells skip translation. To withdraw an accepted override, keep the row and
+the current `source_rev`, add an `operation` column, write `clear_translation` in
+that row, and leave its translation cell blank. Keep existing nonblank entries for
+other cues. To revise a stale translation, start from the current original and
+use the matching `source_rev`. A worksheet with older unchanged entries can still
+be submitted.
+
+已有工作表覆盖的字幕请直接更新该表的相应行；其他字幕以 `l10n/` 为基线。
+空白单元格表示跳过。撤回已接受的覆盖译文时，保留该行及当前 `source_rev`，
+新增 `operation` 列，在该行填 `clear_translation` 并将译文留空。不要删掉
+其他已接受的译文。只有实际重译的行需要匹配当前原文修订。

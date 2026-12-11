@@ -2,17 +2,18 @@
 
 import csv
 from pathlib import Path
+from itertools import chain
 import re
 
 from _common import (CUE_ID_RE, SCHEMA_VERSION, SRT_TIMING, STATUSES, TRANSLATION_KEYS,
-                     check_cue_id, check_string, sheet_parser, under, unit_parts,
+                     check_cue_id, check_edit_revision, check_string, sheet_parser, under, unit_parts,
                      write_json, write_jsonl)
 from validate import require_canonical, validated
 
 # Use the numbered timing line as the boundary even when an editor removes
 # blank separators, changes numbering, or removes a whole cue block.
 SRT_BLOCK = re.compile(r"^[0-9]+\n([^\n]*-->[^\n]*)\n", re.MULTILINE)
-SRT_TAG = re.compile(rf"\[({CUE_ID_RE.pattern})\]")
+SRT_TAG = re.compile(rf"\[({CUE_ID_RE.pattern})(?: rev=([1-9][0-9]*))?\]")
 
 
 def read_tsv(path):
@@ -51,7 +52,7 @@ def read_srt(path):
         match = SRT_TAG.fullmatch(tag)
         if not match:
             raise ValueError(f"SRT block {index + 1}: expected [cue_id] on its first text line")
-        yield match[1], text, None
+        yield match[1], text, int(match[2]) if match[2] else None
 
 
 def main(argv=None):
@@ -77,22 +78,22 @@ def main(argv=None):
         read_rows = read_tsv if fmt == "tsv" else read_srt
         for cue_id, text, revision in read_rows(args.input):
             check_cue_id(cue_id)
-            if cue_id not in cues:
-                raise ValueError(f"unknown cue_id for {args.unit}: {cue_id!r}")
             if cue_id in seen:
                 raise ValueError(f"duplicate cue_id in sheet: {cue_id!r}")
             seen.add(cue_id)
             if not text.strip():
                 continue
             check_string(text, nonempty=True)
-            cue = cues[cue_id]
-            if revision is not None and revision > cue["source_rev"]:
-                raise ValueError(f"{cue_id}: sheet source_rev exceeds catalog source_rev")
             old = original.get(cue_id)
-            if (args.status == "auto" and old and text == old["text"]
-                    and (revision is None or revision == old["source_rev"])):
+            unchanged = old and text == old["text"] and (revision is None or revision == old["source_rev"])
+            if unchanged and (args.status == "auto" or cue_id not in cues
+                              or old["source_rev"] != cues[cue_id]["source_rev"]):
                 continue
-            row = {"cue_id": cue_id, "source_rev": cue["source_rev"], "text": text,
+            if cue_id not in cues:
+                raise ValueError(f"unknown cue_id for {args.unit}: {cue_id!r}")
+            check_edit_revision(cue_id, old["source_rev"] if revision is None and unchanged else revision,
+                                cues[cue_id]["source_rev"])
+            row = {"cue_id": cue_id, "source_rev": cues[cue_id]["source_rev"], "text": text,
                    "status": "draft" if args.status == "auto" else args.status}
             if old and "note" in old:
                 row["note"] = old["note"]
@@ -109,7 +110,9 @@ def main(argv=None):
                 write_json(meta_path, {"schema_version": SCHEMA_VERSION, "locale": locale,
                                        "native_name": metadata["native_name"], "maintainers": [],
                                        "notes": ""})
-            write_jsonl(path, (merged[cue_id] for cue_id in cues if cue_id in merged), TRANSLATION_KEYS)
+            write_jsonl(path, chain((merged[cue_id] for cue_id in cues if cue_id in merged),
+                                     (row for cid, row in merged.items() if cid in dataset.retired_ids)),
+                        TRANSLATION_KEYS)
             print(f"Saved {len(merged)} translation(s) to {path}")
         else:
             print("No translations to save.")

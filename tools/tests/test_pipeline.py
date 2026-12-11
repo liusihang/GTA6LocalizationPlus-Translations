@@ -40,6 +40,88 @@ class PipelineTests(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
         return result
 
+    def git(self, *args):
+        return subprocess.check_output(["git", "-C", str(self.root), *args], text=True).strip()
+
+    def start_history(self):
+        self.git("init", "-q")
+        self.git("config", "user.email", "test@example.invalid")
+        self.git("config", "user.name", "Fixture")
+        self.git("add", ".")
+        self.git("commit", "-qm", "initial")
+
+    def test_historical_submission_rows_validate_independently(self):
+        sheet = self.root / "submissions" / LOCALE / "radio.tsv"
+        sheet.parent.mkdir(parents=True)
+        prefix = "unit_id\tcue_id\tsource_rev\tentry_mode\ttranslation\toperation\n"
+        sample = self.read_rows(self.cues)
+        rows = [f"{UNIT}\t{cue['cue_id']}\t{cue['source_rev']}\ttranslate\tHola\t\n" for cue in sample]
+        sheet.write_text(prefix + "".join(rows), encoding="utf-8")
+        self.start_history()
+        self.edit_row(self.cues, 0, source_rev=2)
+        self.edit_row(self.cues, 1, source_rev=2)
+        rows[3] = rows[3].replace("Hola", "Adiós")
+        sheet.write_text(prefix + "".join(rows), encoding="utf-8")
+        out = self.temp / "dist"
+        args = ("--out", out, "--revision", "test", "--updates", "--submissions", "approved",
+                "--submission-base", "HEAD", "--catalog-base", "HEAD")
+        self.cli("build_pack", *args)
+        issues = json.loads((out / "outdated.json").read_text())
+        self.assertEqual({r["cue_id"] for r in issues if r["origin"].startswith("submissions/")},
+                         {sample[0]["cue_id"], sample[1]["cue_id"]})
+        rows[0] = rows[0].replace("Hola", "Stale edit")
+        sheet.write_text(prefix + "".join(rows), encoding="utf-8")
+        self.assertIn("source_rev changed", self.cli("build_pack", *args, ok=False).stderr)
+
+    def test_source_identity_history_and_retired_translation(self):
+        self.start_history()
+        sample = self.read_rows(self.cues)
+        self.write_rows(self.cues, sample[:-1])  # This cue has no translation to catch the deletion first.
+        args = ("--out", self.temp / "dist", "--revision", "test", "--catalog-base", "HEAD")
+        self.assertIn("without a retirement record", self.cli("build_pack", *args, ok=False).stderr)
+        self.write_rows(self.cues, sample[1:])
+        path = self.cues.with_name("unit.json")
+        unit = json.loads(path.read_text())
+        unit["retired_ids"].append(sample[0]["cue_id"])
+        path.write_text(json.dumps(unit) + "\n", encoding="utf-8")
+        self.cli("build_pack", *args)
+        self.edit_row(self.cues, 0, source_text="This changes meaning.")
+        self.assertIn("without a source_rev increment", self.cli("build_pack", *args, ok=False).stderr)
+        self.edit_row(self.cues, 0, source_rev=2)
+        self.cli("build_pack", *args)
+        self.git("add", ".")
+        self.git("commit", "-qm", "accept revision and retirement")
+        self.edit_row(self.cues, 0, source_rev=1)
+        self.assertIn("source_rev decreased", self.cli("build_pack", *args, ok=False).stderr)
+        unit["retired_ids"] = []
+        path.write_text(json.dumps(unit) + "\n", encoding="utf-8")
+        # Reintroducing the retired cue with its original ID cannot be legalized by deleting the tombstone.
+        sample[1]["source_rev"], sample[1]["source_text"] = 2, "This changes meaning."
+        self.write_rows(self.cues, sample)
+        self.assertIn("retirement record removed", self.cli("build_pack", *args, ok=False).stderr)
+
+    def test_direct_canonical_edits_do_not_reapprove_stale_text(self):
+        self.start_history()
+        self.edit_row(self.translations, 0, text="Texto revisado.")
+        args = ("--out", self.temp / "dist", "--revision", "test", "--catalog-base", "HEAD")
+        self.cli("build_pack", *args)
+        self.edit_row(self.translations, 2, text="Edición con la revisión incorrecta.")
+        self.assertIn("edited translation requires the current source_rev",
+                      self.cli("build_pack", *args, ok=False).stderr)
+        self.edit_row(self.translations, 2, source_rev=2)
+        self.cli("build_pack", *args)
+
+    def test_revisionless_srt_and_old_edited_tsv_are_rejected(self):
+        path = self.temp / "old.tsv"
+        cue = self.read_rows(self.cues)[2]
+        self.assertEqual(cue["source_rev"], 2)
+        path.write_text(f"cue_id\ttranslation\tsource_rev\n{cue['cue_id']}\tEdited\t1\n")
+        args = ("--unit", UNIT, "--locale", LOCALE)
+        self.assertIn("source_rev changed", self.cli("import_sheet", *args, "--in", path, ok=False).stderr)
+        path = self.temp / "old.srt"
+        path.write_text(f"1\n00:00:01,000 --> 00:00:02,000\n[{cue['cue_id']}]\nEdited\n")
+        self.assertIn("source_rev changed", self.cli("import_sheet", *args, "--in", path, ok=False).stderr)
+
     @staticmethod
     def read_rows(path):
         return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
@@ -180,6 +262,7 @@ class PipelineTests(unittest.TestCase):
 
         rows[1]["translation"] = ""  # an empty cell does not delete an existing translation
         rows[2]["translation"] = "Llamaré al llegar."
+        rows[2]["source_rev"] = "2"
         rows[3]["translation"] = "Cuídate.\nBuen viaje."
         with path.open("w", encoding="utf-8-sig", newline="") as handle:
             writer = csv.DictWriter(handle, header, dialect="excel-tab", lineterminator="\r\n")
@@ -203,7 +286,7 @@ class PipelineTests(unittest.TestCase):
         self.cli("export_sheet", "--unit", UNIT, "--locale", LOCALE, "--format", "srt", "--out", path)
         original = self.translations.read_bytes()
         contents = path.read_text(encoding="utf-8")
-        self.assertIn("00:00:05,200 --> 00:00:07,900\n[demo_radio_01_c003]", contents)
+        self.assertIn("00:00:05,200 --> 00:00:07,900\n[demo_radio_01_c003 rev=1]", contents)
         self.cli("import_sheet", "--unit", UNIT, "--locale", LOCALE, "--in", path)
         self.assertEqual(self.translations.read_bytes(), original)
         blocks = contents.strip().split("\n\n")
@@ -296,6 +379,8 @@ class PipelineTests(unittest.TestCase):
                 srt = out / f"srt.radio.es-419{suffix}.zip"
                 with closing(sqlite3.connect(sqlite)) as db:
                     meta = dict(db.execute("SELECT key, value FROM meta"))
+                    self.assertEqual(meta.pop("subtitle_db_format"), "1")
+                    self.assertRegex(meta.pop("structure_sha256"), r"^[a-f0-9]{64}$")
                     self.assertEqual(meta, {
                         "resource_id": "radio", "audio_revision": "demo-audio-rev-v1",
                         "subtitle_revision": "0.1.0-demo", "language": LOCALE,
@@ -307,7 +392,7 @@ class PipelineTests(unittest.TestCase):
                     translated = [l10n[0]["text"], l10n[1]["text"] if tier == "community" else "", "", ""]
                     self.assertEqual(db.execute("SELECT * FROM subtitle_cue ORDER BY a").fetchall(), [
                         (row["audio_id"], row["start_ms"] / 1000, row["end_ms"] / 1000,
-                         row["source_text"], text, row["speaker"]) for row, text in zip(source, translated)
+                         row["source_text"], text, row["speaker"], row["cue_id"], row["source_rev"]) for row, text in zip(source, translated)
                     ])
                 with ZipFile(bundle) as archive:
                     self.assertEqual(set(archive.namelist()), {"es-419/radio.sqlite", "es-419/pack.json"})

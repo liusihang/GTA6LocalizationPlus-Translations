@@ -150,7 +150,7 @@ source,target,context,status,note
 ### 3.9 Worksheets and submissions
 
 - `worksheets/translation-kit.<resource>.zip` contains editable UTF-8 TSV files and `INDEX.tsv`. The first three columns are source, Simplified Chinese reference, and translation. The remaining columns preserve the group and source identifiers. Radio and NPC sheets can contain multiple audio tracks and catalog units.
-- Upload the original worksheet as `submissions/<locale>/<filename>.tsv`. The build reads the target language from the directory and maps translations using `unit_id` and `cue_id`. It checks `source_rev` against the source and reads only nonblank `translation` cells on `translate` rows. Duplicate translations of the same cue in a language, edits to `context-only` rows, and stale edits in a changed sheet fail the check. Historical rows for retired or revised source cues stay out of new packs.
+- Upload the original worksheet as `submissions/<locale>/<filename>.tsv`. The build reads the target language from the directory and maps translations using `unit_id` and `cue_id`. It checks `source_rev` against the source and reads only nonblank `translation` cells on `translate` rows. Duplicate translations of the same cue in a language, edits to `context-only` rows, and stale edits fail the check per locale and cue. Unchanged older revisions stay in Git, are listed in the build report, and do not appear as translated text. Use an explicit clear operation to withdraw a published override.
 - The pull-request build uses draft status for submitted edits, and the build after merge uses approved status. The build combines the baseline JSONL and accepted TSV entries in memory; it does not rewrite repository data. `worksheet-inputs/` contains versioned grouping and display metadata for regenerating the downloads.
 
 ---
@@ -272,3 +272,5 @@ Tagged builds use `--bundle-only`. Both `sqlite` and `srt_zip` are `null`; the d
 
 - **Zero-dependency tools**: everything under `tools/` must run on Python 3.11+ standard library only (`json`, `csv`, `sqlite3`, `hashlib`, `zipfile`, `argparse`, `pathlib`, `re`, `unittest`).
 - Keep generated player databases and bundles in build artifacts or Releases. Git stores the worksheet downloads and compressed auxiliary inputs used to reproduce the build.
+
+The [subtitle update protocol](docs/subtitle-updates.md) defines resource revisions, patch assets and baseline migration.
