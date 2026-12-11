@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "resource_id": "police_unified",
-  "audio_revision": "fbfd7951f9248df597f4d28649f27ffede2230469c902f6e290e89e15dd49963",
+  "audio_revision": "c9c53ff4116304484ac0b9423e689e4d6f33e620f801a46ae5db6e66f5bf2d25",
   "tracks": {},
   "track_shards": [
     "clip-00.json",
@@ -260,6 +260,7 @@
     "clip-fd.json",
     "clip-fe.json",
     "clip-ff.json",
-    "mile-zero.json"
+    "mile-zero.json",
+    "coverage-20261211.json"
   ]
 }

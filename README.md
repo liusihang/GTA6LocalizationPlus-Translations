@@ -55,6 +55,7 @@ There's no single required AI tool or translation workflow. The [Pull Request te
 | **[NPC conversations](worksheets/translation-kit.npc.zip?raw=1)** | Street conversations, phone calls, and ambient dialogue organized by scene and context. |
 | **[Police radio](worksheets/translation-kit.police_unified.zip?raw=1)** | Dispatch and officer broadcasts, grouped by audio track. |
 | **[Mile Zero: base and military radio](worksheets/translation-kit.police_unified.mile-zero.zip?raw=1)** | 209 new lines covering base announcements, tower traffic, and military communications. |
+| **[Police coverage supplement](worksheets/translation-kit.police_unified.coverage-20261211.zip?raw=1)** | 563 new lines grouped into police radio, on-scene callouts, air unit, and vehicle or boat megaphones. |
 
 Each download includes an index to help you find something you'd like to work on. The [glossary](glossary/) provides established names and terminology. You don't have to complete an entire category to contribute.
 
@@ -110,6 +111,7 @@ LocalizationPlus 团队目前负责简体中文和部分繁体中文，其他语
 | **[NPC 对话](worksheets/translation-kit.npc.zip?raw=1)** | 街头聊天、电话、环境对白及场景信息。 |
 | **[警用无线电](worksheets/translation-kit.police_unified.zip?raw=1)** | 调度、警员播报及其他警频语音。 |
 | **[零英里基地与军方通联](worksheets/translation-kit.police_unified.mile-zero.zip?raw=1)** | 209 条新增的基地广播、塔台通联和军方语音，按语境分组。 |
+| **[警频补录](worksheets/translation-kit.police_unified.coverage-20261211.zip?raw=1)** | 563 条新增字幕，按警务无线电、现场通报、航空和车船扩音分组。 |
 
 每类工作包都有索引，可以按兴趣选择内容。[术语表](glossary/)提供专名与参考译法。
 
