@@ -440,6 +440,26 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual(set(archive.namelist()), {"es-419/pack.json", "es-419/radio.sqlite"})
         self.cli("verify_pack", out, root=False)
 
+    def test_update_catalog_only_advertises_approved_packs(self):
+        for tier in ("approved", "community"):
+            out = self.temp / tier
+            self.cli("build_pack", "--out", out, "--revision", "settings", "--updates",
+                     "--bundle-only", "--tier", tier)
+            self.cli("verify_pack", out, root=False)
+            index_path = out / "index.json"
+            index = json.loads(index_path.read_text())
+            self.assertEqual(index["locales"],
+                             {LOCALE: "Español (Latinoamérica)"} if tier == "approved" else {})
+            index["locales"]["fr"] = "Français"
+            index_path.write_text(json.dumps(index))
+            sums = out / "SHA256SUMS.txt"
+            manifest = sums.read_text()
+            old = next(line for line in manifest.splitlines() if line.endswith("  index.json"))
+            sums.write_text(manifest.replace(old, hashlib.sha256(index_path.read_bytes()).hexdigest()
+                                             + "  index.json"))
+            self.assertIn("published languages do not match",
+                          self.cli("verify_pack", out, root=False, ok=False).stderr)
+
     def test_builder_rejects_invalid_dataset(self):
         self.edit_row(self.translations, 0, text="")
         out = self.temp / "packs"

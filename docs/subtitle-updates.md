@@ -80,6 +80,16 @@ prior installation stays in place. HTTPS release URLs and SHA-256 cover
 transport and content integrity; this protocol trusts the publisher operating the
 chosen release index and has no separate offline signing key.
 
+In Veyra, open **Settings → LocalizationPlus → Check subtitle updates**.
+It checks the currently selected subtitle language. If the language is set to
+**Automatic**, it uses the same language the subtitle worker resolves from the
+interface preference. The settings page can show other published choices from
+the optional `locales` map (locale code to native display name); each entry must
+have an approved pack. Selecting a language does not download another language
+or its display fallback. The separate **Check subtitle component updates**
+action checks the plugin and recognition data channel. Install matching
+recognition data before installing subtitles bound to it.
+
 For first install extract the selected language ZIP into `GameSub/languages/`
 or run the updater with that locale. A legacy SQLite lacks a dependable mapping
 to the stable cue IDs. It continues to play as before and is upgraded once
