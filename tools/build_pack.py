@@ -244,6 +244,9 @@ def build(dataset, args):
                 index["packs"].extend(bundle_rows)
 
         if args.updates:
+            # Settings advertises only languages with an approved distribution.
+            index["locales"] = {row["locale"]: row["native_name"] for row in index["packs"]
+                                if row["tier"] == "approved"}
             missing = previous.keys() - {(row["locale"], row["resource_id"], row["tier"]) for row in index["packs"]}
             if missing:
                 raise ValueError(f"release would drop previously published resources: {sorted(missing)}")

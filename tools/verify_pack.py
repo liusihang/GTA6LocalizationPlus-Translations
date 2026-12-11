@@ -36,6 +36,8 @@ def verify(directory):
         if "outdated.json" not in manifest or not isinstance(read_json(directory / "outdated.json"), list):
             raise ValueError("missing outdated translation report")
         expected.add("outdated.json")
+    if updating and "locales" in index:
+        schema["locales"] = dict
     versioned(index, schema)
     datetime.strptime(index["generated_at"], "%Y-%m-%dT%H:%M:%SZ")
     check_string(index["repository"], nonempty=True, allow_lf=False)
@@ -43,6 +45,7 @@ def verify(directory):
         raise ValueError("index must contain at least one pack")
     keys = set()
     bundles = {}
+    published = {}
     coverage_keys = dict.fromkeys((*STATES, "total"), int)
     for item in index["packs"]:
         fields(item, {"locale": str, "native_name": str, "resource_id": str, "audio_revision": str,
@@ -56,6 +59,11 @@ def verify(directory):
         if tier not in TIERS or key in keys:
             raise ValueError(f"invalid or duplicate pack key: {key}")
         keys.add(key)
+        if tier == "approved":
+            native_name = item["native_name"]
+            check_string(native_name, nonempty=True, allow_lf=False)
+            if published.setdefault(locale, native_name) != native_name:
+                raise ValueError(f"inconsistent language name for {locale}")
         coverage = fields(item["coverage"], coverage_keys)
         if min(coverage.values()) < 0 or coverage["total"] != sum(coverage[name] for name in STATES):
             raise ValueError(f"invalid coverage for {key}")
@@ -76,6 +84,8 @@ def verify(directory):
         if updating:
             verify_updates(directory, item, manifest, expected)
         bundles.setdefault(filenames["bundle_zip"], {f"{locale}/pack.json"}).add(f"{locale}/{resource}.sqlite")
+    if "locales" in index and index["locales"] != published:
+        raise ValueError("published languages do not match the approved subtitle packs")
     for filename, members in bundles.items():
         with ZipFile(under(directory, filename)) as bundle:
             if sorted(bundle.namelist()) != sorted(members):
