@@ -29,7 +29,7 @@ The `note` column identifies the corresponding GTA VI game text label. Entries f
 
 ### Police radio 10-codes / 警频 10-code
 
-[简体中文](zh-Hans.csv) · [繁體中文](zh-Hant.csv)
+[简体中文](zh-Hans.csv) · [繁體中文](zh-Hant.csv) · [한국어 (검토 중)](ko.csv)
 
 Use the meaning supported by the scene. Look up spoken forms such as `ten four` and `ten twenty-nine` under `10-4` and `10-29`. In the game's robbery reports, `10-29 in progress` means a robbery is underway. Keep the unit call sign and translate repeated acknowledgments such as `10-4, copy` once.
 
