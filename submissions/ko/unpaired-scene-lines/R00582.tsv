@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Keep up! This is as fast as I'm gonna go!	跟上！我最快就这速度了！	따라와! 이게 내가 낼 수 있는 최고 속도야!	translate	R00582	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3c6f2a000_0e5cb095	00:00:00,120 --> 00:00:02,710	00:00:00,120 --> 00:00:02,710	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 46c36260 | Take / 版本: 1	npc/clips/clip-65	npc_audio_3c6f2a000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, quick, Carignan!	哦，快点，Carignan！	아, 빨리, 카리냥!	translate	R00663	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_460046000_0e26d821	00:00:00,080 --> 00:00:01,610	00:00:00,080 --> 00:00:01,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4d334e30 | Take / 版本: 1 | Carignan 可能是人名，也可能是将“carry on”误识为名字；语境不足，暂保留原文。	npc/clips/clip-6b	npc_audio_460046000_0e26d821_c000001	1

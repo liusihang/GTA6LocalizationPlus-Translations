@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You trying too hard.	你也太卖力了吧。	너 너무 애쓴다.	translate	R01152	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3bb6a1000_0e26d821	00:00:00,160 --> 00:00:01,110	00:00:00,160 --> 00:00:01,110	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 82381096 | Take / 版本: 1	npc/clips/clip-20	npc_audio_3bb6a1000_0e26d821_c000001	1

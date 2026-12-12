@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Dude, come on.	哥们儿，得了吧。	야, 어서.	translate	R00892	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3f47fe000_0e26d821	00:00:00,080 --> 00:00:00,890	00:00:00,080 --> 00:00:00,890	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6578fe7f | Take / 版本: 1	npc/clips/clip-82	npc_audio_3f47fe000_0e26d821_c000001	1

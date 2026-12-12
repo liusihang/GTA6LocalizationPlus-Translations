@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Nabe's can't even swing it.	Nabe's连这事都搞不定。	네이브스는 그것조차 못 해내.	translate	R01322	listening_dancer_no	1	A	NPC闲聊 · listening_dancer_no_01	audio_6029fe000_1b65992b	00:00:00,160 --> 00:00:01,650	00:00:00,160 --> 00:00:01,650	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 986f24ed | Take / 版本: 1 | “Nabe's”的指代及“it”的具体所指不明。	npc/clips/clip-33	npc_audio_6029fe000_1b65992b_c000001	1

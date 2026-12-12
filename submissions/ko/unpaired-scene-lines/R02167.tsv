@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ah, no, sorry.	啊，不好意思，不行。	아, 아니, 미안.	translate	R02167	listening_bartender_no	1	A	NPC闲聊 · listening_bartender_no_01	audio_5159b5000_07e19335	00:00:00,120 --> 00:00:01,470	00:00:00,120 --> 00:00:01,470	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: f765eea9 | Take / 版本: 1	npc/clips/clip-63	npc_audio_5159b5000_07e19335_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hell no fuck. I look like.	没门儿！我他妈看着像什么人？	절대 안 되지. 씨발, 내가 뭐로 보여?	translate	R00671	listening_dancer_no	1	A	NPC闲聊 · listening_dancer_no_01	audio_601897000_1b65992b	00:00:00,240 --> 00:00:02,150	00:00:00,240 --> 00:00:02,150	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4da84119 | Take / 版本: 1 | ASR 断句疑似应为“Hell no, fuck I look like?”；后半句是反问，具体所指不明。	npc/clips/clip-5e	npc_audio_601897000_1b65992b_c000001	1

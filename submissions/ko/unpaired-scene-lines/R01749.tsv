@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up! I told you we should have took the blazer!	快点！我就说我们该开那辆Blazer的！	빨리! 블레이저 타고 가자고 했잖아!	translate	R01749	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3e7bbe000_0e5cb095	00:00:00,080 --> 00:00:02,810	00:00:00,080 --> 00:00:02,810	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c94cc4ae | Take / 版本: 1 | blazer 可能指车型，也可能指西装外套；此处按车辆理解。	npc/clips/clip-ee	npc_audio_3e7bbe000_0e5cb095_c000001	1

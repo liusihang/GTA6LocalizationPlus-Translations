@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yep.	对。	응.	translate	R01403	listening_bouncer_yes	1	A	NPC闲聊 · listening_bouncer_yes_01	audio_61c62f000_0e3940c0	00:00:00,080 --> 00:00:00,330	00:00:00,080 --> 00:00:00,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a166d867 | Take / 版本: 1	npc/clips/clip-42	npc_audio_61c62f000_0e3940c0_c000001	1

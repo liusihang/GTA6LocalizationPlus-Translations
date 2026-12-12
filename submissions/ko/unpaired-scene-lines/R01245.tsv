@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yeah, and.	嗯，然后呢？	그래, 그래서?	translate	R01245	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3d1b52000_0cca598a	00:00:00,240 --> 00:00:01,050	00:00:00,240 --> 00:00:01,050	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 8e0bfaab | Take / 版本: 1	npc/clips/clip-b5	npc_audio_3d1b52000_0cca598a_c000001	1

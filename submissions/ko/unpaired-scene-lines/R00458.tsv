@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, hurry up for we gotta sneak through the back.	嘿，快点，我们得从后面偷偷溜过去。	야, 빨리 와. 뒤로 몰래 들어가야 해.	translate	R00458	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_450ac5000_0e5cb095	00:00:00,080 --> 00:00:01,570	00:00:00,080 --> 00:00:01,570	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 353b32ea | Take / 版本: 1	npc/clips/clip-c1	npc_audio_450ac5000_0e5cb095_c000001	1

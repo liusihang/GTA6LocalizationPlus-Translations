@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Now not right.	现在不对。	지금은 아니지.	translate	R00561	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_57b687000_0e26d821	00:00:00,160 --> 00:00:01,330	00:00:00,160 --> 00:00:01,330	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 441f375c | Take / 版本: 1 | 原文句式不完整，“Now”的含义不确定。	npc/clips/clip-4b	npc_audio_57b687000_0e26d821_c000001	1

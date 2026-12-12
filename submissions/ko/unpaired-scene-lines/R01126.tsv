@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Um, stop you tripping.	呃，得了吧，你犯什么傻呢。	어휴, 그만해. 헛소리하네.	translate	R01126	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_479158000_0e26d821	00:00:00,160 --> 00:00:01,830	00:00:00,160 --> 00:00:01,830	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7e1ebff6 | Take / 版本: 1 | 原文可能是口语“Stop, you're tripping”，断句不确定。	npc/clips/clip-38	npc_audio_479158000_0e26d821_c000001	1

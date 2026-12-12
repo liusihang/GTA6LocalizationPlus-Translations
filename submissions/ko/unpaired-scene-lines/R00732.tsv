@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Okay, yes, level up.	好，对，升级！	그래, 좋았어. 한 단계 올라갔네.	translate	R00732	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3acb75000_1c5af547	00:00:00,320 --> 00:00:02,810	00:00:00,320 --> 00:00:02,810	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 53c707aa | Take / 版本: 1	npc/clips/clip-d0	npc_audio_3acb75000_1c5af547_c000001	1

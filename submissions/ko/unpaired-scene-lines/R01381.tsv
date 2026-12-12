@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You tweaking! I ain't gonna lie!	你疯了吧！说真的！	너 제정신 아니야! 진짜로!	translate	R01381	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_485d77000_0e26d821	00:00:00,240 --> 00:00:02,570	00:00:00,240 --> 00:00:02,570	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9e18065b | Take / 版本: 1	npc/clips/clip-01	npc_audio_485d77000_0e26d821_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wow! That s very, very interesting.	哇！那真是非常非常有意思。	와! 그거 정말, 정말 흥미롭네.	translate	R01427	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_5a1af6000_0cca598a	00:00:00,240 --> 00:00:04,830	00:00:00,240 --> 00:00:04,830	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a4af00af | Take / 版本: 1	npc/clips/clip-f4	npc_audio_5a1af6000_0cca598a_c000001	1

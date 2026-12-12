@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh wow you're so cool.	哇，你也太酷了吧。	우와, 너 정말 멋지다.	translate	R01031	listening_impressed_flirt	1	A	NPC闲聊 · listening_impressed_flirt_01	audio_60b039000_1aa01f07	00:00:00,160 --> 00:00:05,290	00:00:00,160 --> 00:00:05,290	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 75a81a08 | Take / 版本: 1	npc/clips/clip-8a	npc_audio_60b039000_1aa01f07_c000001	1

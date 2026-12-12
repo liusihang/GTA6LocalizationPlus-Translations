@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wait, seriously? Insane.	等等，真的假的？太离谱了。	잠깐, 진짜야? 미쳤네.	translate	R00617	listening_impressed_flirt	1	A	NPC闲聊 · listening_impressed_flirt_01	audio_60c590000_1aa01f07	00:00:00,160 --> 00:00:03,730	00:00:00,160 --> 00:00:03,730	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 49c25ecb | Take / 版本: 1	npc/clips/clip-ae	npc_audio_60c590000_1aa01f07_c000001	1

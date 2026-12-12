@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I know, but listen.	我知道，但你听我说。	알아, 근데 들어 봐.	translate	R02268	gang_chat_gossip_segue	1	A	NPC闲聊 · gang_chat_gossip_segue_01	audio_30ed72000_0bbbd760	00:00:00,120 --> 00:00:01,470	00:00:00,120 --> 00:00:01,470	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7e1af50d | Take / 版本: 1	npc/clips/clip-6a	npc_audio_30ed72000_0bbbd760_c000001	1
+Hola.	你好。	안녕.	translate	R02268	gang_chat_gossip_segue	2	A	NPC闲聊 · gang_chat_gossip_segue_02	audio_30ed72000_1b42766d	00:00:00,400 --> 00:00:00,630	00:00:02,174 --> 00:00:02,404	Voice / 声线: 7e1af50d | Take / 版本: 2	npc/clips/clip-1c	npc_audio_30ed72000_1b42766d_c000001	1

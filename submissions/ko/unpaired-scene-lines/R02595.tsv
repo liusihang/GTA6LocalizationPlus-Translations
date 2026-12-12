@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh yeah.	哦，对。	오, 그래.	translate	R02595	homeless_riff_weed_puff	1	A	NPC闲聊 · homeless_riff_weed_puff_01	audio_5361b4000_064071b1	00:00:03,360 --> 00:00:04,310	00:00:03,360 --> 00:00:04,310	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3bfe7a64 | Take / 版本: 1	npc/clips/clip-30	npc_audio_5361b4000_064071b1_c000001	1
+Good damn.	我靠。	제기랄.	translate	R02595	homeless_riff_weed_puff	2	A	NPC闲聊 · homeless_riff_weed_puff_02	audio_5361b4000_090bf74a	00:00:00,200 --> 00:00:01,210	00:00:04,814 --> 00:00:05,824	Voice / 声线: 3bfe7a64 | Take / 版本: 2 | “Good damn”疑为“God damn”的识别误差，按感叹语气理解。	npc/clips/clip-4a	npc_audio_5361b4000_090bf74a_c000001	1

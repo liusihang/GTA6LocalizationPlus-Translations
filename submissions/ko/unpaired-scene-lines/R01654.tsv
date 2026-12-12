@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+What? That's crazy!	什么？这也太疯狂了吧！	뭐? 미쳤네!	translate	R01654	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_605dde000_1c5af547	00:00:00,240 --> 00:00:02,790	00:00:00,240 --> 00:00:02,790	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: bd3489e3 | Take / 版本: 1	npc/clips/clip-ef	npc_audio_605dde000_1c5af547_c000001	1

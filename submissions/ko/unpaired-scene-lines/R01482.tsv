@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I'm obsessed.	我迷死了。	완전 빠져 버렸어.	translate	R01482	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_6370d2000_1c5af547	00:00:00,080 --> 00:00:01,090	00:00:00,080 --> 00:00:01,090	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a94caff4 | Take / 版本: 1	npc/clips/clip-27	npc_audio_6370d2000_1c5af547_c000001	1

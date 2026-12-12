@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Come on, let's take a dip.	来，下水泡泡。	어서, 물에 들어가자.	translate	NW0164	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_3545f3000_1b994f60	00:00:00,120 --> 00:00:02,350	00:00:00,120 --> 00:00:02,350	独立录音，保留各段的声线和录音版本 | Voice / 声线: 59ba174f | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-b2	npc_audio_3545f3000_1b994f60_c000001	1

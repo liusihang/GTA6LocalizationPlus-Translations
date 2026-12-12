@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You hungry baby. You want cheeseburger.	饿了吗，宝宝？想吃芝士汉堡吗？	배고파, 애기야? 치즈버거 먹을래?	translate	NW0174	NPC · 遛狗 · dogwalker_walk_chat_to_dog_03	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_03	audio_37adef000_12e675ca	00:00:00,160 --> 00:00:03,090	00:00:00,160 --> 00:00:03,090	独立录音，保留各段的声线和录音版本 | Voice / 声线: 80210d3f | Part / 原片段: 1 | Take / 版本: 3	npc/clips/clip-59	npc_audio_37adef000_12e675ca_c000001	1

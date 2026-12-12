@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up! The survival of the human species is up to us!	快点！人类的存亡就看咱们的了！	빨리 와! 인류의 생존이 우리에게 달렸다고!	translate	R00488	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_456fbb000_0e5cb095	00:00:00,080 --> 00:00:03,310	00:00:00,080 --> 00:00:03,310	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3a720584 | Take / 版本: 1	npc/clips/clip-68	npc_audio_456fbb000_0e5cb095_c000001	1

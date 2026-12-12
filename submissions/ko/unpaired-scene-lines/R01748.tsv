@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hey, come on, stop capping.	嘿，得了吧，别瞎编了。	야, 제발 구라 좀 그만 쳐.	translate	R01748	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3e7bbe000_0e26d821	00:00:00,240 --> 00:00:02,490	00:00:00,240 --> 00:00:02,490	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c94cc4ae | Take / 版本: 1	npc/clips/clip-fa	npc_audio_3e7bbe000_0e26d821_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Market won't wait for us guys, let's hustle.	市场可不等人，伙计们，赶紧行动！	시장은 우리를 기다려 주지 않아. 다들 서두르자.	translate	R00985	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_345678000_0e5cb095	00:00:00,120 --> 00:00:01,930	00:00:00,120 --> 00:00:01,930	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 71cc8765 | Take / 版本: 1	npc/clips/clip-19	npc_audio_345678000_0e5cb095_c000001	1

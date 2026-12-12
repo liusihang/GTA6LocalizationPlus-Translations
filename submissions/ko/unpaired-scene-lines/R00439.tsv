@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, let's go. You know how to move when it's time to eat.	哦，走吧！一到吃饭的时候，你动作倒挺麻利啊。	아, 가자. 먹을 때 되면 어떻게 움직여야 하는지 알잖아.	translate	R00439	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_497c55000_0e5cb095	00:00:00,080 --> 00:00:02,590	00:00:00,080 --> 00:00:02,590	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 32cc01ec | Take / 版本: 1	npc/clips/clip-30	npc_audio_497c55000_0e5cb095_c000001	1

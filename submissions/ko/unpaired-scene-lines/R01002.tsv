@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+nah can't do that.	不行，办不到。	아니, 그건 못 해.	translate	R01002	listening_bartender_no	1	A	NPC闲聊 · listening_bartender_no_01	audio_62b128000_07e19335	00:00:00,160 --> 00:00:01,510	00:00:00,160 --> 00:00:01,510	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 730b75be | Take / 版本: 1	npc/clips/clip-b1	npc_audio_62b128000_07e19335_c000001	1

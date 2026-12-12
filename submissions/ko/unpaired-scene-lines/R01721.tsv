@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Always doing too much. Now we gotta fucking rush.	老是搞那么多事，现在咱们他妈的得赶时间了。	맨날 일을 너무 벌여. 이제 씨발 서둘러야 하잖아.	translate	R01721	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_4bd4e2000_0e5cb095	00:00:00,120 --> 00:00:03,370	00:00:00,120 --> 00:00:03,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c404b4f6 | Take / 版本: 1	npc/clips/clip-98	npc_audio_4bd4e2000_0e5cb095_c000001	1

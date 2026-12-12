@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R03375	gang_riff_depressant_chill	1	A	NPC闲聊 · gang_riff_depressant_chill_01	audio_5f04f0000_0843ec04			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: dc87379e | Take / 版本: 1			
+Bro.	哥们儿。	야.	translate	R03375	gang_riff_depressant_chill	2	A	NPC闲聊 · gang_riff_depressant_chill_02	audio_5f04f0000_1f8ada59	00:00:00,200 --> 00:00:01,110	00:00:02,854 --> 00:00:03,764	Voice / 声线: dc87379e | Take / 版本: 2	npc/clips/clip-ad	npc_audio_5f04f0000_1f8ada59_c000001	1
+Mmm, ya, claro.	嗯，是啊，当然。	음, 그래, 당연하지.	translate	R03375	gang_riff_depressant_chill	3	A	NPC闲聊 · gang_riff_depressant_chill_03	audio_5f04f0000_04d1251f	00:00:00,160 --> 00:00:04,150	00:00:04,227 --> 00:00:08,217	Voice / 声线: dc87379e | Take / 版本: 3	npc/clips/clip-6e	npc_audio_5f04f0000_04d1251f_c000001	1

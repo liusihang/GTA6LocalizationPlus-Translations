@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ah, this is nice.	啊，真惬意。	아, 좋다.	translate	Q02268	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_3971aa000_10326bf0	00:00:00,160 --> 00:00:04,150	00:00:00,160 --> 00:00:04,150	按应答语境归组，优先搭配不同声线 | Voice / 声线: 910572c3 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-64	npc_audio_3971aa000_10326bf0_c000001	1
+			context-only	Q02268	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_417878000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 87ce4f09 | Part / 原片段: 1 | Take / 版本: 1			

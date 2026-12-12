@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yep, another day in doggy paradise.	是啊，狗狗天堂里又是一天。	그래, 오늘도 강아지 천국에서 하루를 보내는구나.	translate	NW0248	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	audio_407849000_00a1d141	00:00:00,160 --> 00:00:03,050	00:00:00,160 --> 00:00:03,050	独立录音，保留各段的声线和录音版本 | Voice / 声线: 8ad346d6 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-4c	npc_audio_407849000_00a1d141_c000001	1

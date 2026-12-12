@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh shit!	我操！	오, 씨발!	translate	R01828	listening_belief	1	A	NPC闲聊 · listening_belief_01	audio_30a924000_1c0213c6	00:00:00,160 --> 00:00:01,610	00:00:00,160 --> 00:00:01,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: d1190d22 | Take / 版本: 1	npc/clips/clip-cb	npc_audio_30a924000_1c0213c6_c000001	1
+For real?	真的假的？	진짜?	translate	R01828	listening_belief	2	A	NPC闲聊 · listening_belief_02	audio_30a924000_094a6e56	00:00:00,080 --> 00:00:00,850	00:00:01,994 --> 00:00:02,764	Voice / 声线: d1190d22 | Take / 版本: 2	npc/clips/clip-22	npc_audio_30a924000_094a6e56_c000001	1

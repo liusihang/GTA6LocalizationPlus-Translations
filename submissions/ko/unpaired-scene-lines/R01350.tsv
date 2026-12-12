@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Okay, that's actually insane.	好吧，这也太疯狂了。	그래, 그건 진짜 미쳤네.	translate	R01350	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3e118f000_1c5af547	00:00:00,160 --> 00:00:02,030	00:00:00,160 --> 00:00:02,030	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9ac4aa4f | Take / 版本: 1	npc/clips/clip-12	npc_audio_3e118f000_1c5af547_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+We gotta get you to the groomers this week.	这周咱们得带你去做个美容。	이번 주에는 너 미용실에 데려가야겠다.	translate	NW0238	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	audio_3ee1eb000_1cbdc97b	00:00:00,640 --> 00:00:02,950	00:00:00,640 --> 00:00:02,950	独立录音，保留各段的声线和录音版本 | Voice / 声线: b9863d7a | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-63	npc_audio_3ee1eb000_1cbdc97b_c000001	1

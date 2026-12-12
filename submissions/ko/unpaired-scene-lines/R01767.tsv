@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I told you to set your damn alarm!	我叫你把闹钟他妈的设好！	내가 빌어먹을 알람 맞추라고 했잖아!	translate	R01767	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3a5bc6000_0e5cb095	00:00:00,080 --> 00:00:01,730	00:00:00,080 --> 00:00:01,730	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: cb037004 | Take / 版本: 1	npc/clips/clip-a6	npc_audio_3a5bc6000_0e5cb095_c000001	1

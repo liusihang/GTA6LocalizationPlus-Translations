@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+damn far out.	我操，太牛逼了。	씨발, 끝내주네.	translate	R01113	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_620ef1000_1c5af547	00:00:00,320 --> 00:00:01,750	00:00:00,320 --> 00:00:01,750	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7d6a66c7 | Take / 版本: 1	npc/clips/clip-d1	npc_audio_620ef1000_1c5af547_c000001	1

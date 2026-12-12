@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ajá.	嗯哼。	응.	translate	R00175	listening_mutter	1	A	NPC闲聊 · listening_mutter_01	audio_306966000_0ef88ed1	00:00:00,120 --> 00:00:00,850	00:00:00,120 --> 00:00:00,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 1464f868 | Take / 版本: 1	npc/clips/clip-70	npc_audio_306966000_0ef88ed1_c000001	1
+			context-only	R00175	listening_mutter	2	A	NPC闲聊 · listening_mutter_02	audio_306966000_1ca72a2e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 1464f868 | Take / 版本: 2			

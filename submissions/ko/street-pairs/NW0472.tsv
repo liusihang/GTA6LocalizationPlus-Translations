@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Please, can we take a dip?	求你了，咱能下水泡一会儿吗？	제발, 물에 좀 들어가자.	translate	NW0472	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_4faec8000_1b994f60	00:00:00,200 --> 00:00:01,990	00:00:00,200 --> 00:00:01,990	独立录音，保留各段的声线和录音版本 | Voice / 声线: 2b6e48f9 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-f6	npc_audio_4faec8000_1b994f60_c000001	1

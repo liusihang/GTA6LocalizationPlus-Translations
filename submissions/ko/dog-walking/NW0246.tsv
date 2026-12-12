@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Who's my number one dog? Who is it?	谁是我的头号狗狗呀？是谁呀？	내가 제일 좋아하는 강아지가 누구지? 누구야?	translate	NW0246	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	audio_3eff8e000_1cbdc97b	00:00:00,080 --> 00:00:02,750	00:00:00,080 --> 00:00:02,750	独立录音，保留各段的声线和录音版本 | Voice / 声线: f5fe17e2 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-00	npc_audio_3eff8e000_1cbdc97b_c000001	1

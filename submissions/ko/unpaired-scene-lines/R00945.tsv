@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, oh no.	哦，哦不。	어, 아, 안 돼.	translate	R00945	listening_waitstaff_no	1	A	NPC闲聊 · listening_waitstaff_no_01	audio_5af286000_02ee633b	00:00:00,160 --> 00:00:01,350	00:00:00,160 --> 00:00:01,350	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6c21b11f | Take / 版本: 1	npc/clips/clip-f7	npc_audio_5af286000_02ee633b_c000001	1

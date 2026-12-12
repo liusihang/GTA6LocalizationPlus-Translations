@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, for real?	哦，真的吗？	아, 진짜로?	translate	R02054	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_470988000_0cca598a	00:00:00,160 --> 00:00:01,630	00:00:00,160 --> 00:00:01,630	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ed538178 | Take / 版本: 1	npc/clips/clip-f6	npc_audio_470988000_0cca598a_c000001	1

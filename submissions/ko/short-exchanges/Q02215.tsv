@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I'm just out here soaking my feet in freedom.	我就在这儿用自由泡泡脚。	난 그냥 여기서 자유에 발을 담그고 있는 거야.	translate	Q02215	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_3b1786000_10326bf0	00:00:01,800 --> 00:00:05,210	00:00:01,800 --> 00:00:05,210	按应答语境归组，优先搭配不同声线 | Voice / 声线: 6c8763bb | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-3a	npc_audio_3b1786000_10326bf0_c000001	1
+			context-only	Q02215	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_41afc0000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 64ae229c | Part / 原片段: 1 | Take / 版本: 1			

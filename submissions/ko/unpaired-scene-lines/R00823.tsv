@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh shit.	我操。	어, 씨발.	translate	R00823	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_5126bd000_0cca598a	00:00:00,120 --> 00:00:01,070	00:00:00,120 --> 00:00:01,070	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5d8f83f8 | Take / 版本: 1	npc/clips/clip-aa	npc_audio_5126bd000_0cca598a_c000001	1

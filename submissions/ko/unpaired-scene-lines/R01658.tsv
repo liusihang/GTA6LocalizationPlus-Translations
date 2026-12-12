@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+What no.	什么？不啊。	뭐? 아니야.	translate	R01658	listening_dancer_no	1	A	NPC闲聊 · listening_dancer_no_01	audio_609ae7000_1b65992b	00:00:00,160 --> 00:00:00,910	00:00:00,160 --> 00:00:00,910	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: bde43144 | Take / 版本: 1 | 原文断句不明，按“What? No.”理解。	npc/clips/clip-2c	npc_audio_609ae7000_1b65992b_c000001	1

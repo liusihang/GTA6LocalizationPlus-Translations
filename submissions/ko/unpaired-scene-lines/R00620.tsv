@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You for real?	真的假的？	진짜야?	translate	R00620	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_42aa43000_1c5af547	00:00:00,080 --> 00:00:00,830	00:00:00,080 --> 00:00:00,830	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4a287fa4 | Take / 版本: 1	npc/clips/clip-ab	npc_audio_42aa43000_1c5af547_c000001	1

@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Every day need to be like this.	每天都该这样。	매일 이랬으면 좋겠어.	translate	Q02144	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_3ccb1c000_10326bf0	00:00:01,720 --> 00:00:03,590	00:00:01,720 --> 00:00:03,590	按应答语境归组，优先搭配不同声线 | Voice / 声线: 3e07fb3f | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-98	npc_audio_3ccb1c000_10326bf0_c000001	1
+			context-only	Q02144	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_45d86c000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 35baf99b | Part / 原片段: 1 | Take / 版本: 1			

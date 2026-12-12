@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"Mediocre day, right, girl?"""	今天也就一般般，对吧，小姑娘？	그저 그런 날이지, 얘야?	translate	NW0449	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	audio_4d3358000_1cbdc97b	00:00:00,080 --> 00:00:01,590	00:00:00,080 --> 00:00:01,590	独立录音，保留各段的声线和录音版本 | Voice / 声线: 6124bb7d | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-e8	npc_audio_4d3358000_1cbdc97b_c000001	1

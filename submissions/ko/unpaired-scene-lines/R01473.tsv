@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No way.	不可能吧。	말도 안 돼.	translate	R01473	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_48d1fb000_0e26d821	00:00:01,000 --> 00:00:01,730	00:00:01,000 --> 00:00:01,730	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a8c4bb68 | Take / 版本: 1	npc/clips/clip-59	npc_audio_48d1fb000_0e26d821_c000001	1

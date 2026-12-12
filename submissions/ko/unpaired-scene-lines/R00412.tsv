@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Sound like a tall tale to me.	我听着像是瞎编的故事。	내가 듣기엔 지어낸 얘기 같은데.	translate	R00412	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_484433000_0e26d821	00:00:01,820 --> 00:00:03,610	00:00:01,820 --> 00:00:03,610	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 2ea5bea1 | Take / 版本: 1	npc/clips/clip-e1	npc_audio_484433000_0e26d821_c000001	1

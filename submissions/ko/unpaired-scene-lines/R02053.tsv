@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, I then I see you.	哦，我……然后我就看见你了。	아, 그럼 네가 보이네.	translate	R02053	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_470988000_1c5af547	00:00:00,160 --> 00:00:02,410	00:00:00,160 --> 00:00:02,410	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ed538178 | Take / 版本: 1 | 原文“I then I”有重复或断句，按口语磕绊处理。	npc/clips/clip-a8	npc_audio_470988000_1c5af547_c000001	1

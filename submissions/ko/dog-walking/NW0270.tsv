@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Where you wanna go today, huh?	今天想去哪儿啊，嗯？	오늘은 어디 가고 싶어, 응?	translate	NW0270	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	audio_410116000_1cbdc97b	00:00:00,080 --> 00:00:01,250	00:00:00,080 --> 00:00:01,250	独立录音，保留各段的声线和录音版本 | Voice / 声线: cc0c4c9f | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-a4	npc_audio_410116000_1cbdc97b_c000001	1

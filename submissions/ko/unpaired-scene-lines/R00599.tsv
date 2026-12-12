@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Puff, get real.	切，得了吧。	흥, 현실적으로 생각해.	translate	R00599	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_4b4ca4000_0e26d821	00:00:00,080 --> 00:00:01,870	00:00:00,080 --> 00:00:01,870	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 47da012a | Take / 版本: 1 | Puff 暂按不屑的喷气声理解，也可能是称呼，语境不足。	npc/clips/clip-55	npc_audio_4b4ca4000_0e26d821_c000001	1

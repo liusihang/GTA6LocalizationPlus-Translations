@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+嗯，no。	嗯，不。	음, 아니.	translate	R01951	listening_bartender_no	1	A	NPC闲聊 · listening_bartender_no_01	audio_6237a4000_07e19335	00:00:00,120 --> 00:00:01,090	00:00:00,120 --> 00:00:01,090	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: df03e465 | Take / 版本: 1	npc/clips/clip-1f	npc_audio_6237a4000_07e19335_c000001	1

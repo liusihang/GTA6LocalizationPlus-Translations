@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+So pick up the pace. Come on.	那就加快点，快点。	그러니까 좀 빨리 가. 어서.	translate	R00785	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_5c21fd000_0e5cb095	00:00:00,120 --> 00:00:01,850	00:00:00,120 --> 00:00:01,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5ac1700a | Take / 版本: 1	npc/clips/clip-26	npc_audio_5c21fd000_0e5cb095_c000001	1

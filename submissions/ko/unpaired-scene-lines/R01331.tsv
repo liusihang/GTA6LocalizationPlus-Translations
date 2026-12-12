@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh you so dope tell me more.	哇，你也太酷了吧，快再跟我讲讲。	너 진짜 멋지다. 더 얘기해 줘.	translate	R01331	listening_impressed_flirt	1	A	NPC闲聊 · listening_impressed_flirt_01	audio_603931000_1aa01f07	00:00:00,240 --> 00:00:03,390	00:00:00,240 --> 00:00:03,390	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 98c1eded | Take / 版本: 1	npc/clips/clip-c1	npc_audio_603931000_1aa01f07_c000001	1

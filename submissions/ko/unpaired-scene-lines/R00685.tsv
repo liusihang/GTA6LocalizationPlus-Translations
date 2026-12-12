@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Dog, what the fuck is you talking about?	哥们儿，你他妈在说什么呢？	야, 대체 무슨 개소리 하는 거야?	translate	R00685	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_414986000_0e26d821	00:00:00,120 --> 00:00:02,130	00:00:00,120 --> 00:00:02,130	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4e846a21 | Take / 版本: 1	npc/clips/clip-35	npc_audio_414986000_0e26d821_c000001	1

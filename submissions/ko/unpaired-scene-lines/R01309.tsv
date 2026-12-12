@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+뭐 씨.	啥啊，操。	뭐, 씨.	translate	R01309	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3af347000_0e26d821	00:00:00,040 --> 00:00:00,890	00:00:00,040 --> 00:00:00,890	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 95cc6b90 | Take / 版本: 1 | “씨”可作韩语粗口的省略形式，此处按骂声处理。	npc/clips/clip-fe	npc_audio_3af347000_0e26d821_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+That's weak shit.	这他妈也太逊了。	존나 시시하네.	translate	R00206	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_480f7a000_0e26d821	00:00:00,400 --> 00:00:01,490	00:00:00,400 --> 00:00:01,490	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 17addf32 | Take / 版本: 1	npc/clips/clip-d8	npc_audio_480f7a000_0e26d821_c000001	1

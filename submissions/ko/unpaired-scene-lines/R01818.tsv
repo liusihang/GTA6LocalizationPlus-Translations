@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, fuck it up then.	哟，那你他妈就放开了秀吧！	오, 그럼 제대로 보여 줘!	translate	R01818	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_4206be000_1c5af547	00:00:00,120 --> 00:00:01,770	00:00:00,120 --> 00:00:01,770	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: cfcdd370 | Take / 版本: 1 | “fuck it up”可作兴奋的鼓励，也可指把事情搞砸；此处按前者理解。	npc/clips/clip-b2	npc_audio_4206be000_1c5af547_c000001	1

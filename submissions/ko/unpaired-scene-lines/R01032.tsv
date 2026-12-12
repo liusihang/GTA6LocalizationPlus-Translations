@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, yeah?	哦，是吗？	오, 그래?	translate	R01032	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_60b039000_0cca598a	00:00:00,120 --> 00:00:01,030	00:00:00,120 --> 00:00:01,030	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 75a81a08 | Take / 版本: 1	npc/clips/clip-84	npc_audio_60b039000_0cca598a_c000001	1

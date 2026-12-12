@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Are you sure you want to go this way, boy?	你确定要走这边吗，小伙计？	정말 이쪽으로 가고 싶은 거야, 아가?	translate	NW0620	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_01	audio_551827000_1cbdc97b	00:00:00,160 --> 00:00:02,130	00:00:00,160 --> 00:00:02,130	独立录音，保留各段的声线和录音版本 | Voice / 声线: 7d4e23ca | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-e8	npc_audio_551827000_1cbdc97b_c000001	1

@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R03167	gang_riff_depressant_chill	1	A	NPC闲聊 · gang_riff_depressant_chill_01	audio_4e99de000_0843ec04			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: b5c6335b | Take / 版本: 1			
+Shit's hitting, bro.	这玩意儿起劲了，兄弟。	약발 오는데, 친구.	translate	R03167	gang_riff_depressant_chill	2	A	NPC闲聊 · gang_riff_depressant_chill_02	audio_4e99de000_1f8ada59	00:00:01,160 --> 00:00:02,650	00:00:03,574 --> 00:00:05,063	Voice / 声线: b5c6335b | Take / 版本: 2	npc/clips/clip-b7	npc_audio_4e99de000_1f8ada59_c000001	1
+			context-only	R03167	gang_riff_depressant_chill	3	A	NPC闲聊 · gang_riff_depressant_chill_03	audio_4e99de000_04d1251f			No transcript for this clip / 此音轨无字幕 | Voice / 声线: b5c6335b | Take / 版本: 3			

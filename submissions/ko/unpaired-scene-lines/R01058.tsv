@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I almost don't believe it.	我简直不敢相信。	거의 못 믿겠어.	translate	R01058	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_4be824000_1c5af547	00:00:00,120 --> 00:00:01,430	00:00:00,120 --> 00:00:01,430	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7782c47f | Take / 版本: 1	npc/clips/clip-f8	npc_audio_4be824000_1c5af547_c000001	1

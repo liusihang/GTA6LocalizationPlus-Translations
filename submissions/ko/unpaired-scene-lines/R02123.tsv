@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+もし。	如果……	만약에…	translate	R02123	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_522b2c000_0e26d821	00:00:00,280 --> 00:00:00,870	00:00:00,280 --> 00:00:00,870	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: f3e1d1a6 | Take / 版本: 1 | 日语“もし”单独出现时通常表示假设，也可能是未说完的招呼语；缺少上下文，无法确定。	npc/clips/clip-26	npc_audio_522b2c000_0e26d821_c000001	1

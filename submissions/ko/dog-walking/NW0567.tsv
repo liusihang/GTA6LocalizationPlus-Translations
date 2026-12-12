@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+This is good for you. You should thank me.	这对你有好处。你该谢谢我才对。	너한테 좋은 거야. 나한테 감사해야지.	translate	NW0567	NPC · 遛狗 · dogwalker_jog_chat_to_dog_01	1	INITIATOR	NPC · 遛狗 · dogwalker_jog_chat_to_dog_01	audio_543e7f000_05161ba0	00:00:02,560 --> 00:00:05,570	00:00:02,560 --> 00:00:05,570	独立录音，保留各段的声线和录音版本 | Voice / 声线: a7ee66d1 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-2a	npc_audio_543e7f000_05161ba0_c000001	1

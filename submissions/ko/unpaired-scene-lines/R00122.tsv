@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Alas kat bawah situ.	在那下面垫一下。	거기 밑에 뭐 좀 받쳐 놔.	translate	R00122	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_36c312000_0e5cb095	00:00:00,080 --> 00:00:01,150	00:00:00,080 --> 00:00:01,150	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 0cce62f0 | Take / 版本: 1 | “Alas”也可指垫子，此处按动作理解。	npc/clips/clip-33	npc_audio_36c312000_0e5cb095_c000001	1

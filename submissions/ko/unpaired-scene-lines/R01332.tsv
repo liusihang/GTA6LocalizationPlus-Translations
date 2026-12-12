@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Uh uh, you for real?	不是吧，你说真的？	아니, 진짜야?	translate	R01332	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_603931000_0cca598a	00:00:00,120 --> 00:00:01,390	00:00:00,120 --> 00:00:01,390	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 98c1eded | Take / 版本: 1	npc/clips/clip-5b	npc_audio_603931000_0cca598a_c000001	1

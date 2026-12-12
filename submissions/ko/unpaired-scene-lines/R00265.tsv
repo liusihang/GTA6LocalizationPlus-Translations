@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Bye yo.	拜了啊。	잘 가, 야.	translate	R00265	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_445bc3000_1c5af547	00:00:00,080 --> 00:00:00,690	00:00:00,080 --> 00:00:00,690	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 1ffd8743 | Take / 版本: 1 | “Bye yo”表述不常见，暂按口语道别理解。	npc/clips/clip-e6	npc_audio_445bc3000_1c5af547_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You on the other side of crazy.	你他妈病得不轻啊！	너는 미쳐도 한참 미쳤구나.	translate	R01885	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_5610f2000_0e26d821	00:00:00,120 --> 00:00:01,850	00:00:00,120 --> 00:00:01,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: d9690f18 | Take / 版本: 1	npc/clips/clip-79	npc_audio_5610f2000_0e26d821_c000001	1

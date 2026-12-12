@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No bullshit?	不是他妈扯淡吧？	구라 아니지?	translate	R01670	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_42bd16000_0cca598a	00:00:00,120 --> 00:00:00,950	00:00:00,120 --> 00:00:00,950	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: be717e56 | Take / 版本: 1	npc/clips/clip-ce	npc_audio_42bd16000_0cca598a_c000001	1

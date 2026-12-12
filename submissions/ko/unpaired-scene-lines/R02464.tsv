@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+海边。	海边。	해변.	translate	R02464	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_50695f000_1e0b39c6	00:00:00,760 --> 00:00:01,470	00:00:00,760 --> 00:00:01,470	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 23c79b3a | Take / 版本: 1	npc/clips/clip-21	npc_audio_50695f000_1e0b39c6_c000001	1
+			context-only	R02464	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_50695f000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 23c79b3a | Take / 版本: 2			
+			context-only	R02464	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_50695f000_0485c6bb			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 23c79b3a | Take / 版本: 3			

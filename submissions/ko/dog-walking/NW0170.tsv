@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You got something in your mouth.	你嘴里叼了什么东西。	입에 뭐 물고 있네.	translate	NW0170	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	audio_37adef000_00a1d141	00:00:00,080 --> 00:00:01,170	00:00:00,080 --> 00:00:01,170	独立录音，保留各段的声线和录音版本 | Voice / 声线: 80210d3f | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-25	npc_audio_37adef000_00a1d141_c000001	1

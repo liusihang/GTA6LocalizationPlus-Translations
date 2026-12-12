@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Ay, you for real.	哎，你说真的？	야, 진짜야?	translate	R01019	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3ae499000_0cca598a	00:00:00,080 --> 00:00:00,970	00:00:00,080 --> 00:00:00,970	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 74c8f4aa | Take / 版本: 1	npc/clips/clip-ec	npc_audio_3ae499000_0cca598a_c000001	1

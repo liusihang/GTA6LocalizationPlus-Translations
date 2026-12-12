@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Stop looking at me like that. I want a treat too.	别那样看着我，我也想吃零食。	그렇게 쳐다보지 마. 나도 간식 먹고 싶단 말이야.	translate	NW0186	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	audio_386e25000_00a1d141	00:00:00,160 --> 00:00:02,590	00:00:00,160 --> 00:00:02,590	独立录音，保留各段的声线和录音版本 | Voice / 声线: 0779a80d | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-7b	npc_audio_386e25000_00a1d141_c000001	1

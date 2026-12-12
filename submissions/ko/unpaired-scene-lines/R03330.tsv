@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+			context-only	R03330	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_4de94f000_1e0b39c6			按声线和事件归组，保留原始发言和备选版本 | No transcript for this clip / 此音轨无字幕 | Voice / 声线: d1b59cf4 | Take / 版本: 1			
+			context-only	R03330	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_4de94f000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: d1b59cf4 | Take / 版本: 2			
+Okay, I'm done.	好了，我完事了。	좋아, 다 했어.	translate	R03330	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_4de94f000_0485c6bb	00:00:02,920 --> 00:00:03,890	00:00:17,287 --> 00:00:18,257	Voice / 声线: d1b59cf4 | Take / 版本: 3	npc/clips/clip-65	npc_audio_4de94f000_0485c6bb_c000001	1

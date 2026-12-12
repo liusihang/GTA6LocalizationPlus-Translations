@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+¡Uf! ¡Tan potente!	嚯！劲儿真大！	으! 엄청 강렬하네!	translate	R03518	elderly_riff_weed_puff	1	A	NPC闲聊 · elderly_riff_weed_puff_01	audio_4d4c78000_15ee7ece	00:00:00,000 --> 00:00:03,030	00:00:00,000 --> 00:00:03,030	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: fbbcf0e6 | Take / 版本: 1	npc/clips/clip-cc	npc_audio_4d4c78000_15ee7ece_c000001	1
+你好。	你好。	안녕.	translate	R03518	elderly_riff_weed_puff	2	A	NPC闲聊 · elderly_riff_weed_puff_02	audio_4d4c78000_176301b8	00:00:02,260 --> 00:00:02,850	00:00:05,594 --> 00:00:06,184	Voice / 声线: fbbcf0e6 | Take / 版本: 2	npc/clips/clip-61	npc_audio_4d4c78000_176301b8_c000001	1

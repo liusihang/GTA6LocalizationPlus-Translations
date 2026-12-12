@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+The fruits of our labor, you know.	咱们的劳动成果嘛，你懂的。	우리 노동의 결실이잖아, 알지.	translate	Q02275	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_492910000_10326bf0	00:00:01,040 --> 00:00:02,910	00:00:01,040 --> 00:00:02,910	按应答语境归组，优先搭配不同声线 | Voice / 声线: 981eb09b | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-72	npc_audio_492910000_10326bf0_c000001	1
+			context-only	Q02275	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_407849000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 8ad346d6 | Part / 原片段: 1 | Take / 版本: 1			

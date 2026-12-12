@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Stop all that flogging, yo.	别在那儿瞎吹了，哥们。	야, 허풍 좀 그만 떨어.	translate	R00322	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3f3177000_0e26d821	00:00:00,640 --> 00:00:02,010	00:00:00,640 --> 00:00:02,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 26420773 | Take / 版本: 1 | “flogging”可能是俚语“flodging”，指吹牛或扯谎；此处结合语境按吹牛理解。	npc/clips/clip-f6	npc_audio_3f3177000_0e26d821_c000001	1

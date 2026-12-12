@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+こんにゃ。	孔尼亚。	안녕.	translate	R01501	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_4b1107000_1c5af547	00:00:00,120 --> 00:00:00,930	00:00:00,120 --> 00:00:00,930	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: accfc043 | Take / 版本: 1 | 原文「こんにゃ」含义不明，暂按发音处理，无法确认是否为断词或问候。	npc/clips/clip-ef	npc_audio_4b1107000_1c5af547_c000001	1

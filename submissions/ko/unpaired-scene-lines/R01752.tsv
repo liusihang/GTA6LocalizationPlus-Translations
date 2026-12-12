@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh shit work.	卧槽，工作啊。	와, 씨발. 일?	translate	R01752	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_49e722000_0cca598a	00:00:00,160 --> 00:00:01,490	00:00:00,160 --> 00:00:01,490	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ca06fbaf | Take / 版本: 1 | ASR 中 work 的含义及断句不明，暂按“工作”理解，不排除误识别。	npc/clips/clip-ad	npc_audio_49e722000_0cca598a_c000001	1

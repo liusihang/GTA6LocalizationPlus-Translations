@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+She get you to a higher plane.	她能带你升入更高的境界。	그 여자가 널 더 높은 경지로 이끌어 줄 거야.	translate	R03378	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_5f04f0000_1e0b39c6	00:00:02,920 --> 00:00:05,550	00:00:02,920 --> 00:00:05,550	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: dc87379e | Take / 版本: 1	npc/clips/clip-f2	npc_audio_5f04f0000_1e0b39c6_c000001	1
+			context-only	R03378	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_5f04f0000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: dc87379e | Take / 版本: 2			
+			context-only	R03378	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_5f04f0000_0485c6bb			No transcript for this clip / 此音轨无字幕 | Voice / 声线: dc87379e | Take / 版本: 3			

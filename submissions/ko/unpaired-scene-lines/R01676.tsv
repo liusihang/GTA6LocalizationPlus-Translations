@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, don't be naive.	哦，别这么天真。	아, 순진하게 굴지 마.	translate	R01676	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_472bb5000_0e26d821	00:00:00,080 --> 00:00:01,370	00:00:00,080 --> 00:00:01,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: bede1f79 | Take / 版本: 1	npc/clips/clip-e1	npc_audio_472bb5000_0e26d821_c000001	1

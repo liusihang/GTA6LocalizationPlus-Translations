@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Say something interesting for once.	你就不能说点有意思的，哪怕就一次？	한 번이라도 좀 재밌는 얘기 해 봐.	translate	R02102	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_4cd91d000_0e26d821	00:00:00,880 --> 00:00:02,770	00:00:00,880 --> 00:00:02,770	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: f09485d8 | Take / 版本: 1	npc/clips/clip-ff	npc_audio_4cd91d000_0e26d821_c000001	1

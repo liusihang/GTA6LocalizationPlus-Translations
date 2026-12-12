@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yo, one of y'all took my lighter again, dawg.	嘿，你们谁又拿了我的打火机啊，哥们儿。	야, 너희 중 하나가 또 내 라이터 가져갔지, 친구.	translate	Q06009	listening_setup_group / listening_bored	1	A	NPC闲聊 · listening_setup_group_01	audio_4da93a000_1d708674	00:00:00,120 --> 00:00:01,870	00:00:00,120 --> 00:00:01,870	按应答语境归组，优先搭配不同声线 | Voice / 声线: e5f620c3 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-54	npc_audio_4da93a000_1d708674_c000001	1
+			context-only	Q06009	listening_setup_group / listening_bored	2	B	NPC闲聊 · listening_bored_01	audio_4330b2000_09caf63e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: c10661fb | Part / 原片段: 1 | Take / 版本: 1			

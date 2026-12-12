@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Okay, I like that!	好啊，这个我喜欢！	그래, 마음에 드네!	translate	R00012	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3ab31c000_1c5af547	00:00:00,280 --> 00:00:01,670	00:00:00,280 --> 00:00:01,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 012ba730 | Take / 版本: 1	npc/clips/clip-a8	npc_audio_3ab31c000_1c5af547_c000001	1

@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+All right.	好吧。	좋아.	translate	R03373	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_51c361000_1e0b39c6	00:00:02,490 --> 00:00:02,950	00:00:02,490 --> 00:00:02,950	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: dc86f2f7 | Take / 版本: 1	npc/clips/clip-e6	npc_audio_51c361000_1e0b39c6_c000001	1
+Shit, those guys know their shit.	操，那帮家伙还真他妈懂行。	젠장, 저 사람들 진짜 잘 아네.	translate	R03373	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_51c361000_0f915cd3	00:00:05,560 --> 00:00:07,710	00:00:08,814 --> 00:00:10,964	Voice / 声线: dc86f2f7 | Take / 版本: 2	npc/clips/clip-b8	npc_audio_51c361000_0f915cd3_c000001	1
+			context-only	R03373	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_51c361000_0485c6bb			No transcript for this clip / 此音轨无字幕 | Voice / 声线: dc86f2f7 | Take / 版本: 3			

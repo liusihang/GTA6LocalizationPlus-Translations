@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Pick up your feet, sweetheart!	走快点，亲爱的！	발 좀 빨리 움직여, 자기야!	translate	R01710	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_4cbe2e000_0e5cb095	00:00:00,080 --> 00:00:01,630	00:00:00,080 --> 00:00:01,630	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c317ca51 | Take / 版本: 1	npc/clips/clip-13	npc_audio_4cbe2e000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I'm just thinking out loud.	我就是随口说说。	그냥 생각나는 대로 말한 거야.	translate	G0264	voice_4da7ca0b__blathering1__party_male	1	A	NPC闲聊 · blathering1_button_party_male_01	audio_323fa6000_194099b6	00:00:00,120 --> 00:00:01,350	00:00:00,120 --> 00:00:01,350	沿用原 943 组的声线、系列、场景和片段顺序 | Voice / 声线: 4da7ca0b | Take / 版本: 1	npc/clips/clip-f8	npc_audio_323fa6000_194099b6_c000001	1

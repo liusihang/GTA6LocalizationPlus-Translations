@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+We're fucking late to race, bro. We need to move.	兄弟，比赛他妈的要迟到了，咱们得赶紧走。	경주에 존나 늦었어, 친구. 빨리 가야 해.	translate	R01926	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3c8881000_0e5cb095	00:00:00,040 --> 00:00:02,010	00:00:00,040 --> 00:00:02,010	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: db5ad960 | Take / 版本: 1	npc/clips/clip-e4	npc_audio_3c8881000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+What the f。	这他妈什么……	이 씨발 무슨…	translate	R01807	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_4e56a5000_0e26d821	00:00:00,080 --> 00:00:00,750	00:00:00,080 --> 00:00:00,750	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ce5e9b0e | Take / 版本: 1 | ASR 中的“f”疑为被截断的脏话。	npc/clips/clip-a2	npc_audio_4e56a5000_0e26d821_c000001	1

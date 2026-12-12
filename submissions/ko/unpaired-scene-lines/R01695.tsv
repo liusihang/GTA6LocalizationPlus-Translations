@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Better keep up work those skinny legs.	最好跟上，迈开你那两条细腿！	잘 따라와. 그 가느다란 다리 좀 움직이라고.	translate	R01695	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_32dedb000_0e5cb095	00:00:00,120 --> 00:00:02,210	00:00:00,120 --> 00:00:02,210	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c1f76f22 | Take / 版本: 1	npc/clips/clip-fb	npc_audio_32dedb000_0e5cb095_c000001	1

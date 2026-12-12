@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+So what's up?	最近怎么样？	그래, 무슨 일이야?	translate	R02291	gang_chat_hows_it_going	1	A	NPC闲聊 · gang_chat_hows_it_going_01	audio_315340000_1a5dc45f	00:00:00,160 --> 00:00:00,810	00:00:00,160 --> 00:00:00,810	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c1248d89 | Take / 版本: 1	npc/clips/clip-da	npc_audio_315340000_1a5dc45f_c000001	1
+What's up.	怎么样？	잘 지내?	translate	R02291	gang_chat_hows_it_going	2	A	NPC闲聊 · gang_chat_hows_it_going_02	audio_315340000_08706084	00:00:00,080 --> 00:00:00,530	00:00:01,194 --> 00:00:01,644	Voice / 声线: c1248d89 | Take / 版本: 2	npc/clips/clip-b4	npc_audio_315340000_08706084_c000001	1

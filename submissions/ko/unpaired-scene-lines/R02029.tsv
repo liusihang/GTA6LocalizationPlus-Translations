@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No way. Dear rat.	不会吧。亲爱的老鼠。	말도 안 돼. 친애하는 쥐야.	translate	R02029	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3910ec000_0e26d821	00:00:00,160 --> 00:00:02,390	00:00:00,160 --> 00:00:02,390	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: ea71ed5d | Take / 版本: 1 | “Dear rat”语义不明，暂按字面翻译；可能存在语音识别错误。	npc/clips/clip-eb	npc_audio_3910ec000_0e26d821_c000001	1

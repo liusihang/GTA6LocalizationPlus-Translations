@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+That's some BS.	这他妈纯属扯淡。	그건 개소리지.	translate	R00697	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_438765000_0e26d821	00:00:00,760 --> 00:00:02,070	00:00:00,760 --> 00:00:02,070	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4fbb5f91 | Take / 版本: 1	npc/clips/clip-bf	npc_audio_438765000_0e26d821_c000001	1

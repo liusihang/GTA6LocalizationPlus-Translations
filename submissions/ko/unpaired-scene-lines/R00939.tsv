@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You're too much.	你真是够了。	너 정말 못 말린다.	translate	R00939	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_3288d2000_0e26d821	00:00:00,640 --> 00:00:01,670	00:00:00,640 --> 00:00:01,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6b77678e | Take / 版本: 1	npc/clips/clip-12	npc_audio_3288d2000_0e26d821_c000001	1
+Honestly.	真是的。	정말이지.	translate	R00939	listening_not_impressed	2	A	NPC闲聊 · listening_not_impressed_02	audio_3288d2000_1cf835c5	00:00:00,480 --> 00:00:01,350	00:00:02,454 --> 00:00:03,324	Voice / 声线: 6b77678e | Take / 版本: 2	npc/clips/clip-b6	npc_audio_3288d2000_1cf835c5_c000001	1

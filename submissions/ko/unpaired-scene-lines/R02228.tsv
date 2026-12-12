@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+いや。	不。	아니.	translate	R02228	listening_waitstaff_yes	1	A	NPC闲聊 · listening_waitstaff_yes_01	audio_572621000_0baafbdd	00:00:00,080 --> 00:00:00,370	00:00:00,080 --> 00:00:00,370	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: feef197e | Take / 版本: 1	npc/clips/clip-07	npc_audio_572621000_0baafbdd_c000001	1

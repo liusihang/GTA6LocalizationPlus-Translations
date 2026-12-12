@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Si pierdo otro Pegasus, mi esposo me matará.	要是我再弄丢一个Pegasus，我老公会杀了我的。	페가수스를 또 잃어버리면 남편이 날 죽일 거야.	translate	R01453	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_453d62000_0e5cb095	00:00:00,120 --> 00:00:04,670	00:00:00,120 --> 00:00:04,670	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: a5ef2b8c | Take / 版本: 1 | Pegasus的具体指代不明，保留原文。	npc/clips/clip-de	npc_audio_453d62000_0e5cb095_c000001	1

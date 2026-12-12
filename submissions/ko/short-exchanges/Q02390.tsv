@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Girl, last night was exactly what I needed.	姐妹，我可太需要昨晚那样的一个晚上了。	얘, 어젯밤 같은 시간이 딱 필요했어.	translate	Q02390	listening_setup_relaxed / listening_relaxed	1	A	NPC闲聊 · listening_setup_relaxed_01	audio_3766e9000_10326bf0	00:00:00,360 --> 00:00:03,830	00:00:00,360 --> 00:00:03,830	按应答语境归组，优先搭配不同声线 | Voice / 声线: ea53e330 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-bd	npc_audio_3766e9000_10326bf0_c000001	1
+			context-only	Q02390	listening_setup_relaxed / listening_relaxed	2	B	NPC闲聊 · listening_relaxed_01	audio_389cca000_194cf30e			No transcript for this clip / 此音轨无字幕 | Voice / 声线: d40bc804 | Part / 原片段: 1 | Take / 版本: 1			

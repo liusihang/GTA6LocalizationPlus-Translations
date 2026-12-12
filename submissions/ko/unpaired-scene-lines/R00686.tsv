@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+You ain't high enough to be that slow. Hurry up!	你还没嗑得那么晕呢，怎么就这么磨蹭？快点！	그렇게 느릿느릿할 정도로 약에 취한 것도 아니잖아. 빨리 와!	translate	R00686	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_414986000_0e5cb095	00:00:00,080 --> 00:00:02,510	00:00:00,080 --> 00:00:02,510	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4e846a21 | Take / 版本: 1	npc/clips/clip-89	npc_audio_414986000_0e5cb095_c000001	1

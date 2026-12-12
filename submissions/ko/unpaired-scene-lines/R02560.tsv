@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+That's good.	不错。	좋다.	translate	R02560	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_5e800e000_1e0b39c6	00:00:02,000 --> 00:00:02,790	00:00:02,000 --> 00:00:02,790	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3408ecbc | Take / 版本: 1	npc/clips/clip-f5	npc_audio_5e800e000_1e0b39c6_c000001	1
+Okay.	行。	좋아.	translate	R02560	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_5e800e000_0f915cd3	00:00:00,240 --> 00:00:01,230	00:00:03,334 --> 00:00:04,324	Voice / 声线: 3408ecbc | Take / 版本: 2	npc/clips/clip-8f	npc_audio_5e800e000_0f915cd3_c000001	1
+うん！	嗯！	응!	translate	R02560	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_5e800e000_0485c6bb	00:00:01,160 --> 00:00:01,870	00:00:05,787 --> 00:00:06,497	Voice / 声线: 3408ecbc | Take / 版本: 3	npc/clips/clip-6b	npc_audio_5e800e000_0485c6bb_c000001	1

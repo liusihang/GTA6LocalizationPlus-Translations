@@ -1,0 +1,4 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Liberty City starting to get better wheat than us, and I don't like that.	自由市开始搞到比咱们更好的大麻了，我可不喜欢这样。	리버티 시티가 우리보다 더 좋은 대마를 구하기 시작했어. 마음에 안 들어.	translate	R02802	gang_riff_weed_puff	1	A	NPC闲聊 · gang_riff_weed_puff_01	audio_53090b000_1e0b39c6	00:00:01,670 --> 00:00:05,250	00:00:01,670 --> 00:00:05,250	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 62176576 | Take / 版本: 1 | 结合语境，wheat很可能是weed的ASR误识，译为大麻。	npc/clips/clip-55	npc_audio_53090b000_1e0b39c6_c000001	1
+			context-only	R02802	gang_riff_weed_puff	2	A	NPC闲聊 · gang_riff_weed_puff_02	audio_53090b000_0f915cd3			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 62176576 | Take / 版本: 2			
+			context-only	R02802	gang_riff_weed_puff	3	A	NPC闲聊 · gang_riff_weed_puff_03	audio_53090b000_0485c6bb			No transcript for this clip / 此音轨无字幕 | Voice / 声线: 62176576 | Take / 版本: 3			

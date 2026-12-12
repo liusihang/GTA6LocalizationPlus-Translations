@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I know that how you know things I ate.	我知道。你怎么知道我吃过什么？	알아. 내가 뭘 먹었는지 어떻게 알아?	translate	R01739	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4a711e000_0cca598a	00:00:00,080 --> 00:00:02,450	00:00:00,080 --> 00:00:02,450	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c8a6b606 | Take / 版本: 1 | 原文语法和断句不清，暂理解为先说“我知道”，再问对方怎么知道自己吃过什么；原意无法确定。	npc/clips/clip-6d	npc_audio_4a711e000_0cca598a_c000001	1

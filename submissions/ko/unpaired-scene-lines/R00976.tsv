@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Shut up.	闭嘴。	입 닥쳐.	translate	R00976	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_5bf73d000_0e26d821	00:00:00,320 --> 00:00:01,630	00:00:00,320 --> 00:00:01,630	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 70c4bf92 | Take / 版本: 1	npc/clips/clip-75	npc_audio_5bf73d000_0e26d821_c000001	1

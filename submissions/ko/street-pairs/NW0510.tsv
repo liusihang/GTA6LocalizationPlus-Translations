@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Let's hit the surf. Hot as balls on this beach.	走，下海去。这沙滩上热得他妈要命。	파도 타러 가자. 이 해변 존나 덥네.	translate	NW0510	NPC · 街头成对步行 · beach_listening_setup_swim_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_swim_01	audio_51d63b000_1b994f60	00:00:00,080 --> 00:00:02,650	00:00:00,080 --> 00:00:02,650	独立录音，保留各段的声线和录音版本 | Voice / 声线: b58f65ec | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-62	npc_audio_51d63b000_1b994f60_c000001	1

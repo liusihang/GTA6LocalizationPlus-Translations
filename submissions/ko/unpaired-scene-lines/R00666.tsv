@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Okay, let's calm down.	好了，咱们冷静点。	그래, 일단 진정하자.	translate	R00666	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_323fa6000_1c5af547	00:00:00,240 --> 00:00:02,650	00:00:00,240 --> 00:00:02,650	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4da7ca0b | Take / 版本: 1	npc/clips/clip-4f	npc_audio_323fa6000_1c5af547_c000001	1
+That's totally insane!	这也太疯狂了！	완전 미쳤잖아!	translate	R00666	listening_impressed	2	A	NPC闲聊 · listening_impressed_02	audio_323fa6000_1741ab15	00:00:00,160 --> 00:00:02,530	00:00:03,114 --> 00:00:05,483	Voice / 声线: 4da7ca0b | Take / 版本: 2	npc/clips/clip-bc	npc_audio_323fa6000_1741ab15_c000001	1

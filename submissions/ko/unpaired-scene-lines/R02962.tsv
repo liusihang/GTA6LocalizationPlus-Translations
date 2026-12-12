@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+This weed is ass.	这大麻真他妈烂。	이 대마초 존나 구리네.	translate	R02962	homeless_riff_weed_puff	1	A	NPC闲聊 · homeless_riff_weed_puff_01	audio_417878000_064071b1	00:00:02,800 --> 00:00:04,770	00:00:02,800 --> 00:00:04,770	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 87ce4f09 | Take / 版本: 1	npc/clips/clip-bf	npc_audio_417878000_064071b1_c000001	1
+Thanks man.	谢了，哥们儿。	고맙다, 친구.	translate	R02962	homeless_riff_weed_puff	2	A	NPC闲聊 · homeless_riff_weed_puff_02	audio_417878000_090bf74a	00:00:02,060 --> 00:00:02,750	00:00:07,134 --> 00:00:07,824	Voice / 声线: 87ce4f09 | Take / 版本: 2	npc/clips/clip-10	npc_audio_417878000_090bf74a_c000001	1

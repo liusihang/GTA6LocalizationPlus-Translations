@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+All right, can't walk too far, remember?	好啦，不能走太远，记住没？	좋아, 너무 멀리 걸으면 안 돼. 기억하지?	translate	NW0519	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	1	INITIATOR	NPC · 遛狗 · dogwalker_walk_chat_to_dog_02	audio_522b2c000_00a1d141	00:00:00,160 --> 00:00:02,390	00:00:00,160 --> 00:00:02,390	独立录音，保留各段的声线和录音版本 | Voice / 声线: f3e1d1a6 | Part / 原片段: 1 | Take / 版本: 2	npc/clips/clip-0a	npc_audio_522b2c000_00a1d141_c000001	1

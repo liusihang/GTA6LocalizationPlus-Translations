@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Yo, if we're late, I might sober up and then I'll be so pissed.	哎，咱们要是迟到了，我可能就酒醒了，到时候我他妈可就火大了。	야, 늦으면 술이 깨 버릴 수도 있는데, 그럼 진짜 열받을 거야.	translate	R00825	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_5126bd000_0e5cb095	00:00:00,120 --> 00:00:03,250	00:00:00,120 --> 00:00:03,250	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5d8f83f8 | Take / 版本: 1	npc/clips/clip-a0	npc_audio_5126bd000_0e5cb095_c000001	1

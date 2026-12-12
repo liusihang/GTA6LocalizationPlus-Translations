@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+It's the journey, not the destination, man.	重要的是旅途，不是目的地，哥们儿。	목적지가 아니라 여정이 중요한 거야, 친구.	translate	R01226	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_407849000_0e5cb095	00:00:00,120 --> 00:00:02,850	00:00:00,120 --> 00:00:02,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 8ad346d6 | Take / 版本: 1	npc/clips/clip-3a	npc_audio_407849000_0e5cb095_c000001	1

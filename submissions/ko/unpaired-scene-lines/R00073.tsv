@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Go, come on, spies everywhere.	走，快点，到处都是间谍。	가, 어서! 사방에 스파이야.	translate	R00073	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_585bff000_0e5cb095	00:00:00,160 --> 00:00:03,050	00:00:00,160 --> 00:00:03,050	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 07a2f650 | Take / 版本: 1	npc/clips/clip-87	npc_audio_585bff000_0e5cb095_c000001	1

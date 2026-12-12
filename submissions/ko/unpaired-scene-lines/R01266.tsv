@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Oh, okay.	哦，行。	아, 그래.	translate	R01266	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_3cf4e3000_0cca598a	00:00:00,160 --> 00:00:01,250	00:00:00,160 --> 00:00:01,250	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 90812332 | Take / 版本: 1	npc/clips/clip-b7	npc_audio_3cf4e3000_0cca598a_c000001	1

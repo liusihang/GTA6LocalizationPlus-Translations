@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Work.	牛啊。	잘한다!	translate	R00901	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_4f55c8000_0cca598a	00:00:00,200 --> 00:00:00,870	00:00:00,200 --> 00:00:00,870	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 65a71cbd | Take / 版本: 1 | “Work”也可能指工作；此处结合倾听反应，暂按表示赞赏的俚语理解。	npc/clips/clip-83	npc_audio_4f55c8000_0cca598a_c000001	1

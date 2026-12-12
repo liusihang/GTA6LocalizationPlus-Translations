@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+I ain't working today.	我今天不上班。	오늘 일 안 해.	translate	R02594	homeless_riff_weed_chill	1	A	NPC闲聊 · homeless_riff_weed_chill_01	audio_5361b4000_119461a9	00:00:00,200 --> 00:00:02,000	00:00:00,200 --> 00:00:02,000	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 3bfe7a64 | Take / 版本: 1	npc/clips/clip-e3	npc_audio_5361b4000_119461a9_c000001	1
+Oh shit!	我操！	아, 씨발!	translate	R02594	homeless_riff_weed_chill	2	A	NPC闲聊 · homeless_riff_weed_chill_02	audio_5361b4000_019e81bd	00:00:00,120 --> 00:00:01,290	00:00:02,494 --> 00:00:03,664	Voice / 声线: 3bfe7a64 | Take / 版本: 2	npc/clips/clip-55	npc_audio_5361b4000_019e81bd_c000001	1

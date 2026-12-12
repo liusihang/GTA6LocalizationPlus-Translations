@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+When I say let's go, I mean let's go, come on.	我说走就得走，快点！	가자고 하면 진짜 가자는 거야. 어서.	translate	R00191	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_47bd37000_0e5cb095	00:00:00,080 --> 00:00:02,850	00:00:00,080 --> 00:00:02,850	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 170a644c | Take / 版本: 1	npc/clips/clip-c2	npc_audio_47bd37000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+That's fucking no way.	这他妈不可能吧。	씨발, 말도 안 돼.	translate	R00928	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_5d75e6000_0e26d821	00:00:00,080 --> 00:00:01,770	00:00:00,080 --> 00:00:01,770	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 6a843fca | Take / 版本: 1 | 原文措辞不合常见语法，按强烈的难以置信理解。	npc/clips/clip-2e	npc_audio_5d75e6000_0e26d821_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+That's what I'm talking about.	这才像话嘛！	내 말이 그 말이야.	translate	R00248	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_53c702000_1c5af547	00:00:00,160 --> 00:00:02,240	00:00:00,160 --> 00:00:02,240	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 1e9f892d | Take / 版本: 1	npc/clips/clip-ce	npc_audio_53c702000_1c5af547_c000001	1

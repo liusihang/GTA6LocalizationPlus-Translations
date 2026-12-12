@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Wow, that s just so amazing.	哇，这也太厉害了。	와, 정말 대단하다.	translate	R01655	listening_impressed_flirt	1	A	NPC闲聊 · listening_impressed_flirt_01	audio_605dde000_1aa01f07	00:00:00,240 --> 00:00:04,170	00:00:00,240 --> 00:00:04,170	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: bd3489e3 | Take / 版本: 1	npc/clips/clip-b2	npc_audio_605dde000_1aa01f07_c000001	1

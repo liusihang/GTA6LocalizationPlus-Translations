@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Hurry up! They're tracking us!	快点！他们在追踪我们！	빨리! 놈들이 우릴 추적하고 있어!	translate	R02013	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_374d8b000_0e5cb095	00:00:00,080 --> 00:00:02,110	00:00:00,080 --> 00:00:02,110	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: e9ecc64f | Take / 版本: 1	npc/clips/clip-07	npc_audio_374d8b000_0e5cb095_c000001	1

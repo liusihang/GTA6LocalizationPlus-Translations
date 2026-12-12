@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+言う？	说吗？	말할까?	translate	R02285	gang_chat_going_segue	1	A	NPC闲聊 · gang_chat_going_segue_01	audio_315340000_06d33972	00:00:00,120 --> 00:00:00,530	00:00:00,120 --> 00:00:00,530	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: c1248d89 | Take / 版本: 1	npc/clips/clip-07	npc_audio_315340000_06d33972_c000001	1
+"What about you?"""	你呢？	넌 어때?	translate	R02285	gang_chat_going_segue	2	A	NPC闲聊 · gang_chat_going_segue_02	audio_315340000_149114ee	00:00:00,080 --> 00:00:00,610	00:00:00,914 --> 00:00:01,444	Voice / 声线: c1248d89 | Take / 版本: 2	npc/clips/clip-da	npc_audio_315340000_149114ee_c000001	1

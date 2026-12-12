@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Loy.	Loy。	로이.	translate	R01357	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_33859b000_1c5af547	00:00:00,240 --> 00:00:02,690	00:00:00,240 --> 00:00:02,690	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 9ae958a6 | Take / 版本: 1 | “Loy”含义不明，可能是人名或识别有误，保留原文。	npc/clips/clip-86	npc_audio_33859b000_1c5af547_c000001	1
+Oh shit!	卧槽！	어, 씨발!	translate	R01357	listening_impressed	2	A	NPC闲聊 · listening_impressed_02	audio_33859b000_1741ab15	00:00:00,240 --> 00:00:01,770	00:00:03,234 --> 00:00:04,764	Voice / 声线: 9ae958a6 | Take / 版本: 2	npc/clips/clip-f2	npc_audio_33859b000_1741ab15_c000001	1

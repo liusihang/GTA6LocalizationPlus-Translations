@@ -1,0 +1,3 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Stop fucking with me.	别他妈耍我了。	나한테 지랄 좀 하지 마.	translate	R00829	listening_not_impressed	1	A	NPC闲聊 · listening_not_impressed_01	audio_35860d000_0e26d821	00:00:00,240 --> 00:00:01,350	00:00:00,240 --> 00:00:01,350	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 5e57c520 | Take / 版本: 1	npc/clips/clip-7a	npc_audio_35860d000_0e26d821_c000001	1
+Now shut up!	现在给我闭嘴！	이제 입 닥쳐!	translate	R00829	listening_not_impressed	2	A	NPC闲聊 · listening_not_impressed_02	audio_35860d000_1cf835c5	00:00:00,120 --> 00:00:01,890	00:00:01,773 --> 00:00:03,544	Voice / 声线: 5e57c520 | Take / 版本: 2	npc/clips/clip-bf	npc_audio_35860d000_1cf835c5_c000001	1

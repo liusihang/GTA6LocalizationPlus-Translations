@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+The sun is cooking me right now.	我这会儿都要被太阳烤熟了。	지금 햇볕에 익어가는 기분이야.	translate	NW0074	NPC · 街头成对步行 · beach_listening_setup_group_01	1	INITIATOR	NPC · 街头成对步行 · beach_listening_setup_group_01	audio_33660d000_09558cd7	00:00:00,120 --> 00:00:02,050	00:00:00,120 --> 00:00:02,050	独立录音，保留各段的声线和录音版本 | Voice / 声线: 505f5f34 | Part / 原片段: 1 | Take / 版本: 1	npc/clips/clip-29	npc_audio_33660d000_09558cd7_c000001	1

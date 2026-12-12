@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Alright, let me find out.	行啊，没看出来啊！	좋아, 어디 한번 알아보자.	translate	R00037	listening_impressed	1	A	NPC闲聊 · listening_impressed_01	audio_3bd99d000_1c5af547	00:00:00,240 --> 00:00:01,350	00:00:00,240 --> 00:00:01,350	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 04a472b1 | Take / 版本: 1 | “let me find out”可作表示惊讶或赞赏的口语，此处结合话题按此义理解。	npc/clips/clip-e2	npc_audio_3bd99d000_1c5af547_c000001	1

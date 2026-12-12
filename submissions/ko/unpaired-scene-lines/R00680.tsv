@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+We know actually.	其实我们知道。	사실 우리도 알아.	translate	R00680	listening_intrigued	1	A	NPC闲聊 · listening_intrigued_01	audio_628884000_0cca598a	00:00:00,080 --> 00:00:00,910	00:00:00,080 --> 00:00:00,910	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 4e1c3739 | Take / 版本: 1	npc/clips/clip-28	npc_audio_628884000_0cca598a_c000001	1

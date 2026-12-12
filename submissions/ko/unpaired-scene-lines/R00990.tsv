@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+Tell your client to fire up the Whirlybird because traffic is a bitch!	叫你客户把直升机发动起来，路上他妈堵得要死！	고객한테 헬기 띄우라고 해. 길이 존나 막혀!	translate	R00990	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_3b0457000_0e5cb095	00:00:01,000 --> 00:00:04,910	00:00:01,000 --> 00:00:04,910	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 7252126e | Take / 版本: 1	npc/clips/clip-7a	npc_audio_3b0457000_0e5cb095_c000001	1

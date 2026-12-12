@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+"You always holding us up. Come on!"""	你老是拖我们后腿。快点啊！	넌 맨날 우리를 늦게 만든다니까. 빨리 와!	translate	R02192	listening_setup_hurried_loco	1	A	NPC闲聊 · listening_setup_hurried_loco_01	audio_36b291000_0e5cb095	00:00:00,320 --> 00:00:02,170	00:00:00,320 --> 00:00:02,170	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: fb36c123 | Take / 版本: 1	npc/clips/clip-de	npc_audio_36b291000_0e5cb095_c000001	1

@@ -1,0 +1,2 @@
+﻿source_text	reference_zh_hans	translation	entry_mode	group_id	group_title	part	role	track	audio_id	clip_timing	group_timing	context	unit_id	cue_id	source_rev
+No.	不。	아니.	translate	R00866	listening_dancer_no	1	A	NPC闲聊 · listening_dancer_no_01	audio_6104ae000_1b65992b	00:00:00,200 --> 00:00:00,590	00:00:00,200 --> 00:00:00,590	按声线和事件归组，保留原始发言和备选版本 | Voice / 声线: 614c54b0 | Take / 版本: 1	npc/clips/clip-39	npc_audio_6104ae000_1b65992b_c000001	1
