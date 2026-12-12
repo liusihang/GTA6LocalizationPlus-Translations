@@ -73,6 +73,39 @@ class PipelineTests(unittest.TestCase):
         sheet.write_text(prefix + "".join(rows), encoding="utf-8")
         self.assertIn("source_rev changed", self.cli("build_pack", *args, ok=False).stderr)
 
+    def test_category_submission_keeps_history_across_moves(self):
+        folder = self.root / "submissions" / LOCALE
+        grouped = folder / "original-demo" / "episode-01.tsv"
+        grouped.parent.mkdir(parents=True)
+        (folder / "INDEX.tsv").write_text("sheet\tcategory\n")
+        grouped.write_text("unit_id\tcue_id\tsource_rev\tentry_mode\ttranslation\n"
+                           f"{UNIT}\tdemo_radio_01_c001\t1\ttranslate\tHola\n", encoding="utf-8")
+        self.start_history()
+        args = ("--out", self.temp / "dist", "--revision", "test", "--submissions", "draft",
+                "--submission-base", "HEAD", "--updates")
+        self.cli("build_pack", *args)
+        flat = folder / grouped.name
+        shutil.copyfile(grouped, flat)
+        self.assertIn("also translated", self.cli("build_pack", *args, ok=False).stderr)
+        grouped.unlink()
+        self.edit_row(self.cues, 0, source_rev=2)
+        self.cli("build_pack", *args)
+        issues = json.loads((self.temp / "dist" / "outdated.json").read_text())
+        self.assertTrue(any(row["origin"] == flat.relative_to(self.root).as_posix() for row in issues))
+        flat.unlink()
+        self.assertIn("keep the row", self.cli("build_pack", *args, ok=False).stderr)
+
+    def test_category_submission_rejects_extra_levels_and_symlinks(self):
+        folder = self.root / "submissions" / "fr" / "original-demo"
+        nested = folder / "extra" / "episode.tsv"
+        nested.parent.mkdir(parents=True)
+        nested.write_text("invalid")
+        args = ("--out", self.temp / "dist", "--revision", "test", "--submissions", "draft")
+        self.assertIn("place worksheets", self.cli("build_pack", *args, ok=False).stderr)
+        nested.unlink()
+        (folder / "episode.tsv").symlink_to(self.cues)
+        self.assertIn("place worksheets", self.cli("build_pack", *args, ok=False).stderr)
+
     def test_source_identity_history_and_retired_translation(self):
         self.start_history()
         sample = self.read_rows(self.cues)

@@ -7,16 +7,23 @@ from import_grouped_sheet import read_submission
 from validate import require_canonical
 
 
+def is_worksheet_path(rel):
+    # One optional category directory, as exported in the worksheet ZIP.
+    return len(rel.parts) in (3, 4) and rel.suffix == ".tsv"
+
+
 def submission_rows(dataset):
     folder = under(dataset.root, "submissions")
     for worksheet in sorted(folder.rglob("*.tsv")):
         rel = worksheet.relative_to(dataset.root)
-        if len(rel.parts) != 3 or worksheet.is_symlink():
-            raise ValueError("place worksheets in submissions/<locale>/<original-filename>.tsv")
+        if not is_worksheet_path(rel) or worksheet.is_symlink():
+            raise ValueError("place worksheets in submissions/<locale>/[<category>/]<filename>.tsv")
         under(dataset.root, *rel.parts)
         locale = require_canonical(rel.parts[1])
         if dataset.metadata_for(locale) is None:
             raise ValueError(f"{rel}: locale {locale!r} is not registered")
+        if rel.name == "INDEX.tsv":
+            continue
         for unit, edits in read_submission(worksheet).items():
             for cue_id, (version, text) in edits.items():
                 yield (locale, cue_id), (unit, version, text), rel
@@ -29,7 +36,7 @@ def overlay_submissions(dataset, status, base=None):
         for name in git(dataset.root, "ls-tree", "-r", "--name-only", "-z", base, "--",
                         "submissions/").split("\0"):
             rel = Path(name)
-            if len(rel.parts) != 3 or rel.suffix != ".tsv":
+            if not is_worksheet_path(rel) or rel.name == "INDEX.tsv":
                 continue
             for unit, edits in read_submission(prior_file(dataset.root, base, rel), raw=True).items():
                 for cue_id, (version, text) in edits.items():

@@ -63,7 +63,7 @@ Each download includes an index to help you find something you'd like to work on
 
 1. **Find a story worth translating.** Choose a song, a radio episode, a conversation, or a group of police transmissions from the source worksheets.
 2. **Translate it your way.** Use your own AI tools, knowledge, and references; review or refine the result as you choose.
-3. **Share it with the community.** Submit the completed worksheet through a GitHub Pull Request and describe your translation process.
+3. **Share it with the community.** Place your TSVs in `submissions/<locale>/`, optionally keeping the category folders from the ZIP. Open a pull request and describe your translation process.
 4. **Let more players use it.** Accepted contributions become part of versioned subtitle packs distributed through [GitHub Releases](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations/releases).
 
 Contributions remain traceable through GitHub history. A language pack can gain new songs, new episodes, and improved lines over time — without requiring a new translation of everything that came before.
@@ -119,7 +119,7 @@ LocalizationPlus 团队目前负责简体中文和部分繁体中文，其他语
 
 1. 从上面的资源中选择想翻译的歌曲、节目或对白。
 2. 用自己的 AI 或人工方式完成翻译，按需结合原文、上下文和术语资料调整表达。
-3. 通过 GitHub Pull Request 提交工作表，并在模板中说明翻译过程、使用的工具和审校情况。
+3. 将 TSV 放到 `submissions/<语种>/` 下，可以保留工作包中的一层分类目录。提交 Pull Request 时说明翻译过程、使用的工具和审校情况。
 4. 通过技术校验并被收录的译文进入后续构建，形成可供玩家下载的语言包。
 
 开放社区贡献的语种见[语种列表](config/locales.json)。
