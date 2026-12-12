@@ -876,7 +876,7 @@
 {"cue_id":"police_unified_audio_30a17000_0ed969eb_c000001","source_rev":1,"text":"收到，5-1-2。在西風羣島搶劫仍在進行，等待進一步信息。","status":"approved"}
 {"cue_id":"police_unified_audio_30a17000_1e1a5bf3_c000001","source_rev":1,"text":"可能正在發生涉及押運裝甲車的搶劫。南倫納德郡附近的所有單位立即前往處理。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_0c478867_c000001","source_rev":1,"text":"846報告，嫌犯不見了。","status":"approved"}
-{"cue_id":"police_unified_audio_30a924000_0ced85ae_c000001","source_rev":1,"text":"載具找到了，已被嫌犯棄用。","status":"approved"}
+{"cue_id":"police_unified_audio_30a924000_0ced85ae_c000001","source_rev":1,"text":"找到車了，嫌犯已經棄車。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_10f2bb21_c000001","source_rev":1,"text":"846報告，嫌犯正乘車逃跑。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1457dca3_c000001","source_rev":1,"text":"現在幫不了你。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_148edd93_c000001","source_rev":1,"text":"放下武器！快點！","status":"approved"}
@@ -2490,7 +2490,7 @@
 {"cue_id":"police_unified_audio_8e293000_02155265_c000001","source_rev":1,"text":"她剛剛在9號路上的加油站附近。","status":"approved"}
 {"cue_id":"police_unified_audio_8e293000_0a18cee7_c000001","source_rev":1,"text":"接到來電，報告183號路上的阿爾法加油站外發生了持械襲擊。","status":"approved"}
 {"cue_id":"police_unified_audio_8e293000_0b196b58_c000001","source_rev":1,"text":"嫌犯現在上穿銀色風衣，下穿田徑短褲。","status":"approved"}
-{"cue_id":"police_unified_audio_8e293000_1090c117_c000001","source_rev":1,"text":"收到，5-5-7。","status":"approved"}
+{"cue_id":"police_unified_audio_8e293000_1090c117_c000001","source_rev":1,"text":"收到，557。","status":"approved"}
 {"cue_id":"police_unified_audio_8e293000_143b685f_c000001","source_rev":1,"text":"監控在中凱莉郡的游泳池處拍到了嫌犯，取得外貌信息後將廣播通報。","status":"approved"}
 {"cue_id":"police_unified_audio_8e293000_16c4c8c1_c000001","source_rev":1,"text":"接到來電，報告日落車道上的鯨驚奇外發生了綁架案。","status":"approved"}
 {"cue_id":"police_unified_audio_8e293000_18afaf28_c000001","source_rev":1,"text":"接到報告，牧人燒外發生了危險駕駛。","status":"approved"}
@@ -4209,7 +4209,7 @@
 {"cue_id":"police_unified_audio_f6511000_0ad0f432_c000001","source_rev":1,"text":"接到報告，威望軍火外發生了涉及警員的綁架案。","status":"approved"}
 {"cue_id":"police_unified_audio_f6511000_0e9a1a0b_c000001","source_rev":1,"text":"嫌犯從南運河街進入立體停車場後，追捕單位失去目視。","status":"approved"}
 {"cue_id":"police_unified_audio_f6511000_16434d54_c000001","source_rev":1,"text":"她身高約5英尺6英寸，穿着卡其色露臍裝。","status":"approved"}
-{"cue_id":"police_unified_audio_f6511000_174b0622_c000001","source_rev":1,"text":"保持10-3，無線電靜默。","status":"approved"}
+{"cue_id":"police_unified_audio_f6511000_174b0622_c000001","source_rev":1,"text":"繼續保持無線電靜默。","status":"approved"}
 {"cue_id":"police_unified_audio_f6511000_1d5044de_c000001","source_rev":1,"text":"接報聖地亞哥大街上的罪惡城Gun and典當發生兇殺案。","status":"approved"}
 {"cue_id":"police_unified_audio_f6511000_1e8f4cf4_c000001","source_rev":1,"text":"收到，3-3-2。在塔拉羅科湖搶劫仍在進行，等待進一步信息。","status":"approved"}
 {"cue_id":"police_unified_audio_f6cad000_03649497_c000001","source_rev":1,"text":"接到報告，翡翠酒店附近發生了襲擊案。","status":"approved"}
