@@ -5,6 +5,10 @@ on:
     tags: ["v*.*.*"]
   workflow_dispatch:
 
+concurrency:
+  group: subtitle-release
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
@@ -15,9 +19,28 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Get the last published subtitle index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p previous
+          # List releases so a network error fails the build instead of resetting revisions.
+          gh api "repos/$GITHUB_REPOSITORY/releases" --paginate \
+            --jq '.[] | select(.draft == false and .prerelease == false) | [.published_at, .tag_name] | @tsv' > previous/tags
+          tag=$(sort -r previous/tags | sed -n '1s/^[^[:space:]]*[[:space:]]//p')
+          if [[ -n "$tag" ]]; then
+            if [[ "$GITHUB_REF_TYPE" == tag && "$tag" == "$GITHUB_REF_NAME" ]]; then
+              echo "This release is already published; use a new tag."
+              exit 1
+            fi
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir previous \
+              --pattern index.json --pattern SHA256SUMS.txt
+            (cd previous && grep -E '^[a-f0-9]{64}  index[.]json$' SHA256SUMS.txt | sha256sum --check)
+          fi
       - name: Build SQLite from merged worksheets
         run: |
           root=.
@@ -28,15 +51,18 @@ jobs:
             tag="$GITHUB_REF_NAME"
             revision="${tag#v}"
           fi
+          previous=()
+          if [[ -f previous/index.json ]]; then previous=(--previous-dir previous); fi
           python3 tools/build_pack.py --root "$root" --out dist --revision "$revision" \
             --submissions approved --submission-base HEAD --tier approved --translated-resources-only \
-            --bundle-only --repo-slug "$GITHUB_REPOSITORY" --release-tag "$tag"
+            --bundle-only --updates "${previous[@]}" --repo-slug "$GITHUB_REPOSITORY" --release-tag "$tag"
       - name: Verify index and checksums
         run: python3 tools/verify_pack.py dist
       - uses: actions/upload-artifact@v4
         with:
           name: language-packs
           path: dist/
+          compression-level: 0
           if-no-files-found: error
 
   publish:
@@ -54,8 +80,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY"
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --json isDraft > current-release.json 2>/dev/null; then
+            if [[ $(jq -r '.isDraft' current-release.json) != true ]]; then
+              echo "Published release assets are immutable; use a new tag."
+              exit 1
+            fi
+            gh release upload "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --clobber
           else
-            gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
+            gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --draft
           fi
+          gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --draft=false --latest

@@ -161,7 +161,12 @@ def state(cue, translation):
         return "untranslated"
     if translation["source_rev"] < cue["source_rev"]:
         return "outdated"
-    return translation["status"]
+    return "untranslated" if translation.get("withdrawn") else translation["status"]
+
+
+def check_edit_revision(cue_id, submitted, current):
+    if submitted != current:
+        raise ValueError(f"{cue_id}: source_rev changed or missing; download the current worksheet")
 
 
 def srt_stamp(ms):

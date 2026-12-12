@@ -27,6 +27,16 @@ The `note` column identifies the corresponding GTA VI game text label. Entries f
 
 ## Community terms / 社区术语
 
+### Police radio 10-codes / 警频 10-code
+
+[简体中文](zh-Hans.csv) · [繁體中文](zh-Hant.csv)
+
+Use the meaning supported by the scene. Look up spoken forms such as `ten four` and `ten twenty-nine` under `10-4` and `10-29`. In the game's robbery reports, `10-29 in progress` means a robbery is underway. Keep the unit call sign and translate repeated acknowledgments such as `10-4, copy` once.
+
+中文警频字幕直接译出含义，保留呼号。英文拼写也按数字代码查表，例如 `ten four` 查 `10-4`，`ten twenty-nine` 查 `10-29`。抢劫到场报告中的 `10-29 in progress` 译为“有人正在抢劫”。`10-4, copy 3-4-6` 合译为“收到，346。” 同一代码用于不同场景时，先查看表中的语境和备注。
+
+### Contributing terms / 补充术语
+
 If the official list has no entry for your context, check the community list in this directory or propose a term with an example. Keep community choices in `<locale>.csv` next to this README and use `approved` for reviewed terms or `proposed` for suggestions.
 
 官方词表里查不到适用的译名时，可以参考本目录的社区词表，或附语境提交建议。社区约定写入与本文同级的 `<locale>.csv`，已审校的用 `approved`，建议用 `proposed`。

@@ -31,6 +31,7 @@ class Dataset:
     locales: dict = field(default_factory=dict)
     translations: dict = field(default_factory=dict)
     retired_ids: set = field(default_factory=set)
+    outdated: list = field(default_factory=list)
     issues: list = field(default_factory=list)
 
     def report(self, where, message, severity="error"):
@@ -363,10 +364,13 @@ def read_translations(dataset):
                 try:
                     translation_schema(translation)
                     cue_id = translation["cue_id"]
-                    if cue_id not in source:
-                        raise ValueError(f"unknown cue_id {cue_id!r} for unit {unit_id!r}")
                     if cue_id in translations:
                         raise ValueError(f"duplicate cue_id {cue_id!r} in translation file")
+                    if cue_id not in source:
+                        if cue_id not in dataset.retired_ids:
+                            raise ValueError(f"unknown cue_id {cue_id!r} for unit {unit_id!r}")
+                        translations[cue_id] = translation
+                        continue
                     if positions[cue_id] < previous:
                         dataset.report(where, "translations must follow the catalog cue order")
                     previous = positions[cue_id]
@@ -375,6 +379,9 @@ def read_translations(dataset):
                         raise ValueError(f"{cue_id}: translation source_rev exceeds catalog source_rev")
                     translations[cue_id] = translation
                     if state(cue, translation) == "outdated":
+                        dataset.outdated.append(dict(locale=locale, cue_id=cue_id, unit_id=unit_id,
+                            source_rev=cue["source_rev"], translation_rev=translation["source_rev"],
+                            origin=file.relative_to(dataset.root).as_posix()))
                         dataset.report(where, f"{cue_id}: outdated translation (source_rev "
                                        f"{translation['source_rev']} < {cue['source_rev']})", "warning")
                     if cps_warn is not None:

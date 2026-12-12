@@ -8,6 +8,8 @@
     "pt-BR": {"native_name": "Português (Brasil)", "fallback": [], "cps_warn": 20},
     "ja": {"native_name": "日本語", "fallback": [], "cps_warn": 12},
     "ko": {"native_name": "한국어", "fallback": [], "cps_warn": 14},
+    "ar": {"native_name": "العربية", "fallback": [], "cps_warn": 17},
+    "fa": {"native_name": "فارسی", "fallback": [], "cps_warn": 17},
     "fr": {"native_name": "Français", "fallback": [], "cps_warn": 20},
     "de": {"native_name": "Deutsch", "fallback": [], "cps_warn": 20},
     "ru": {"native_name": "Русский", "fallback": [], "cps_warn": 20}

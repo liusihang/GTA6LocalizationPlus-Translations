@@ -1,0 +1,12 @@
+source,target,context,status,note
+10-1,沒聽清,警頻 / 接收不清,approved,與 Did not copy 連用時，譯一次即可。
+10-3,保持無線電靜默,警頻 / 調度指令,approved,maintain 表示繼續靜默，clear 表示解除靜默。
+10-4,收到,警頻 / 確認消息,approved,與 copy 連用時合譯爲“收到”。保留呼號，如“收到，346。”
+10-9,請重複,警頻 / 調度臺要求重說,approved,與 please repeat 合譯。角色對講中的 a ten-nine 指未說明的情況，不能套用此義。
+10-19,收隊,警頻 / 結束任務,approved,地面單位收隊，空中單位返回基地。收隊通話中的 10:19 也按此義處理。
+10-29,搶劫,警頻 / 到場報告搶劫案,approved,遊戲錄音事件爲 dispatch_arrival_update_robbery。in progress 譯爲“有人正在搶劫”，confirmed 譯爲“確認發生搶劫”。
+10-33,請求增援,警頻 / 警員呼叫支援,approved,與 requesting additional units 合譯。角色對講中的 a 10-33 未說明事件性質。
+10-51,正在趕往現場,警頻 / 確認出警途中,approved,調度臺複誦時保留呼號，如“收到，346正在趕往現場。”
+10-78,警員緊急求援,警頻 / 警員報告中彈,approved,結合 officer hit 譯出中彈和求援，避免重複。
+10-91,發現目標,警頻 / 警員報告疑似或確認發現目標,proposed,僅按這組錄音的語境意譯。區分疑似和確認，原句提到 furry 時才譯出“獸迷”。
+10-97,已到場,警頻 / 到場或發現棄車,approved,空中單位報告到場。vehicle 10-97 指找到車輛，後接 They ditched it 時譯出嫌犯已經棄車。

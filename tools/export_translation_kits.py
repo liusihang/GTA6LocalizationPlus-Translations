@@ -25,6 +25,7 @@ INSTRUCTIONS = """# How to translate / 怎么翻译
    Fill in `translation` only. Leave any line you're skipping blank.
 3. Save as UTF-8 TSV (tab-separated text). Upload the same file under `submissions/<locale>/`
    in a pull request. Keep the filename, `unit_id`, `cue_id`, and `source_rev`.
+   You may keep one category folder from the ZIP. Omit `INDEX.tsv` and submit each cue only once.
    GitHub checks the upload and rebuilds the databases automatically.
 
 1. 打开 `INDEX.tsv` 选一个单元，再用 Excel 或 LibreOffice 打开对应 TSV。
@@ -32,7 +33,8 @@ INSTRUCTIONS = """# How to translate / 怎么翻译
 2. 看 `source_text`（原文）和可选的 `reference_zh_hans`（简中参考），只填写 `translation`（你的译文）。
    不翻的句子留空。每条时间轴对应 `audio_id` 指定的单独音轨。
 3. 保存为 UTF-8 TSV，把同名原文件上传到 `submissions/<语种>/` 并发起 Pull Request。
-   保留 `unit_id`、`cue_id`、`source_rev`。GitHub 会自动校验并重建数据库。
+   保留 `unit_id`、`cue_id`、`source_rev`。可保留一层分类目录。无须上传 `INDEX.tsv`，同一语种的每条字幕只提交一次。
+   GitHub 会自动校验并重建数据库。
 """
 
 
@@ -75,7 +77,7 @@ def track_titles(resource):
     return tracks
 
 
-def export(root, out, resource_id=None):
+def export(root, out, resource_id=None, group=None):
     catalog = root / "catalog"
     resources = sorted(path for path in catalog.iterdir() if path.is_dir() and not path.name.startswith(".")
                        and (resource_id is None or path.name == resource_id))
@@ -88,11 +90,13 @@ def export(root, out, resource_id=None):
         report = ["| Resource | Worksheets | Subtitle rows | Download |", "| --- | ---: | ---: | --- |"]
         for resource in resources:
             rid = resource.name
-            unit_files = sorted(resource.glob("*/*/unit.json"))
+            unit_files = sorted((resource / group).glob("*/unit.json") if group
+                                else resource.glob("*/*/unit.json"))
             if not unit_files:
                 continue
             tracks = track_titles(resource)
-            archive_name = f"translation-kit.{rid}.zip"
+            suffix = f".{group}" if group else ""
+            archive_name = f"translation-kit.{rid}{suffix}.zip"
             with ZipFile(staging / archive_name, "w") as archive:
                 zip_member(archive, "README.md", INSTRUCTIONS.encode("utf-8"))
                 index = []
@@ -138,9 +142,10 @@ def main(argv=None):
     add_root_arg(parser)
     parser.add_argument("--out", type=Path, required=True, help="new output directory")
     parser.add_argument("--resource", help="only export the selected resource")
+    parser.add_argument("--group", type=safe_segment, help="only export the selected catalog group")
     args = parser.parse_args(argv)
     try:
-        export(args.root, args.out, args.resource)
+        export(args.root, args.out, args.resource, args.group)
     except (ValueError, OSError, csv.Error, KeyError) as exc:
         parser.exit(1, f"error: {exc}\n")
 

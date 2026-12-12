@@ -824,7 +824,7 @@
 {"cue_id":"police_unified_audio_30a924000_0d891531_c000001","source_rev":1,"text":"257报告，嫌犯正徒步逃离这片区域。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_12cd1dfe_c000001","source_rev":1,"text":"她被压制住了，别松懈！","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1754599d_c000001","source_rev":1,"text":"快快，压上去！","status":"approved"}
-{"cue_id":"police_unified_audio_30a924000_17922e4c_c000001","source_rev":1,"text":"10-33，请求增援。","status":"approved"}
+{"cue_id":"police_unified_audio_30a924000_17922e4c_c000001","source_rev":1,"text":"请求增援。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1d5fc9e6_c000001","source_rev":1,"text":"846报告，嫌犯在飞机上。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1da575c5_c000001","source_rev":1,"text":"通知所有后面的警员，能见度很低。","status":"approved"}
 {"cue_id":"police_unified_audio_30a924000_1ecc6e18_c000001","source_rev":1,"text":"好啦，趴到地上！马上趴下！","status":"approved"}
@@ -1086,7 +1086,7 @@
 {"cue_id":"police_unified_audio_3f8ccf000_1b44b7dc_c000001","source_rev":1,"text":"嫌犯肯定就在附近！","status":"approved"}
 {"cue_id":"police_unified_audio_3fa2f8000_16f3c4f8_c000001","source_rev":1,"text":"嫌犯在下面！","status":"approved"}
 {"cue_id":"police_unified_audio_3fa2f8000_18caeafe_c000001","source_rev":1,"text":"天哪，太惨了。这里的现场相当血腥。","status":"approved"}
-{"cue_id":"police_unified_audio_3fb6c8000_07931f35_c000001","source_rev":1,"text":"调度中心，疑似动物相关事件，正在接近。","status":"approved"}
+{"cue_id":"police_unified_audio_3fb6c8000_07931f35_c000001","source_rev":1,"text":"调度中心，疑似发现目标，正在接近。","status":"approved"}
 {"cue_id":"police_unified_audio_3fb6c8000_11a4003b_c000001","source_rev":1,"text":"调度中心！这混蛋正在这里大开杀戒。","status":"approved"}
 {"cue_id":"police_unified_audio_3fbd8000_075dfe77_c000001","source_rev":1,"text":"嫌犯现在乘坐冒烟的大脚车，向南行驶。","status":"approved"}
 {"cue_id":"police_unified_audio_3fbd8000_07c5c084_c000001","source_rev":1,"text":"多名嫌犯穿着深红色机车马甲和泳衣。","status":"approved"}
@@ -1794,7 +1794,7 @@
 {"cue_id":"police_unified_audio_64131000_11f0a424_c000001","source_rev":1,"text":"接到报告，埃内斯托典当行外发生了袭击案。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_02812f6d_c000001","source_rev":1,"text":"接到报告，在马隆礁岛发生了重大抢劫案。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_04af4d82_c000001","source_rev":1,"text":"接到来电，报告西南7号大街上的Juliet Terrence公寓外发生了毁坏财物。","status":"approved"}
-{"cue_id":"police_unified_audio_648cc000_06b771da_c000001","source_rev":1,"text":"收到，8-9-4。","status":"approved"}
+{"cue_id":"police_unified_audio_648cc000_06b771da_c000001","source_rev":1,"text":"收到，894。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_0984f867_c000001","source_rev":1,"text":"接到报告，甜蜜泰勒农场附近发生了斗殴。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_0d58a36d_c000001","source_rev":1,"text":"接到来电，报告183号路上的巨人国际生产场地附近发生了非法侵入。","status":"approved"}
 {"cue_id":"police_unified_audio_648cc000_10bbfb44_c000001","source_rev":1,"text":"接到公共交通乘客报警，称马里亚纳郡发生车辆被盗。附近单位立即响应。","status":"approved"}
@@ -1817,7 +1817,7 @@
 {"cue_id":"police_unified_audio_65772000_1399f38e_c000001","source_rev":1,"text":"他们身高约6英尺0英寸，穿着条纹的飞行夹克。","status":"approved"}
 {"cue_id":"police_unified_audio_65772000_1c1023f2_c000001","source_rev":1,"text":"与3-9-1失去联络。兰托礁岛附近所有可用单位请响应。","status":"approved"}
 {"cue_id":"police_unified_audio_65772000_1ca3baf8_c000001","source_rev":1,"text":"接到报告，特科斯塔北地铁站发生了危险驾驶。","status":"approved"}
-{"cue_id":"police_unified_audio_659d5d000_0e6d4067_c000001","source_rev":1,"text":"调度中心，10-51。","status":"approved"}
+{"cue_id":"police_unified_audio_659d5d000_0e6d4067_c000001","source_rev":1,"text":"调度中心，我们正在赶往现场。","status":"approved"}
 {"cue_id":"police_unified_audio_659d5d000_1d1752d3_c000001","source_rev":1,"text":"快给我点线索。","status":"approved"}
 {"cue_id":"police_unified_audio_65f04000_0021415e_c000001","source_rev":1,"text":"接到报告，红杉剧院外发生了爆炸。","status":"approved"}
 {"cue_id":"police_unified_audio_65f04000_025f40ef_c000001","source_rev":1,"text":"接报25号路上的希罗加油站附近发生恐吓。","status":"approved"}
