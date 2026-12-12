@@ -25,6 +25,7 @@ INSTRUCTIONS = """# How to translate / 怎么翻译
    Fill in `translation` only. Leave any line you're skipping blank.
 3. Save as UTF-8 TSV (tab-separated text). Upload the same file under `submissions/<locale>/`
    in a pull request. Keep the filename, `unit_id`, `cue_id`, and `source_rev`.
+   You may keep one category folder from the ZIP. Omit `INDEX.tsv` and submit each cue only once.
    GitHub checks the upload and rebuilds the databases automatically.
 
 1. 打开 `INDEX.tsv` 选一个单元，再用 Excel 或 LibreOffice 打开对应 TSV。
@@ -32,7 +33,8 @@ INSTRUCTIONS = """# How to translate / 怎么翻译
 2. 看 `source_text`（原文）和可选的 `reference_zh_hans`（简中参考），只填写 `translation`（你的译文）。
    不翻的句子留空。每条时间轴对应 `audio_id` 指定的单独音轨。
 3. 保存为 UTF-8 TSV，把同名原文件上传到 `submissions/<语种>/` 并发起 Pull Request。
-   保留 `unit_id`、`cue_id`、`source_rev`。GitHub 会自动校验并重建数据库。
+   保留 `unit_id`、`cue_id`、`source_rev`。可保留一层分类目录。无须上传 `INDEX.tsv`，同一语种的每条字幕只提交一次。
+   GitHub 会自动校验并重建数据库。
 """
 
 

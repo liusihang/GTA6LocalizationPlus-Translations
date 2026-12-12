@@ -29,12 +29,14 @@ GUIDE = """# Grouped translation sheets / 按语境分组的翻译表
 Open `INDEX.tsv` to pick a group. Open its TSV in Excel or LibreOffice (UTF-8, Tab).
 Fill `translation` only on rows marked `translate`; rows marked `context-only` are for reading.
 Upload the same TSV under `submissions/<locale>/` in a pull request. Keep `unit_id`, `cue_id`, and `source_rev` unchanged.
+You may keep one category folder from the ZIP. Omit `INDEX.tsv` and submit each cue only once.
 GitHub checks the upload and rebuilds the databases automatically.
 `clip_timing` is local to its audio track. `group_timing`, where present, follows the existing group or assembled episode.
 
 打开 `INDEX.tsv` 选一组，用 Excel 或 LibreOffice 打开对应 TSV（UTF-8、制表符分隔）。
 只为 `entry_mode` 为 `translate` 的行填写 `translation`；`context-only` 行仅供阅读。
 把同名 TSV 上传到 `submissions/<语种>/` 并发起 Pull Request，保留 `unit_id`、`cue_id` 和 `source_rev`。
+可保留一层分类目录。无须上传 `INDEX.tsv`，同一语种的每条字幕只提交一次。
 GitHub 会自动校验并重建数据库。
 `clip_timing` 是单条音轨内的时间，`group_timing` 是组内或拼接整集的时间。
 """
